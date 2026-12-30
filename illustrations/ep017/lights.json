@@ -1,0 +1,44 @@
+{
+ "a2_server_corridor": [
+  615,
+  113,
+  70,
+  "slow"
+ ],
+ "b3_empty_customer_desk": [
+  1358,
+  295,
+  136,
+  "flicker"
+ ],
+ "d1_bank_counters_row": [
+  685,
+  230,
+  85,
+  "slow"
+ ],
+ "e5_network_cables": [
+  1316,
+  515,
+  70,
+  "slow"
+ ],
+ "h1_investigation_room": [
+  1748,
+  473,
+  103,
+  "flicker"
+ ],
+ "t1_phone_sms_dark": [
+  595,
+  684,
+  220,
+  "flicker"
+ ],
+ "t2_office_pune_dusk": [
+  869,
+  95,
+  146,
+  "flicker"
+ ]
+}

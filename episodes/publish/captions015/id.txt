@@ -1,0 +1,159 @@
+Pukul 20:05, pada 29 Oktober 2026,
+lima dompet di dalam bursa kripto terbesar di dunia mulai mengirim uang keluar.
+Dalam empat menit, 233 juta XRP lenyap.
+Menjelang tengah malam, totalnya sekitar 6,3 miliar dolar.
+Pencurian kripto terbesar yang pernah tercatat.
+Lebih dari 4 kali lipat rekor sebelumnya.
+Binance mengatakan kepada nasabahnya bahwa mereka tidak akan kehilangan satu sen pun.
+Dan Binance membayar tagihannya sendiri.
+Tapi 6 miliar dolar tidak menguap begitu saja.
+Uang itu harus pergi ke suatu tempat.
+Dua bulan kemudian, sebagian masih bergerak.
+Jadi, ke mana uangnya pergi?
+Inilah kisah uang itu, langkah demi langkah.
+Dari wawancara kerja palsu ke kekayaan yang dibekukan,
+sampai tumpukan bitcoin yang tak pernah disentuh siapa pun.
+Semuanya tidak dimulai dengan kunci yang dijebol.
+Semuanya dimulai dengan tawaran kerja.
+Sebenarnya, peringatan pertama datang berbulan-bulan sebelumnya.
+Pada bulan Juni, seorang insinyur Binance lainnya,
+yang mencari alat pemrograman berbasis AI, mengunduh penginstal beracun.
+Tim keamanan mendeteksinya.
+Mereka mengganti laptopnya dan mengubah kata sandinya.
+Tapi timnya tetap menjadi sasaran orang-orang yang sama.
+Pada bulan September, seorang insinyur Binance dihubungi di situs lowongan kerja oleh seseorang yang mengaku direktur proyek.
+Ada wawancara video dengan perekrut yang ramah.
+Lalu wawancara kedua, dengan CEO sebuah perusahaan yang tidak pernah ada.
+Di akhir, ia diberi tes.
+Unduh proyek ini dan jalankan. Ia melakukannya.
+Di komputer kerjanya.
+Skrip penyiapannya diam-diam menukar salah satu alatnya dengan salinan.
+Salinan itu menghubungi para penyerang.
+Itu alat yang dipakai pengembang setiap hari.
+Tak ada yang melihatnya dua kali.
+Binance mengatakan perangkat lunak keamanannya tidak pernah mendeteksinya.
+Tahun itu, Binance mengaku telah menghentikan 57 serangan yang dikaitkannya dengan Korea Utara.
+Yang satu ini lolos.
+Pada 20 Oktober, dari satu laptop itu,
+para penyerang memakai alat AI internal untuk mengambil alih dua insinyur lagi.
+Salah satunya memegang token yang bisa menjalankan perangkat lunak baru di sistem dompet.
+Sembilan hari kemudian, mereka memakainya.
+Pada malam 29 Oktober, para penyerang masuk ke komputer seorang insinyur,
+menjalankan program mereka sendiri,
+dan mengarahkannya ke layanan yang menandatangani transaksi Binance.
+Mereka sudah berada di mesin itu hampir tiga jam sebelum koin pertama bergerak.
+Lalu transfer dimulai. XRP lebih dulu.
+Kemudian Solana, Optimism, dan 18.270 bitcoin.
+Alarm Binance berbunyi.
+Penarikan dihentikan.
+Dan uang terus mengalir keluar.
+Karena para penyerang melakukan sesuatu yang lebih cerdik daripada mencuri kunci.
+Dengan fitur baru Ethereum,
+mereka diam-diam memberi program mereka hak untuk bertindak atas nama salah satu dompet Binance.
+Bayangkan kunci cadangan yang digandakan dan disembunyikan di blockchain itu sendiri.
+Menutup pintu depan tidak menyingkirkannya.
+Untuk menyiapkannya, mereka menandatangani 50 transaksi berturut-turut.
+Masing-masing tampak seperti pekerjaan rutin.
+Dan tidak ada satu orang pun di Binance yang bisa membatalkannya sendirian.
+Dompet itu membutuhkan tanda tangan beberapa pihak.
+Jadi Binance harus membangun jalan keluar saat itu juga.
+Transfer curian terakhir lolos pukul 23:56.
+2.962 ether.
+Pukul 00:10, kunci cadangan itu akhirnya dihancurkan.
+Empat jam setelah semuanya dimulai.
+Sekarang balapan dimulai.
+Lebih dari separuh jarahan bukan bitcoin atau ether.
+Itu stablecoin. Dolar digital.
+Dan dolar digital punya kelemahan.
+Perusahaan yang menerbitkannya bisa membekukannya.
+Tether membekukan koinnya 37 menit setelah koin itu masuk.
+Lebih dari 1,5 miliar dolar.
+Circle membekukan seluruh 823 juta dolar USDC-nya sebelum satu koin pun bergerak.
+Tapi dalam menit-menit pertama itu,
+para penyerang sudah menukar sekitar 786 juta dolar stablecoin ke aset yang tak bisa dibekukan siapa pun.
+Secara keseluruhan, 2,85 miliar dolar dibekukan atau dicegat.
+Hampir separuhnya.
+Salah satu pendiri Binance, Yi He, mengunggah kalimat yang dibutuhkan pasar.
+Dana pengguna aman.
+Binance akan menanggung semua kerugian akibat peretasan ini.
+Dalam dua hari, Binance mengatakan telah mengembalikan 98% koin yang hilang,
+dari kantongnya sendiri.
+Dua hari kemudian, FBI menyebut nama para pencurinya.
+Korea Utara, katanya.
+Sebuah unit yang disebutnya TraderTraitor.
+FBI menerbitkan lebih dari 600 alamat dompet
+dan meminta setiap perusahaan kripto di dunia memblokirnya.
+Separuh lainnya sudah kabur.
+Enam jam setelah pencurian,
+satu dompet di jaringan Tron mulai membagikan jumlah yang sangat kecil.
+Ke ratusan alamat yang benar-benar baru.
+Lalu ribuan. Sekitar 7.700 pada akhirnya.
+Di puncaknya, dompet itu mengirim satu transaksi setiap 3 detik.
+Selama dua hari.
+Dari sana, uang itu menyeberang ke blockchain lain lewat jembatan.
+Enam jembatan, dalam 2,5 jam.
+Jembatan mengunci koin di satu blockchain dan mengeluarkan koin yang setara di blockchain lain.
+Bagi siapa pun yang mengikuti jejaknya, uang itu tiba-tiba berganti bahasa.
+XRP keluar lewat layanan pertukaran bernama THORChain,
+sampai THORChain berulang kali menghentikannya.
+Solana dijual, diseberangkan lewat jembatan, dan diubah menjadi bitcoin.
+Sebagian ether masuk ke Tornado Cash.
+Layanan privasi bernama Privacy Cash menerima hampir 7 juta dolar,
+lalu menutup pintunya untuk setoran baru.
+Lalu, untuk sementara, semuanya sunyi.
+Pada 17 November, ia bangun.
+Dalam empat pagi, hampir 500.000 ether bergerak.
+Sekitar 860 juta dolar.
+Selalu dalam paket 12.000.
+Selalu di jendela waktu pagi yang sama.
+Ether itu ditukar menjadi bitcoin.
+Dan bitcoin itu masuk ke coinjoin.
+Kenapa bitcoin?
+Karena, tidak seperti dolar digital, tidak ada perusahaan yang bisa membekukannya.
+Coinjoin adalah satu transaksi besar bersama.
+Ratusan orang memasukkan koin dan mengeluarkan koin.
+Setelahnya, tak ada yang bisa bilang koin mana milik siapa.
+Pada pertengahan Desember, setidaknya 14.300 bitcoin dari pencurian ini telah melewatinya.
+Sekitar 830 juta dolar.
+Analis blockchain di Elliptic menghitung lebih dari 27.000 dompet,
+di 16 blockchain, dan sekitar 90.000 transaksi.
+Di Tron, setiap dolar dipindahkan sekitar 9 kali.
+Dan sekitar 16 juta dolar mendarat di dompet yang juga menyimpan uang dari pencurian bursa lain tahun ini.
+Peretasan Bitget.
+Pada bulan Desember, penjualan makin cepat.
+Satu dompet menjual 17.000 ether dalam sehari.
+Lalu 12.000. Lalu 26.000.
+38 juta dolar dalam 24 jam.
+Setiap paket menempuh jalan yang sama.
+Ether ke dolar. Dolar ke bitcoin.
+Bitcoin ke coinjoin.
+Pada 15 Desember, dompet itu masih memegang lebih dari 150.000 ether.
+Lalu tibalah bagian paling aneh.
+18.270 bitcoin yang diambil pada malam pertama,
+bernilai sekitar 1,5 miliar dolar hari itu, tidak bergerak.
+Tidak sekali pun.
+Bitcoin itu berada di 19 alamat yang diawasi seluruh dunia.
+Jika bergerak, setiap bursa yang bekerja dengan daftar FBI akan melihatnya.
+Sejauh yang terlihat di blockchain,
+tidak ada bagian dari uang ini yang terkonfirmasi dicairkan menjadi uang tunai.
+Belum.
+Chainalysis memperkirakan pencairan akan berlangsung hingga jauh ke tahun 2027.
+Pada 2025, stablecoin curian tersimpan di dompet terkait Korea Utara lebih dari sehari sebelum bergerak.
+Tahun ini, kata Chainalysis, rata-ratanya 29 menit.
+Hitungan mereka untuk sepanjang tahun: lebih dari 10 miliar dolar kripto dicuri.
+Sekitar dua pertiganya dalam satu malam ini.
+Dan Korea Utara, kata mereka, berada di balik sekitar 8 miliar dolar di antaranya.
+Nasabah Binance mendapat penggantian penuh.
+Pada 26 November, semua penarikan dibuka kembali.
+Tagihannya dibayar Binance sendiri, dari cadangannya sendiri.
+Jadi, ke mana perginya 6,3 miliar dolar itu?
+Hampir separuhnya dibekukan dalam hitungan jam.
+Setumpuk bitcoin diam tak bergerak, menunggu.
+Dan sisanya melewati ribuan dompet,
+beberapa jembatan, dan sebuah mixer yang tak pernah bertanya milik siapa uang itu.
+Semua ini tidak membutuhkan keajaiban.
+Tidak ada blockchain yang dibobol.
+Yang patah adalah kepercayaan seseorang kepada orang asing yang menawarinya pekerjaan.
+Semuanya dimulai dengan wawancara kerja dan sebuah tes yang dijalankan di komputer yang salah.
+Ini Siphon Files.
+Setiap klaim dalam video ini bersumber di deskripsi.

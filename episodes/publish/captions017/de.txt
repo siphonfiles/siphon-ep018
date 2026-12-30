@@ -1,0 +1,163 @@
+Am 17. Dezember bekam eine Firma in der indischen Stadt Pune eine SMS von ihrer Bank.
+450.000 Rupien (₹4,5 Lakh) hatten gerade ihr Konto verlassen.
+Niemand in der Firma hatte sie überwiesen.
+Sie schrieben der Bank.
+Die Techniker der Bank machten sich auf die Suche.
+Und die kleine Überweisung entpuppte sich als Ende eines sehr langen Fadens.
+In vier Tagen hatten mehr als 1.100 Überweisungen die Bank of Maharashtra verlassen,
+eine der staatlichen Banken Indiens.
+925 Millionen Rupien (₹92,54 Crore).
+Rund 10 Millionen Dollar.
+Verschickt an Konten bei 57 verschiedenen Banken.
+Unter den geplünderten Konten: ein staatlicher Fonds für Landstraßen
+und Indiens Cricket-Verband.
+Niemand hat auf einen bösen Link geklickt.
+Niemand hat ein Passwort verraten.
+Wie kam das Geld also raus, und wohin ging es?
+Die Bank of Maharashtra gibt es seit 1935.
+Ihr Hauptsitz ist in Pune, und sie gehört dem indischen Staat.
+Große Firmen und Behörden zahlen Leute nicht einzeln.
+Sie laden eine ganze Liste hoch, und die Bank überweist.
+Bei der Bank of Maharashtra heißt dieser Dienst MahaPay.
+Und weil ein einziger Upload Millionen bewegen kann,
+ist er geschützt wie eine Tür mit zwei Schlüsseln.
+Der erste Schlüssel ist eine Person, der sogenannte Maker.
+Der Maker bereitet die Zahlung vor.
+Der zweite Schlüssel ist eine andere Person, der Checker.
+Der Checker gibt sie frei.
+Eine Person kann nie beides tun.
+Genau darum geht es.
+Und dazu kommt ein Einmalpasswort,
+geschickt an das Handy des Kunden, bevor irgendetwas rausgeht.
+Zwei Menschen und ein Code.
+Jahrelang reichte das.
+Am Montag, dem 14. Dezember, ging die erste unerlaubte Zahlung raus.
+Laut Polizei waren die Angreifer in die eigenen Systeme der Bank eingedrungen.
+Nicht in das Handy eines Kunden.
+Nicht in den Laptop eines Kunden. In die Bank.
+Laut den vorläufigen Ermittlungen, über die die indische Presse berichtete,
+änderten sie, wer was freigeben durfte.
+Eine einzige Identität, so der Vorwurf, hielt am Ende beide Schlüssel.
+Die Ermittler fanden einen Benutzernamen, den niemand erklären konnte.
+Fünf Buchstaben. TMPOS.
+Und die Einmalpasswörter?
+Laut Polizei wurde auch dieser Schritt manipuliert.
+Die Zahlungen gingen durch, ohne dass die echten Kontoinhaber sie je bestätigten.
+Vier Tage lang schickte die Bank also Geld raus,
+und jede Prüfung, die sie machte, sagte Ja.
+Überweisung um Überweisung. 1.113 Stück.
+Nicht eine große Überweisung.
+Hunderte und Aberhunderte kleinere, verteilt auf vier Tage.
+Das meiste kam von einem einzigen Konto: einem Fonds der Regierung von Maharashtra, der Straßen in Dörfern bezahlt.
+Rund 860 Millionen Rupien (₹86,14 Crore).
+Weitere 39 Millionen (₹3,92 Crore) kamen von einem Konto des BCCI,
+der Organisation, die Cricket in Indien leitet.
+Wie die Angreifer zuerst hineinkamen, ist noch unbekannt.
+Und vier Tage lang merkte niemand in der Bank etwas.
+Es war nicht die Überwachung der Bank, die es bemerkte.
+Es war ein Kunde.
+Eine Firma in Pune mit eingeschalteten SMS-Benachrichtigungen
+sah am 17. Dezember eine Abbuchung, die sie nicht kannte.
+Sie schrieb der Bank: Diese Zahlung haben wir nie gemacht.
+Das Software-Team der Bank öffnete MahaPay.
+Und fand die Spur.
+Am 18. Dezember ging die Bank zur Polizei.
+Am 19. Dezember informierte sie die Börsen.
+Diese erste Mitteilung sagte nicht, wie viel fehlte.
+Sie sagte, die Auswirkungen seien voraussichtlich nicht wesentlich.
+Am nächsten Handelstag fiel die Aktie der Bank um etwa 6 %.
+Am 20. Dezember veröffentlichte der Cricket-Verband eine eigene Erklärung.
+Die Bank hatte jede Rupie zurückgezahlt.
+Der Verband hatte nichts verloren.
+Er fügte hinzu, der Angriff habe die Systeme der Bank getroffen,
+nicht seine eigenen Kontrollen, die zwei Unterschriften verlangen.
+Auch der Straßenfonds wurde wieder aufgefüllt.
+Rund 860 Millionen Rupien (₹86,14 Crore), von der Bank zurückgezahlt.
+Die Kunden wurden also entschädigt.
+Was bedeutet: Das Geld, das jetzt fehlt, gehört der Bank.
+Und dieses Geld war schon unterwegs.
+Die Überweisungen gingen nicht auf ein einziges Konto.
+Sie gingen an Konten bei 57 Banken.
+Viele davon, sagt die Polizei, sind sogenannte Geldesel-Konten.
+Ein Geldesel-Konto ist ein vermietetes Bankkonto.
+Der Inhaber bekommt eine Provision.
+Jemand anderes nutzt es, um Geld zu verschieben.
+Die Ermittler haben inzwischen mehr als 71.000 Konten markiert.
+Über 35.000 sind eingefroren.
+Die ersten sechs Festgehaltenen hatten laut Polizei
+zusammen mehr als 100 Millionen Rupien (₹10 Crore) erhalten.
+Aber viel von dem Geld blieb nicht lange digital.
+Punes Polizeichef sagt, rund 510 Millionen Rupien (₹51 Crore) seien bar abgehoben worden.
+Mehr als die Hälfte von allem.
+Und sobald Bargeld eine Filiale verlässt, wird es viel schwerer, ihm zu folgen.
+In 13 Bundesstaaten. Maharashtra. Kerala.
+Karnataka. Delhi. Gujarat.
+Geldautomaten haben Tageslimits.
+Also kam das meiste, rund 450 Millionen,
+am Schalter raus, mit Schecks und Auszahlungsbelegen.
+Gewöhnliche Filialen. Gewöhnliche Formulare.
+Echte Namen auf echten Konten.
+Ein Teil des Rests, sagen die Ermittler, wurde in Krypto umgewandelt.
+Sie verfolgen Wallets und Börsenkonten.
+Bisher eingefroren: rund 210 Millionen Rupien (₹21 Crore).
+Also ist etwa ein Viertel gestoppt.
+Mehr als die Hälfte ist Bargeld.
+Und irgendwo hat es jemand.
+Das ist der Teil, der in Indien Schlagzeilen machte.
+Am 4. Dezember, zehn Tage vor der ersten Überweisung,
+hatte der Chef der indischen Zentralbank öffentlich vor Cyberangriffen auf Banken gewarnt.
+Am 19. November, fast einen Monat vor dem Angriff,
+leitete Indiens stellvertretender nationaler Sicherheitsberater ein Treffen zu Cyberbedrohungen für Banken.
+Die Zentralbank war dabei.
+Die nationale Cyberbehörde war dabei.
+Die Banken waren dabei.
+Eine Liste verdächtiger Internetadressen wurde verteilt,
+mit einer Anweisung: Verstärkt eure Abwehr und achtet auf diese hier.
+Laut dem Indian Express
+standen einige der gegen die Bank of Maharashtra genutzten Adressen auf dieser Liste.
+Adressen, die nach China und Hongkong zurückverfolgt wurden.
+Eine Adresse zeigt, woher eine Verbindung kommt.
+Nicht, wer dahintersteckt.
+Niemand wurde öffentlich als Angreifer identifiziert.
+Wochen zuvor hatte Indiens Cyberbehörde auch vor einer Gruppe gewarnt, die sie Crafty Falcon nennt
+und die öffentliche KI-Werkzeuge nutzt, um Angriffe auf Zahlungssysteme zu automatisieren.
+Keine offizielle Quelle hat diese Gruppe mit diesem Fall in Verbindung gebracht.
+Was die Quellen nicht sagen: was die Bank mit der Liste gemacht hat.
+Und Pune hat das schon einmal erlebt.
+Im August 2018 verlor eine andere Bank in Pune, Cosmos,
+in zwei Tagen rund 940 Millionen Rupien (₹94,42 Crore).
+Damals kamen die Angreifer über das System, das mit den Geldautomaten kommuniziert.
+Mit geklonten Karten wurde in mehr als 20 Ländern Geld abgehoben.
+Acht Jahre später, fast dieselbe Summe.
+Eine andere Tür.
+Die Polizei in Pune setzte 200 Leute auf den Fall an.
+Am 27. Dezember gab es die ersten Festnahmen.
+Ein Paar, festgenommen in Pune.
+Bis dahin hatte die Polizei mehr als 16 Personen befragt.
+Die Polizei wirft ihnen vor, rund 13 Millionen Rupien (₹1,30 Crore) des gestohlenen Geldes genutzt zu haben.
+Und wirft dem Paar vor, über Mittelsleute an Bankkonten gekommen zu sein,
+indem es den Inhabern eine Provision anbot, getarnt als Investition.
+Am nächsten Tag zwei weitere.
+Zwei Männer aus Barmer in Rajasthan, beschuldigt, Bargeld abgehoben zu haben.
+Vier Menschen festgenommen.
+Alle bisher auf dem Weg, den das Geld nach draußen nahm.
+Keinem wird vorgeworfen, in die Bank eingebrochen zu sein.
+Die Leute, die in die Systeme der Bank gelangten,
+die die Schlüssel umschrieben, wurden nicht benannt.
+Die Polizei verfolgt das Geld weiter, auch das Krypto.
+Die Ermittlungen laufen.
+Also, Stand Ende Dezember.
+925 Millionen Rupien (₹92,54 Crore) raus, in vier Tagen.
+Jeder Kunde entschädigt, von der Bank.
+Mehr als die Hälfte des Geldes bar abgehoben.
+Etwa ein Viertel eingefroren.
+Vier Festnahmen, auf der Bargeldseite.
+Die Tür selbst: immer noch ein Rätsel.
+Und die, die wirklich eingebrochen sind? Keine Namen.
+Keine Gesichter. Keine Festnahmen.
+Und wenn dir jemand Geld anbietet, um dein Bankkonto zu nutzen,
+weißt du jetzt, wofür.
+Alles begann mit einer einzigen SMS
+über rund 450.000 Rupien, die eine Firma nicht ignorieren wollte.
+Das ist Siphon Files.
+Jede Aussage in diesem Video ist in der Beschreibung belegt.

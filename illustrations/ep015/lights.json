@@ -1,0 +1,236 @@
+{
+ "a10_hourglass_desk": [
+  572,
+  25,
+  196,
+  "flicker"
+ ],
+ "a1_home_desk_night_laptop": [
+  1149,
+  329,
+  139,
+  "flicker"
+ ],
+ "a1b_dev_back_view": [
+  1560,
+  539,
+  144,
+  "flicker"
+ ],
+ "a1c_laptop_it_box": [
+  49,
+  311,
+  87,
+  "flicker"
+ ],
+ "a2_phone_message_glow": [
+  406,
+  10,
+  85,
+  "slow"
+ ],
+ "a3_video_call_blur": [
+  63,
+  289,
+  97,
+  "flicker"
+ ],
+ "a3b_fake_lobby": [
+  772,
+  454,
+  70,
+  "slow"
+ ],
+ "a6_camera_wrong_way": [
+  464,
+  567,
+  110,
+  "flicker"
+ ],
+ "a7_wall_of_padlocks": [
+  810,
+  578,
+  85,
+  "slow"
+ ],
+ "a8_three_desks_glow": [
+  1007,
+  438,
+  70,
+  "slow"
+ ],
+ "a9_token_card_lamp": [
+  1666,
+  168,
+  220,
+  "flicker"
+ ],
+ "b1_empty_chair_screen": [
+  563,
+  405,
+  124,
+  "flicker"
+ ],
+ "b2_coin_waterfall": [
+  947,
+  146,
+  70,
+  "slow"
+ ],
+ "b3_control_room_red": [
+  1710,
+  615,
+  110,
+  "flicker"
+ ],
+ "b5_key_in_glass_block": [
+  1149,
+  869,
+  70,
+  "slow"
+ ],
+ "b7_round_table_empty_chairs": [
+  902,
+  101,
+  215,
+  "flicker"
+ ],
+ "b9_key_in_forge": [
+  1072,
+  815,
+  85,
+  "slow"
+ ],
+ "d10_conveyor_coins": [
+  1706,
+  272,
+  70,
+  "slow"
+ ],
+ "d10b_lock_no_keyhole": [
+  1258,
+  410,
+  70,
+  "slow"
+ ],
+ "d14_pinball_ball": [
+  44,
+  868,
+  70,
+  "slow"
+ ],
+ "d1_lantern_splits": [
+  577,
+  429,
+  96,
+  "flicker"
+ ],
+ "d2_dots_spread_map": [
+  721,
+  632,
+  70,
+  "slow"
+ ],
+ "d6_coin_washing_machine": [
+  862,
+  842,
+  70,
+  "slow"
+ ],
+ "d6b_shutter_closed": [
+  971,
+  132,
+  106,
+  "flicker"
+ ],
+ "d9_identical_crates": [
+  352,
+  39,
+  130,
+  "flicker"
+ ],
+ "e10_world_map_control": [
+  939,
+  301,
+  210,
+  "flicker"
+ ],
+ "e12_open_door_daylight": [
+  928,
+  430,
+  93,
+  "flicker"
+ ],
+ "e13_company_safe_open": [
+  762,
+  272,
+  172,
+  "flicker"
+ ],
+ "e3_three_steps_light": [
+  1842,
+  760,
+  70,
+  "slow"
+ ],
+ "e6_coin_pile_spotlight": [
+  1081,
+  862,
+  186,
+  "flicker"
+ ],
+ "e7_row_of_safes_cameras": [
+  1004,
+  21,
+  70,
+  "slow"
+ ],
+ "e8_closed_teller_window": [
+  573,
+  183,
+  91,
+  "flicker"
+ ],
+ "f1_empty_vault_dust": [
+  488,
+  82,
+  70,
+  "slow"
+ ],
+ "f4_maze_from_above": [
+  713,
+  40,
+  70,
+  "slow"
+ ],
+ "f5_kitchen_laptop_offer": [
+  1669,
+  259,
+  120,
+  "flicker"
+ ],
+ "f6_door_closing_light": [
+  1176,
+  976,
+  70,
+  "slow"
+ ],
+ "t2_ops_monitor_scroll": [
+  101,
+  628,
+  90,
+  "flicker"
+ ],
+ "t3_vault_door_open_datacenter": [
+  886,
+  191,
+  91,
+  "flicker"
+ ],
+ "t4_trading_floor_alarm": [
+  1237,
+  582,
+  70,
+  "slow"
+ ]
+}

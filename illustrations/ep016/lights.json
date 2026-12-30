@@ -1,0 +1,224 @@
+{
+ "a3_basement_stairs": [
+  850,
+  194,
+  78,
+  "slow"
+ ],
+ "a4_box_wall_closed": [
+  1087,
+  108,
+  128,
+  "flicker"
+ ],
+ "a5_open_box_valuables": [
+  894,
+  323,
+  85,
+  "slow"
+ ],
+ "a6_envelope_cash": [
+  1744,
+  35,
+  73,
+  "slow"
+ ],
+ "a7_insurance_paper": [
+  1225,
+  19,
+  98,
+  "flicker"
+ ],
+ "a8_scale_coins": [
+  632,
+  612,
+  70,
+  "slow"
+ ],
+ "b1_car_park_level": [
+  955,
+  302,
+  75,
+  "slow"
+ ],
+ "b3_corridor_cameras": [
+  905,
+  192,
+  70,
+  "slow"
+ ],
+ "b3b_shadow_on_wall": [
+  534,
+  330,
+  70,
+  "slow"
+ ],
+ "b4_silicone_lock": [
+  920,
+  490,
+  70,
+  "slow"
+ ],
+ "b5_archive_shelves": [
+  932,
+  103,
+  70,
+  "slow"
+ ],
+ "b6_core_drill": [
+  756,
+  456,
+  72,
+  "slow"
+ ],
+ "b7_crawl_hole_vault": [
+  796,
+  489,
+  70,
+  "slow"
+ ],
+ "b8_smoke_detector": [
+  905,
+  314,
+  70,
+  "slow"
+ ],
+ "c10_hair_evidence": [
+  1101,
+  806,
+  74,
+  "slow"
+ ],
+ "c12_vault_chaos": [
+  798,
+  36,
+  146,
+  "flicker"
+ ],
+ "c2_afternoon_light": [
+  1189,
+  101,
+  145,
+  "flicker"
+ ],
+ "c5_scattered_jewelry": [
+  671,
+  398,
+  75,
+  "slow"
+ ],
+ "d10b_sport_rim": [
+  1405,
+  31,
+  70,
+  "slow"
+ ],
+ "d11_phone_ringing": [
+  997,
+  650,
+  70,
+  "slow"
+ ],
+ "d2b_rising_graph": [
+  1504,
+  131,
+  176,
+  "flicker"
+ ],
+ "d3_incident_room": [
+  1703,
+  545,
+  70,
+  "slow"
+ ],
+ "d3b_files_stack": [
+  1557,
+  267,
+  70,
+  "slow"
+ ],
+ "d5b_white_van": [
+  1381,
+  539,
+  70,
+  "slow"
+ ],
+ "d7_fingerprint_powder": [
+  1358,
+  331,
+  135,
+  "flicker"
+ ],
+ "d7b_shoe_print": [
+  533,
+  634,
+  95,
+  "flicker"
+ ],
+ "d8b_viewing_table": [
+  1676,
+  396,
+  70,
+  "slow"
+ ],
+ "d9_tv_studio": [
+  925,
+  39,
+  111,
+  "flicker"
+ ],
+ "e10_alarm_panel_old": [
+  1071,
+  517,
+  70,
+  "slow"
+ ],
+ "e8_report_binder": [
+  1308,
+  43,
+  184,
+  "flicker"
+ ],
+ "f1_vault_now_empty": [
+  684,
+  82,
+  161,
+  "flicker"
+ ],
+ "f2_three_objects": [
+  1197,
+  559,
+  70,
+  "slow"
+ ],
+ "f5_alarm_dawn_return": [
+  729,
+  351,
+  70,
+  "slow"
+ ],
+ "t1_alarm_light_dark_bank": [
+  724,
+  343,
+  70,
+  "slow"
+ ],
+ "t3_roll_shutter_closed": [
+  501,
+  205,
+  70,
+  "slow"
+ ],
+ "t6_cash_gold_pile": [
+  1277,
+  49,
+  95,
+  "flicker"
+ ],
+ "t6b_vault_hole_beam": [
+  516,
+  509,
+  70,
+  "slow"
+ ]
+}

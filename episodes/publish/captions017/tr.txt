@@ -1,0 +1,163 @@
+17 Aralık'ta Hindistan'ın Pune kentindeki bir şirket, bankasından bir SMS aldı.
+Hesabından az önce 450.000 rupi (₹4,5 lakh) çıkmıştı.
+Şirkette kimse o parayı göndermemişti.
+Bankaya yazdılar.
+Bankanın mühendisleri araştırmaya başladı.
+Ve o küçük havale, çok uzun bir ipin ucu çıktı.
+Dört günde Bank of Maharashtra'dan 1.100'den fazla havale çıkmıştı,
+Hindistan'ın devlet bankalarından birinden.
+925 milyon rupi (₹92,54 crore).
+Yaklaşık 10 milyon dolar.
+57 farklı bankadaki hesaplara gönderildi.
+Boşaltılan hesaplar arasında: kırsal yollar için bir devlet fonu
+ve Hindistan'ın kriket federasyonu.
+Kimse kötü bir linke tıklamadı.
+Kimse şifresini vermedi.
+Peki para nasıl çıktı ve nereye gitti?
+Bank of Maharashtra 1935'ten beri var.
+Genel merkezi Pune'de ve sahibi Hindistan devleti.
+Büyük şirketler ve devlet kurumları insanlara tek tek ödeme yapmaz.
+Bütün bir listeyi yükler, banka da gönderir.
+Bank of Maharashtra'da bu hizmetin adı MahaPay.
+Ve tek bir yükleme milyonları taşıyabildiği için,
+iki anahtarlı bir kapı gibi korunur.
+İlk anahtar, "maker" denen bir kişi.
+Maker ödemeyi hazırlar.
+İkinci anahtar başka bir kişi, "checker".
+Checker onaylar.
+Bir kişi asla ikisini birden yapamaz.
+Bütün mesele bu.
+Üstüne bir de tek kullanımlık şifre,
+bir şey çıkmadan önce müşterinin kendi telefonuna gönderilir.
+İki kişi ve bir kod.
+Yıllarca bu yetti.
+14 Aralık Pazartesi günü ilk izinsiz ödeme çıktı.
+Polis, saldırganların bankanın kendi sistemlerine girdiğini söylüyor.
+Bir müşterinin telefonuna değil.
+Bir müşterinin dizüstü bilgisayarına değil. Bankaya.
+Hindistan basınında yer alan ön soruşturmaya göre,
+kimin neyi onaylayabileceğini değiştirdiler.
+İddiaya göre tek bir kimlik sonunda iki anahtarı birden tuttu.
+Müfettişler kimsenin açıklayamadığı bir kullanıcı adı buldu.
+Beş harf. TMPOS.
+Peki tek kullanımlık şifreler?
+Polis bu adımın da kurcalandığını söylüyor.
+Ödemeler, gerçek hesap sahipleri hiç onaylamadan geçti.
+Yani dört gün boyunca banka para gönderdi
+ve yaptığı her kontrol evet dedi.
+Havale üstüne havale. Tam 1.113 tane.
+Tek bir büyük havale değil.
+Dört güne yayılmış yüzlerce, yüzlerce küçük havale.
+Paranın çoğu tek bir hesaptan çıktı: köylerdeki yollar için ödeme yapan bir Maharashtra hükümeti fonu.
+Yaklaşık 860 milyon rupi (₹86,14 crore).
+39 milyon (₹3,92 crore) daha, Hindistan'da kriketi yöneten kurum
+BCCI'ye bağlı bir hesaptan çıktı.
+Saldırganların ilk olarak nasıl girdiği hâlâ bilinmiyor.
+Ve dört gün boyunca bankada kimse fark etmedi.
+Bunu fark eden bankanın izleme sistemi değildi.
+Bir müşteriydi.
+SMS bildirimleri açık olan Pune'deki bir şirket,
+17 Aralık'ta tanımadığı bir çekim gördü.
+Bankaya yazdı: bu ödemeyi biz hiç yapmadık.
+Bankanın yazılım ekibi MahaPay'i açtı.
+Ve izi buldu.
+18 Aralık'ta banka polise gitti.
+19 Aralık'ta borsaları bilgilendirdi.
+O ilk açıklama ne kadar paranın gittiğini söylemiyordu.
+Etkinin önemli olmasının beklenmediğini söylüyordu.
+Bir sonraki işlem gününde bankanın hisseleri yaklaşık %6 düştü.
+20 Aralık'ta kriket federasyonu kendi açıklamasını yaptı.
+Banka her rupiyi geri koymuştu.
+Federasyon hiçbir şey kaybetmemişti.
+Saldırının federasyonun kendi kontrollerini değil, bankanın sistemlerini vurduğunu ekledi;
+federasyonun kontrolleri iki kişinin imzasını gerektiriyor.
+Köy yollarının parası da geri geldi.
+Yaklaşık 860 milyon rupi (₹86,14 crore), banka tarafından geri kondu.
+Yani müşterilerin zararı karşılandı.
+Bu da şu demek: Şu an eksik olan para bankanın.
+Ve o para çoktan yola çıkmıştı.
+Havaleler tek bir hesaba gitmedi.
+57 bankadaki hesaplara gitti.
+Polise göre bunların çoğu, müfettişlerin para katırı hesabı dediği hesaplar.
+Para katırı hesabı, kiraya verilmiş bir banka hesabıdır.
+Sahibi bir komisyon alır.
+Başka biri onu para taşımak için kullanır.
+Müfettişler şimdiye kadar 71.000'den fazla hesabı işaretledi.
+35.000'den fazlası donduruldu.
+Polise göre ilk gözaltına alınan altı kişi
+toplamda 100 milyon rupiden (₹10 crore) fazla para almıştı.
+Ama paranın büyük kısmı uzun süre dijital kalmadı.
+Pune polis komiseri, yaklaşık 510 milyon rupinin (₹51 crore) nakit çekildiğini söylüyor.
+Tüm paranın yarısından fazlası.
+Ve nakit bir şubeden çıktığında, onu takip etmek çok daha zorlaşır.
+13 eyalette. Maharashtra. Kerala.
+Karnataka. Delhi. Gujarat.
+ATM'lerin günlük limitleri var.
+Bu yüzden çoğu, yaklaşık 450 milyon,
+gişeden, çeklerle ve para çekme fişleriyle çıktı.
+Sıradan şubeler. Sıradan formlar.
+Gerçek hesaplarda gerçek isimler.
+Müfettişlere göre kalanın bir kısmı kriptoya çevrildi.
+Cüzdanları ve borsa hesaplarını takip ediyorlar.
+Şimdiye kadar dondurulan: yaklaşık 210 milyon rupi (₹21 crore).
+Yani kabaca dörtte biri durduruldu.
+Yarısından fazlası nakit.
+Ve bir yerlerde, biri onu tutuyor.
+İşte Hindistan'da manşet olan kısım.
+4 Aralık'ta, ilk havaleden on gün önce,
+Hindistan merkez bankası başkanı bankalara yönelik siber tehditler konusunda kamuoyu önünde uyarmıştı.
+19 Kasım'da, saldırıdan neredeyse bir ay önce,
+Hindistan'ın ulusal güvenlik danışman yardımcısı bankalara yönelik siber tehditler üzerine bir toplantıya başkanlık etti.
+Merkez bankası oradaydı.
+Ulusal siber güvenlik ajansı oradaydı.
+Bankalar oradaydı.
+Şüpheli internet adreslerinden oluşan bir liste dağıtıldı,
+bir talimatla: savunmanızı güçlendirin ve bunları izleyin.
+Indian Express'e göre,
+Bank of Maharashtra'ya karşı kullanılan adreslerden bazıları o listedeydi.
+Çin ve Hong Kong'a uzanan adresler.
+Bir adres, bağlantının nereden geldiğidir.
+Arkasında kimin olduğu değildir.
+Hiç kimse kamuoyu önünde saldırgan olarak tanımlanmadı.
+Haftalar önce Hindistan'ın siber ajansı, Crafty Falcon dediği bir grup hakkında da uyarmıştı;
+grup, ödeme sistemlerine saldırıları otomatikleştirmek için herkese açık yapay zeka araçları kullanıyor.
+Hiçbir resmi kaynak o grubu bu davayla ilişkilendirmedi.
+Kaynakların söylemediği şey, bankanın o listeyle ne yaptığı.
+Ve Pune bunu daha önce de gördü.
+Ağustos 2018'de aynı şehirdeki başka bir banka, Cosmos,
+iki günde yaklaşık 940 milyon rupi (₹94,42 crore) kaybetti.
+O sefer saldırganlar ATM'lerle iletişim kuran sistemden girdi.
+Klonlanmış kartlarla 20'den fazla ülkede para çekildi.
+Sekiz yıl sonra, neredeyse aynı miktar.
+Farklı bir kapı.
+Pune polisi davaya 200 kişiyi verdi.
+27 Aralık'ta ilk tutuklamaları yaptı.
+Pune'de yakalanan bir çift.
+O zamana kadar polis 16'dan fazla kişiyi sorgulamıştı.
+Polis, çiftin çalınan paradan yaklaşık 13 milyon rupi (₹1,30 crore) kullandığını iddia ediyor.
+Ve çiftin, aracılar üzerinden banka hesapları bulduğunu iddia ediyor;
+hesap sahiplerine yatırım kılığında bir komisyon teklif ederek.
+Ertesi gün iki kişi daha.
+Rajasthan'daki Barmer'den iki adam, nakit çekmekle suçlanıyor.
+Dört kişi tutuklandı.
+Hepsi, şimdilik, paranın çıkış yolunda.
+Hiçbiri bankaya girmekle suçlanmıyor.
+Bankanın sistemlerine girenler,
+anahtarları yeniden yazanlar, isimlendirilmedi.
+Polis parayı, kripto dahil, takip etmeye devam ediyor.
+Soruşturma sürüyor.
+Yani, aralık sonu itibarıyla.
+Dört günde 925 milyon rupi (₹92,54 crore) çıktı.
+Her müşterinin parası banka tarafından iade edildi.
+Paranın yarısından fazlası nakit olarak gitti.
+Yaklaşık dörtte biri donduruldu.
+Dört tutuklama, nakit tarafında.
+Kapının kendisi hâlâ bir sır.
+Peki gerçekten içeri girenler? İsim yok.
+Yüz yok. Tutuklama yok.
+Ve biri size banka hesabınızı kullanmak için para teklif ederse,
+artık ne için olduğunu biliyorsunuz.
+Her şey tek bir SMS ile başladı:
+bir şirketin görmezden gelmeyi reddettiği, yaklaşık 450.000 rupilik bir SMS.
+Bu, Siphon Files.
+Bu videodaki her iddianın kaynağı açıklamada.

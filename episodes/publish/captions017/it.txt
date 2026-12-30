@@ -1,0 +1,163 @@
+Il 17 dicembre, un'azienda della città indiana di Pune ricevette un SMS dalla sua banca.
+450.000 rupie (₹4,5 lakh) erano appena uscite dal suo conto.
+Nessuno in azienda le aveva inviate.
+Scrissero alla banca.
+Gli ingegneri della banca si misero a cercare.
+E quel piccolo bonifico si rivelò la fine di un filo lunghissimo.
+In quattro giorni, oltre 1.100 bonifici erano usciti da Bank of Maharashtra,
+una delle banche statali dell'India.
+925 milioni di rupie (₹92,54 crore).
+Circa 10 milioni di dollari.
+Inviati a conti in 57 banche diverse.
+Tra i conti svuotati: un fondo statale per le strade rurali
+e la federazione indiana di cricket.
+Nessuno ha cliccato su un link sospetto.
+Nessuno ha dato una password.
+Allora come sono usciti i soldi, e dove sono finiti?
+Bank of Maharashtra esiste dal 1935.
+La sede è a Pune, ed è di proprietà dello Stato indiano.
+Le grandi aziende e gli enti pubblici non pagano le persone una alla volta.
+Caricano un'intera lista, e la banca la invia.
+In Bank of Maharashtra, quel servizio si chiama MahaPay.
+E poiché un solo caricamento può spostare milioni,
+è protetto come una porta con due chiavi.
+La prima chiave è una persona chiamata «maker».
+Il maker prepara il pagamento.
+La seconda chiave è un'altra persona, il «checker».
+Il checker lo approva.
+Una sola persona non può mai fare entrambe le cose.
+È proprio questo il punto.
+E in più, una password monouso,
+inviata al telefono del cliente, prima che parta qualsiasi cosa.
+Due persone e un codice.
+Per anni, è bastato.
+Lunedì 14 dicembre partì il primo pagamento non autorizzato.
+La polizia dice che gli aggressori erano entrati nei sistemi stessi della banca.
+Non nel telefono di un cliente.
+Non nel portatile di un cliente. Nella banca.
+Secondo l'indagine preliminare riportata dalla stampa indiana,
+cambiarono chi poteva approvare cosa.
+Una sola identità, sostengono, finì per avere entrambe le chiavi.
+Gli investigatori trovarono un nome utente che nessuno sapeva spiegare.
+Cinque lettere. TMPOS.
+E le password monouso?
+La polizia dice che anche quel passaggio fu manomesso.
+I pagamenti passarono senza che i veri titolari li confermassero mai.
+Così, per quattro giorni, la banca inviò denaro,
+e ogni controllo che faceva diceva sì.
+Bonifico dopo bonifico. 1.113 in tutto.
+Non un unico grande bonifico.
+Centinaia e centinaia di bonifici più piccoli, distribuiti su quattro giorni.
+La maggior parte uscì da un solo conto: un fondo del governo del Maharashtra che paga le strade nei villaggi.
+Circa 860 milioni di rupie (₹86,14 crore).
+Altri 39 milioni (₹3,92 crore) uscirono da un conto legato al BCCI,
+l'ente che gestisce il cricket in India.
+Come gli aggressori siano entrati la prima volta non si sa ancora.
+E per quattro giorni nessuno in banca se ne accorse.
+Non fu il monitoraggio della banca ad accorgersene.
+Fu un cliente.
+Un'azienda di Pune, con gli avvisi SMS attivi,
+vide il 17 dicembre un addebito che non riconosceva.
+Scrisse alla banca: noi non abbiamo mai fatto questo pagamento.
+Il team software della banca aprì MahaPay.
+E trovò la traccia.
+Il 18 dicembre, la banca andò alla polizia.
+Il 19 dicembre, informò le borse.
+Quella prima comunicazione non diceva quanto mancasse.
+Diceva che l'impatto non doveva essere significativo.
+Alla seduta successiva, le azioni della banca scesero di circa il 6%.
+Il 20 dicembre, la federazione di cricket diffuse un proprio comunicato.
+La banca aveva restituito ogni rupia.
+La federazione non aveva perso nulla.
+Aggiunse che l'attacco aveva colpito i sistemi della banca,
+non i suoi controlli, che richiedono due firme.
+Anche il fondo per le strade fu reintegrato.
+Circa 860 milioni di rupie (₹86,14 crore), restituiti dalla banca.
+Quindi i clienti furono rimborsati.
+Il che significa che i soldi che mancano ora sono della banca.
+E quei soldi si stavano già muovendo.
+I bonifici non andarono su un solo conto.
+Andarono su conti in 57 banche.
+Molti di questi, dice la polizia, sono quelli che gli investigatori chiamano conti mulo.
+Un conto mulo è un conto bancario dato in affitto.
+Il titolare riceve una commissione.
+Qualcun altro lo usa per spostare denaro.
+Gli investigatori hanno ormai segnalato oltre 71.000 conti.
+Più di 35.000 sono congelati.
+Le prime sei persone fermate avevano ricevuto, secondo la polizia,
+oltre 100 milioni di rupie (₹10 crore) in totale.
+Ma gran parte dei soldi non rimase digitale a lungo.
+Il commissario di polizia di Pune dice che circa 510 milioni di rupie (₹51 crore) furono prelevati in contanti.
+Più della metà del totale.
+E una volta che il contante esce da una filiale, seguirlo diventa molto più difficile.
+In 13 stati. Maharashtra. Kerala.
+Karnataka. Delhi. Gujarat.
+Gli sportelli automatici hanno limiti giornalieri.
+Così la maggior parte, circa 450 milioni,
+uscì allo sportello, con assegni e moduli di prelievo.
+Filiali normali. Moduli normali.
+Nomi veri su conti veri.
+Parte del resto, dicono gli investigatori, fu trasformata in cripto.
+Stanno tracciando wallet e conti sugli exchange.
+Congelato finora: circa 210 milioni di rupie (₹21 crore).
+Quindi più o meno un quarto è bloccato.
+Più della metà è contante.
+E da qualche parte, qualcuno lo tiene.
+Ecco la parte che ha fatto notizia in India.
+Il 4 dicembre, dieci giorni prima del primo bonifico,
+il governatore della banca centrale indiana aveva avvertito in pubblico delle minacce informatiche alle banche.
+Il 19 novembre, quasi un mese prima dell'attacco,
+il vice consigliere per la sicurezza nazionale dell'India presiedette una riunione sulle minacce informatiche alle banche.
+C'era la banca centrale.
+C'era l'agenzia nazionale per la cybersicurezza.
+C'erano le banche.
+Fu distribuita una lista di indirizzi internet sospetti,
+con un'istruzione: rafforzate le difese e tenete d'occhio questi.
+Secondo l'Indian Express,
+alcuni degli indirizzi usati contro Bank of Maharashtra erano su quella lista.
+Indirizzi ricondotti a Cina e Hong Kong.
+Un indirizzo indica da dove arriva una connessione.
+Non chi c'è dietro.
+Nessuno è stato identificato pubblicamente come l'aggressore.
+Settimane prima, l'agenzia informatica indiana aveva anche avvertito di un gruppo che chiama Crafty Falcon,
+che usa strumenti di IA pubblici per automatizzare attacchi ai sistemi di pagamento.
+Nessuna fonte ufficiale ha collegato quel gruppo a questo caso.
+Quello che le fonti non dicono è cosa abbia fatto la banca con la lista.
+E Pune l'ha già visto.
+Nell'agosto 2018, un'altra banca di Pune, Cosmos,
+perse circa 940 milioni di rupie (₹94,42 crore) in due giorni.
+Quella volta, gli aggressori passarono dal sistema che comunica con gli sportelli automatici.
+Con carte clonate prelevarono denaro in oltre 20 paesi.
+Otto anni dopo, quasi la stessa cifra.
+Una porta diversa.
+La polizia di Pune mise 200 persone sul caso.
+Il 27 dicembre fece i primi arresti.
+Una coppia, fermata a Pune.
+A quel punto la polizia aveva interrogato più di 16 persone.
+La polizia sostiene che abbiano usato circa 13 milioni di rupie (₹1,30 crore) del denaro rubato.
+E sostiene che la coppia trovasse conti bancari tramite intermediari,
+offrendo ai titolari una commissione, travestita da investimento.
+Il giorno dopo, altri due.
+Due uomini di Barmer, in Rajasthan, accusati di prelievi in contanti.
+Quattro persone arrestate.
+Tutte, finora, sulla via d'uscita del denaro.
+Nessuna è accusata di essere entrata nella banca.
+Le persone entrate nei sistemi della banca,
+che hanno riscritto le chiavi, non sono state nominate.
+La polizia segue ancora i soldi, cripto compresa.
+L'indagine è aperta.
+Quindi, a fine dicembre.
+925 milioni di rupie (₹92,54 crore) usciti, in quattro giorni.
+Ogni cliente rimborsato, dalla banca.
+Più della metà del denaro sparita in contanti.
+Circa un quarto congelato.
+Quattro arresti, sul lato del contante.
+La porta in sé, ancora un mistero.
+E chi è davvero entrato? Nessun nome.
+Nessun volto. Nessun arresto.
+E se qualcuno ti offre soldi per usare il tuo conto bancario,
+ora sai a cosa serve.
+Tutto è cominciato con un solo SMS,
+di circa 450.000 rupie, che un'azienda si è rifiutata di ignorare.
+Questo è Siphon Files.
+Ogni affermazione di questo video ha la fonte nella descrizione.

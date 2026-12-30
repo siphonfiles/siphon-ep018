@@ -1,0 +1,159 @@
+29 Ekim 2026, saat 20:05'te,
+dünyanın en büyük kripto borsasının içindeki beş cüzdan dışarıya para göndermeye başladı.
+Dört dakikada 233 milyon XRP gitmişti.
+Gece yarısına kadar toplam yaklaşık 6,3 milyar dolara ulaştı.
+Kayıtlara geçmiş en büyük kripto hırsızlığı.
+Önceki rekorun 4 katından fazla.
+Binance müşterilerine tek kuruş kaybetmeyeceklerini söyledi.
+Ve faturayı kendisi ödedi.
+Ama 6 milyar dolar öylece buharlaşmaz.
+Bir yere gitmesi gerekir.
+İki ay sonra bir kısmı hâlâ hareket ediyor.
+Peki para nereye gitti?
+Bu, o paranın hikâyesi, adım adım.
+Sahte bir iş görüşmesinden donmuş bir servete,
+kimsenin dokunmadığı bir bitcoin yığınına kadar.
+Kırılmış bir kilitle başlamadı.
+Bir iş teklifiyle başladı.
+Aslında ilk uyarı aylar önce gelmişti.
+Haziranda başka bir Binance mühendisi,
+yapay zekâlı bir kodlama aracı ararken zehirli bir kurulum dosyası indirdi.
+Güvenlik ekibi bunu yakaladı.
+Dizüstü bilgisayarını değiştirdiler ve şifrelerini yenilediler.
+Ama ekibi aynı kişilerin hedefinde kaldı.
+Eylülde bir Binance mühendisine, bir iş platformunda kendini proje direktörü olarak tanıtan biri ulaştı.
+Güler yüzlü bir işe alım uzmanıyla görüntülü görüşme oldu.
+Sonra ikincisi, var olmayan bir şirketin CEO'suyla.
+Sonunda ona bir test verildi.
+Bu projeyi indir ve çalıştır. O da yaptı.
+İş bilgisayarında.
+Kurulum betiği, araçlarından birini sessizce bir kopyayla değiştirdi.
+Kopya, saldırganlara haber veriyordu.
+Geliştiricilerin her gün kullandığı bir araç.
+Kimse ikinci kez bakmaz.
+Binance, güvenlik yazılımının bunu hiç görmediğini söylüyor.
+Binance o yıl Kuzey Kore'ye bağladığı 57 saldırıyı durdurduğunu söylüyor.
+Bu saldırı geçti.
+20 Ekim'de, o tek dizüstü bilgisayardan,
+saldırganlar şirket içi bir yapay zekâ aracını kullanarak iki mühendisin daha kontrolünü ele geçirdi.
+Bunlardan birinin, cüzdan sisteminde yeni yazılım başlatabilen bir token'ı vardı.
+Dokuz gün sonra onu kullandılar.
+29 Ekim akşamı saldırganlar bir mühendisin bilgisayarına giriş yaptı,
+kendi programlarını başlattı
+ve onu Binance'in işlemlerini imzalayan servise yönelttiler.
+İlk coin hareket etmeden önce o makinenin içinde neredeyse üç saattir bulunuyorlardı.
+Sonra transferler başladı. Önce XRP.
+Sonra Solana, Optimism ve 18.270 bitcoin.
+Binance'te alarmlar çaldı.
+Para çekme işlemleri durduruldu.
+Ve para dışarı akmaya devam etti.
+Çünkü saldırganlar bir anahtar çalmaktan daha zekice bir şey yapmıştı.
+Ethereum'un yeni bir özelliğini kullanarak,
+kendi programlarına sessizce Binance cüzdanlarından biri adına işlem yapma hakkı vermişlerdi.
+Bunu, kopyalanıp doğrudan blokzincirin üzerine saklanmış yedek bir anahtar gibi düşünün.
+Ön kapıyı kapatmak onu ortadan kaldırmadı.
+Bunu kurmak için art arda 50 işlem imzalamışlardı.
+Her biri rutin bir iş gibi görünüyordu.
+Ve Binance'te kimse bunu tek başına iptal edemezdi.
+Cüzdan, birden fazla tarafın imzasını gerektiriyordu.
+Bu yüzden Binance o anda bir çıkış yolu inşa etmek zorunda kaldı.
+Son çalıntı transfer 23:56'da geçti.
+2.962 ether.
+00:10'da yedek anahtar nihayet yok edildi.
+Başladığından dört saat sonra.
+Şimdi yarış başladı.
+Ganimetin yarısından fazlası ne bitcoin ne de etherdi.
+Stablecoin'lerdi. Dijital dolarlar.
+Ve dijital doların bir zayıf noktası var.
+Onları çıkaran şirketler dondurabilir.
+Tether, coin'lerini geldikten 37 dakika sonra dondurdu.
+1,5 milyar dolardan fazlası.
+Circle, tek bir coin bile hareket etmeden önce USDC'deki 823 milyon doların tamamını dondurdu.
+Ama o ilk dakikalarda
+saldırganlar yaklaşık 786 milyon dolarlık stablecoin'i kimsenin donduramayacağı varlıklara çoktan çevirmişti.
+Toplamda 2,85 milyar dolar donduruldu ya da yakalandı.
+Neredeyse yarısı.
+Binance'in kurucu ortağı Yi He, piyasanın ihtiyaç duyduğu cümleyi paylaştı.
+Kullanıcıların fonları güvende.
+Binance saldırıdan doğan tüm kayıpları karşılayacak.
+Binance, iki gün içinde eksik coin'lerin %98'ini yerine koyduğunu söyledi,
+kendi cebinden.
+İki gün sonra FBI hırsızların adını verdi.
+Kuzey Kore, dedi.
+FBI'ın TraderTraitor dediği bir birim.
+600'den fazla cüzdan adresi yayımladı
+ve dünyadaki tüm kripto şirketlerinden bunları engellemelerini istedi.
+Diğer yarısı çoktan kaçıyordu.
+Hırsızlıktan altı saat sonra,
+Tron ağındaki tek bir cüzdan küçücük tutarlar göndermeye başladı.
+Yüzlerce yepyeni adrese.
+Sonra binlerce. Sonunda yaklaşık 7.700.
+Zirvede her 3 saniyede bir işlem gönderiyordu.
+İki gün boyunca.
+Oradan para, köprüler üzerinden başka blokzincirlere geçti.
+2,5 saatte altı köprü.
+Köprü, bir blokzincirdeki coin'leri kilitler ve diğerinde karşılık gelen coin'leri verir.
+İzi süren biri için para birden dil değiştirir.
+XRP, THORChain adlı bir takas servisi üzerinden çıktı,
+ta ki THORChain onu tekrar tekrar durdurana kadar.
+Solana'lar satıldı, köprüden geçirildi ve bitcoin'e çevrildi.
+Ether'in bir kısmı Tornado Cash'e gitti.
+Privacy Cash adlı bir gizlilik servisi yaklaşık 7 milyon dolar aldı
+ve ardından yeni yatırımlara kapılarını kapattı.
+Sonra bir süre her şey sessizleşti.
+17 Kasım'da uyandı.
+Dört sabah boyunca yaklaşık 500.000 ether hareket etti.
+Yaklaşık 860 milyon dolar.
+Hep 12.000'lik paketler hâlinde.
+Hep aynı sabah erken saatlerde.
+Ether bitcoin'e çevrildi.
+Ve bitcoin'ler coinjoin'lere girdi.
+Neden bitcoin?
+Çünkü dijital doların aksine onu dondurabilecek bir şirket yok.
+Coinjoin büyük, ortak bir işlemdir.
+Yüzlerce kişi içine coin koyar ve içinden coin çıkarır.
+Sonrasında hangi coin'in kime ait olduğunu kimse söyleyemez.
+Aralık ortasına kadar bu hırsızlıktan en az 14.300 bitcoin bunlardan geçmişti.
+Yaklaşık 830 milyon dolar.
+Elliptic'in blokzincir analistleri 27.000'den fazla cüzdan saydı,
+16 blokzincirde ve yaklaşık 90.000 işlem.
+Tron'da her dolar yaklaşık 9 kez taşındı.
+Ve yaklaşık 16 milyon dolar, bu yılki başka bir borsa hırsızlığından da para tutan cüzdanlara ulaştı.
+Bitget saldırısı.
+Aralıkta satışlar hızlandı.
+Bir cüzdan bir günde 17.000 ether sattı.
+Sonra 12.000. Sonra 26.000.
+24 saatte 38 milyon dolar.
+Her paket aynı yolu izledi.
+Ether'den dolara. Dolardan bitcoin'e.
+Bitcoin'den bir coinjoin'e.
+15 Aralık'ta o cüzdanda hâlâ 150.000'den fazla ether vardı.
+Ve sonra en tuhaf kısım geliyor.
+İlk gece alınan 18.270 bitcoin,
+o gün yaklaşık 1,5 milyar dolar değerindeydi ve hiç hareket etmedi.
+Bir kez bile.
+Bütün dünyanın izlediği 19 adreste duruyorlar.
+Hareket ederlerse, FBI'ın listesiyle çalışan her borsa bunu görecek.
+Blokzincirde görülebildiği kadarıyla,
+bu paranın hiçbir kısmının nakde çevrildiği doğrulanmadı.
+Henüz değil.
+Chainalysis, nakde çevirme işleminin 2027'nin içlerine kadar sürmesini bekliyor.
+2025'te çalınan stablecoin'ler, Kuzey Kore'yle bağlantılı cüzdanlarda hareket etmeden önce bir günden fazla kalıyordu.
+Bu yıl, Chainalysis'e göre ortalama 29 dakika.
+Tüm yılın hesabı: kriptoda 10 milyar dolardan fazla çalındı.
+Yaklaşık üçte ikisi bu tek gecede.
+Ve bunun yaklaşık 8 milyar dolarının arkasında, diyorlar, Kuzey Kore var.
+Binance müşterilerinin zararı tamamen karşılandı.
+26 Kasım'a kadar tüm para çekme işlemleri yeniden açıldı.
+Faturayı Binance kendi rezervlerinden ödedi.
+Peki 6,3 milyar dolar nereye gitti?
+Neredeyse yarısı saatler içinde donduruldu.
+Bir bitcoin yığını hareketsiz duruyor, bekliyor.
+Ve geri kalanı binlerce cüzdandan,
+birkaç köprüden ve paranın kime ait olduğunu hiç sormayan bir karıştırıcıdan geçti.
+Bunların hiçbiri bir mucize gerektirmedi.
+Hiçbir blokzincir kırılmadı.
+Kırılan, bir insanın kendisine iş teklif eden bir yabancıya duyduğu güvendi.
+Her şey bir iş görüşmesiyle ve yanlış bilgisayarda çalıştırılan bir testle başladı.
+Bu, Siphon Files.
+Bu videodaki her iddianın kaynağı açıklamada.

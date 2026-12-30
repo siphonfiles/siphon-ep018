@@ -1,0 +1,635 @@
+1
+00:00:00,600 --> 00:00:03,016
+La 20:05, pe 29 octombrie 2026,
+
+2
+00:00:03,016 --> 00:00:10,091
+cinci portofele din cea mai mare bursă crypto din lume au început să trimită bani în afară.
+
+3
+00:00:10,451 --> 00:00:14,431
+În patru minute, 233 de milioane de XRP dispăruseră.
+
+4
+00:00:14,791 --> 00:00:17,905
+Până la miezul nopții, totalul ajunsese la aproximativ 6,3 miliarde de dolari.
+
+5
+00:00:17,905 --> 00:00:20,544
+Cel mai mare furt crypto înregistrat vreodată.
+
+6
+00:00:20,544 --> 00:00:23,184
+De peste 4 ori recordul de dinainte.
+
+7
+00:00:23,544 --> 00:00:26,670
+Binance le-a spus clienților că nu vor pierde niciun cent.
+
+8
+00:00:26,670 --> 00:00:28,291
+Și a plătit nota singură.
+
+9
+00:00:28,651 --> 00:00:30,861
+Dar 6 miliarde de dolari nu dispar pur și simplu.
+
+10
+00:00:30,861 --> 00:00:32,313
+Trebuie să ajungă undeva.
+
+11
+00:00:32,673 --> 00:00:35,160
+Două luni mai târziu, o parte din ei încă se mișcă.
+
+12
+00:00:35,160 --> 00:00:36,597
+Deci unde s-au dus banii?
+
+13
+00:00:36,957 --> 00:00:39,508
+Aceasta e povestea acelor bani, pas cu pas.
+
+14
+00:00:39,508 --> 00:00:42,233
+De la un interviu de angajare fals, la o avere înghețată,
+
+15
+00:00:42,233 --> 00:00:44,552
+la o grămadă de bitcoin pe care nimeni n-a atins-o.
+
+16
+00:00:49,802 --> 00:00:51,668
+N-a început cu o broască spartă.
+
+17
+00:00:51,668 --> 00:00:53,161
+A început cu o ofertă de muncă.
+
+18
+00:00:53,521 --> 00:00:56,278
+De fapt, primul semnal de alarmă a venit cu luni înainte.
+
+19
+00:00:56,278 --> 00:00:58,231
+În iunie, un alt inginer Binance,
+
+20
+00:00:58,231 --> 00:01:01,850
+căutând un instrument AI de programare, a descărcat un program de instalare infectat.
+
+21
+00:01:02,210 --> 00:01:03,195
+Securitatea l-a prins.
+
+22
+00:01:03,195 --> 00:01:05,840
+I-au înlocuit laptopul și i-au schimbat parolele.
+
+23
+00:01:05,840 --> 00:01:08,744
+Dar echipa lui rămânea în vizorul acelorași oameni.
+
+24
+00:01:09,104 --> 00:01:14,939
+În septembrie, un inginer Binance a fost abordat pe o platformă de joburi de cineva care se prezenta drept director de proiect.
+
+25
+00:01:15,299 --> 00:01:18,203
+A urmat un interviu video cu o recrutoare prietenoasă.
+
+26
+00:01:18,203 --> 00:01:21,590
+Apoi un al doilea, cu directorul general al unei companii care nu exista.
+
+27
+00:01:21,950 --> 00:01:23,937
+La final, i s-a dat un test.
+
+28
+00:01:23,937 --> 00:01:26,544
+Descarcă proiectul acesta și rulează-l. Așa a făcut.
+
+29
+00:01:26,544 --> 00:01:27,848
+Pe calculatorul de serviciu.
+
+30
+00:01:28,208 --> 00:01:31,447
+Scriptul de instalare i-a înlocuit pe tăcute unul dintre instrumente cu o copie.
+
+31
+00:01:31,447 --> 00:01:33,464
+Copia a sunat acasă, la atacatori.
+
+32
+00:01:33,824 --> 00:01:36,242
+E un instrument pe care programatorii îl folosesc zilnic.
+
+33
+00:01:36,242 --> 00:01:37,682
+Nimeni nu se uită de două ori la el.
+
+34
+00:01:38,042 --> 00:01:40,763
+Binance spune că software-ul său de securitate nu l-a văzut niciodată.
+
+35
+00:01:41,123 --> 00:01:45,564
+În acel an, Binance spune că oprise 57 de atacuri pe care le-a legat de Coreea de Nord.
+
+36
+00:01:45,564 --> 00:01:46,808
+Acesta a trecut.
+
+37
+00:01:47,168 --> 00:01:49,524
+Pe 20 octombrie, de pe acel singur laptop,
+
+38
+00:01:49,524 --> 00:01:54,172
+atacatorii au folosit un instrument AI intern ca să preia controlul asupra altor doi ingineri.
+
+39
+00:01:54,532 --> 00:01:58,394
+Unul dintre ei avea un token care putea lansa software nou în sistemul de portofele.
+
+40
+00:01:58,754 --> 00:02:00,293
+Nouă zile mai târziu, l-au folosit.
+
+41
+00:02:02,793 --> 00:02:06,950
+În seara de 29 octombrie, atacatorii au intrat în calculatorul unui inginer,
+
+42
+00:02:06,950 --> 00:02:08,371
+și-au lansat propriul program
+
+43
+00:02:08,371 --> 00:02:11,739
+și l-au îndreptat spre serviciul care semnează tranzacțiile Binance.
+
+44
+00:02:12,099 --> 00:02:16,501
+Erau în acel calculator de aproape trei ore înainte să se miște prima monedă.
+
+45
+00:02:16,861 --> 00:02:20,319
+Apoi au început transferurile. Întâi XRP.
+
+46
+00:02:20,319 --> 00:02:24,354
+Apoi Solana, Optimism și 18.270 de bitcoin.
+
+47
+00:02:24,714 --> 00:02:26,120
+Alarmele Binance s-au declanșat.
+
+48
+00:02:26,120 --> 00:02:27,471
+Retragerile au fost oprite.
+
+49
+00:02:27,471 --> 00:02:28,931
+Și banii tot plecau.
+
+50
+00:02:29,291 --> 00:02:32,504
+Pentru că atacatorii făcuseră ceva mai isteț decât să fure o cheie.
+
+51
+00:02:32,864 --> 00:02:34,544
+Folosind o funcție recentă din Ethereum,
+
+52
+00:02:34,544 --> 00:02:39,112
+își dăduseră pe tăcute propriului program dreptul de a acționa în numele unuia dintre portofelele Binance.
+
+53
+00:02:39,472 --> 00:02:43,122
+Gândiți-vă la o cheie de rezervă, tăiată și ascunsă chiar pe blockchain.
+
+54
+00:02:43,122 --> 00:02:45,322
+Închiderea ușii din față n-a scos-o.
+
+55
+00:02:45,682 --> 00:02:48,925
+Ca s-o pregătească, semnaseră 50 de tranzacții la rând.
+
+56
+00:02:48,925 --> 00:02:50,930
+Fiecare părea muncă de rutină.
+
+57
+00:02:51,290 --> 00:02:53,973
+Și nicio persoană de la Binance n-o putea anula singură.
+
+58
+00:02:53,973 --> 00:02:56,320
+Portofelul avea nevoie de semnăturile mai multor părți.
+
+59
+00:02:56,320 --> 00:02:58,947
+Așa că Binance a trebuit să construiască o ieșire, pe loc.
+
+60
+00:02:59,307 --> 00:03:03,666
+Ultimul transfer furat s-a încheiat la 23:56.
+
+61
+00:03:03,666 --> 00:03:04,911
+2.962 de ether.
+
+62
+00:03:05,271 --> 00:03:08,342
+La 00:10, cheia de rezervă a fost în sfârșit distrusă.
+
+63
+00:03:08,342 --> 00:03:10,078
+La patru ore după ce totul începuse.
+
+64
+00:03:12,578 --> 00:03:13,688
+Acum începea cursa.
+
+65
+00:03:13,688 --> 00:03:17,018
+Mai mult de jumătate din ce s-a luat nu era bitcoin sau ether.
+
+66
+00:03:17,018 --> 00:03:19,121
+Erau stablecoins. Dolari digitali.
+
+67
+00:03:19,481 --> 00:03:21,424
+Iar dolarii digitali au o slăbiciune.
+
+68
+00:03:21,424 --> 00:03:23,907
+Companiile care îi emit îi pot îngheța.
+
+69
+00:03:24,267 --> 00:03:27,560
+Tether și-a înghețat monedele la 37 de minute după ce au ajuns.
+
+70
+00:03:27,560 --> 00:03:29,017
+Peste 1,5 miliarde de dolari.
+
+71
+00:03:29,377 --> 00:03:35,682
+Circle a înghețat toți cei 823 de milioane de dolari în USDC înainte să se miște o singură monedă.
+
+72
+00:03:36,042 --> 00:03:37,795
+Dar în acele prime minute,
+
+73
+00:03:37,795 --> 00:03:44,158
+atacatorii schimbaseră deja aproximativ 786 de milioane de dolari în stablecoins pe lucruri pe care nimeni nu le poate îngheța.
+
+74
+00:03:44,518 --> 00:03:48,648
+În total, 2,85 miliarde de dolari au fost înghețați sau prinși.
+
+75
+00:03:48,648 --> 00:03:49,703
+Aproape jumătate.
+
+76
+00:03:50,063 --> 00:03:54,111
+Cofondatoarea Binance, Yi He, a postat fraza de care piața avea nevoie.
+
+77
+00:03:54,111 --> 00:03:55,396
+Fondurile utilizatorilor sunt în siguranță.
+
+78
+00:03:55,396 --> 00:03:57,837
+Binance va acoperi toate pierderile din hack.
+
+79
+00:03:58,197 --> 00:04:02,720
+În două zile, Binance a spus că pusese la loc 98% din monedele lipsă,
+
+80
+00:04:02,720 --> 00:04:04,121
+din propriul buzunar.
+
+81
+00:04:04,481 --> 00:04:07,165
+Două zile mai târziu, FBI i-a numit pe hoți.
+
+82
+00:04:07,165 --> 00:04:08,508
+Coreea de Nord, a spus.
+
+83
+00:04:08,508 --> 00:04:10,425
+O unitate pe care o numește TraderTraitor.
+
+84
+00:04:10,785 --> 00:04:13,218
+A publicat peste 600 de adrese de portofel
+
+85
+00:04:13,218 --> 00:04:16,426
+și a cerut fiecărei companii crypto din lume să le blocheze.
+
+86
+00:04:16,786 --> 00:04:18,474
+Cealaltă jumătate era deja pe fugă.
+
+87
+00:04:20,974 --> 00:04:22,443
+La șase ore după furt,
+
+88
+00:04:22,443 --> 00:04:26,173
+un singur portofel din rețeaua Tron a început să plătească sume minuscule.
+
+89
+00:04:26,173 --> 00:04:28,151
+Către sute de adrese noi-nouțe.
+
+90
+00:04:28,511 --> 00:04:32,327
+Apoi mii. Cam 7.700 în final.
+
+91
+00:04:32,687 --> 00:04:35,779
+La vârf, trimitea o tranzacție la fiecare 3 secunde.
+
+92
+00:04:35,779 --> 00:04:36,567
+Timp de două zile.
+
+93
+00:04:36,927 --> 00:04:40,949
+De acolo, banii au trecut pe alte blockchain-uri prin poduri.
+
+94
+00:04:40,949 --> 00:04:42,465
+Șase, în 2,5 ore.
+
+95
+00:04:42,825 --> 00:04:47,149
+Un pod blochează monede pe un blockchain și dă monede echivalente pe altul.
+
+96
+00:04:47,149 --> 00:04:50,870
+Pentru cine urmărește pista, banii își schimbă brusc limba.
+
+97
+00:04:51,230 --> 00:04:54,333
+XRP-ul a ieșit printr-un serviciu de schimb numit THORChain,
+
+98
+00:04:54,333 --> 00:04:56,075
+până când THORChain l-a tot oprit.
+
+99
+00:04:56,435 --> 00:04:59,652
+Solana a fost vândută, trecută pe un pod și transformată în bitcoin.
+
+100
+00:04:59,652 --> 00:05:01,678
+O parte din ether a ajuns în Tornado Cash.
+
+101
+00:05:02,038 --> 00:05:05,920
+Un serviciu de confidențialitate numit Privacy Cash a primit aproape 7 milioane de dolari,
+
+102
+00:05:05,920 --> 00:05:08,346
+apoi și-a închis ușile pentru depuneri noi.
+
+103
+00:05:08,706 --> 00:05:10,992
+Apoi, o vreme, s-a făcut liniște.
+
+104
+00:05:11,352 --> 00:05:13,683
+Pe 17 noiembrie, s-a trezit.
+
+105
+00:05:13,683 --> 00:05:17,567
+În patru dimineți, s-au mișcat aproape 500.000 de ether.
+
+106
+00:05:17,567 --> 00:05:19,207
+Aproximativ 860 de milioane de dolari.
+
+107
+00:05:19,567 --> 00:05:21,652
+Mereu în tranșe de 12.000.
+
+108
+00:05:21,652 --> 00:05:24,035
+Mereu în aceeași fereastră de dimineață.
+
+109
+00:05:24,395 --> 00:05:26,352
+Ether-ul a fost schimbat în bitcoin.
+
+110
+00:05:26,352 --> 00:05:28,364
+Iar bitcoinul a intrat în coinjoin-uri.
+
+111
+00:05:28,724 --> 00:05:29,389
+De ce bitcoin?
+
+112
+00:05:29,389 --> 00:05:33,378
+Pentru că, spre deosebire de un dolar digital, nu există nicio companie care să-l poată îngheța.
+
+113
+00:05:33,738 --> 00:05:35,956
+Un coinjoin e o tranzacție mare, comună.
+
+114
+00:05:35,956 --> 00:05:38,913
+Sute de oameni pun monede și scot monede.
+
+115
+00:05:38,913 --> 00:05:41,586
+După aceea, nimeni nu mai poate spune a cui e fiecare monedă.
+
+116
+00:05:41,946 --> 00:05:47,722
+Până la jumătatea lui decembrie, cel puțin 14.300 de bitcoin din acest furt trecuseră prin ele.
+
+117
+00:05:47,722 --> 00:05:49,111
+Aproximativ 830 de milioane de dolari.
+
+118
+00:05:49,471 --> 00:05:54,110
+Analiștii blockchain de la Elliptic au numărat peste 27.000 de portofele,
+
+119
+00:05:54,110 --> 00:05:57,405
+pe 16 blockchain-uri, și aproximativ 90.000 de tranzacții.
+
+120
+00:05:57,765 --> 00:06:01,400
+Pe Tron, fiecare dolar a fost mutat de aproximativ 9 ori.
+
+121
+00:06:01,760 --> 00:06:07,907
+Și aproximativ 16 milioane de dolari au ajuns în portofele care țineau și bani din alt furt de la o bursă din acest an.
+
+122
+00:06:07,907 --> 00:06:08,901
+Hack-ul Bitget.
+
+123
+00:06:11,401 --> 00:06:13,252
+În decembrie, vânzările s-au accelerat.
+
+124
+00:06:13,612 --> 00:06:17,166
+Un portofel a vândut 17.000 de ether într-o zi.
+
+125
+00:06:17,166 --> 00:06:19,504
+Apoi 12.000. Apoi 26.000.
+
+126
+00:06:19,504 --> 00:06:21,748
+38 de milioane de dolari în 24 de ore.
+
+127
+00:06:22,108 --> 00:06:24,089
+Fiecare tranșă a urmat același drum.
+
+128
+00:06:24,089 --> 00:06:26,709
+Ether în dolari. Dolari în bitcoin.
+
+129
+00:06:26,709 --> 00:06:28,243
+Bitcoin într-un coinjoin.
+
+130
+00:06:28,603 --> 00:06:33,402
+Pe 15 decembrie, acel portofel mai ținea peste 150.000 de ether.
+
+131
+00:06:33,762 --> 00:06:35,370
+Și apoi vine partea cea mai ciudată.
+
+132
+00:06:35,730 --> 00:06:39,208
+Cei 18.270 de bitcoin luați în prima noapte,
+
+133
+00:06:39,208 --> 00:06:43,239
+în valoare de aproximativ 1,5 miliarde de dolari în ziua aceea, nu s-au mișcat.
+
+134
+00:06:43,239 --> 00:06:43,950
+Niciodată.
+
+135
+00:06:44,310 --> 00:06:47,585
+Stau în 19 adrese pe care tot globul le urmărește.
+
+136
+00:06:47,945 --> 00:06:51,640
+Dacă se mișcă, orice bursă care lucrează după lista FBI va vedea.
+
+137
+00:06:52,000 --> 00:06:54,381
+Din câte se vede pe blockchain,
+
+138
+00:06:54,381 --> 00:06:57,204
+niciun ban nu a fost confirmat ca transformat în numerar.
+
+139
+00:06:57,204 --> 00:06:57,647
+Nu încă.
+
+140
+00:06:58,007 --> 00:07:01,824
+Chainalysis se așteaptă ca transformarea în numerar să continue până departe în 2027.
+
+141
+00:07:02,184 --> 00:07:08,222
+În 2025, stablecoins-urile furate stăteau în portofelele legate de Coreea de Nord peste o zi înainte să se miște.
+
+142
+00:07:08,222 --> 00:07:11,637
+Anul acesta, spune Chainalysis, media a fost de 29 de minute.
+
+143
+00:07:11,997 --> 00:07:16,529
+Socoteala lor pe tot anul: peste 10 miliarde de dolari furați în crypto.
+
+144
+00:07:16,529 --> 00:07:19,146
+Cam două treimi într-o singură noapte, aceasta.
+
+145
+00:07:19,506 --> 00:07:22,883
+Iar Coreea de Nord, spun ei, se află în spatele a aproximativ 8 miliarde de dolari din ei.
+
+146
+00:07:23,243 --> 00:07:25,571
+Clienții Binance au fost despăgubiți integral.
+
+147
+00:07:25,571 --> 00:07:28,674
+Până pe 26 noiembrie, fiecare retragere era din nou deschisă.
+
+148
+00:07:29,034 --> 00:07:32,761
+Nota a fost plătită chiar de Binance, din propriile rezerve.
+
+149
+00:07:36,661 --> 00:07:39,099
+Deci unde s-au dus cei 6,3 miliarde de dolari?
+
+150
+00:07:39,459 --> 00:07:41,640
+Aproape jumătate au fost înghețați în câteva ore.
+
+151
+00:07:42,000 --> 00:07:44,376
+O grămadă de bitcoin stă nemișcată și așteaptă.
+
+152
+00:07:44,736 --> 00:07:47,268
+Iar restul a trecut prin mii de portofele,
+
+153
+00:07:47,268 --> 00:07:50,554
+câteva poduri și un mixer care nu întreabă niciodată ai cui sunt banii.
+
+154
+00:07:50,914 --> 00:07:52,441
+Nimic din toate astea n-a avut nevoie de un miracol.
+
+155
+00:07:52,441 --> 00:07:53,804
+Niciun blockchain n-a fost spart.
+
+156
+00:07:53,804 --> 00:07:57,620
+Ce s-a rupt a fost încrederea unui om într-un străin care i-a oferit un job.
+
+157
+00:07:57,980 --> 00:08:01,615
+Totul a început cu un interviu de angajare și un test rulat pe calculatorul greșit.
+
+158
+00:08:01,975 --> 00:08:03,107
+Acesta este Siphon Files.
+
+159
+00:08:03,107 --> 00:08:06,127
+Fiecare afirmație din acest video are sursa în descriere.

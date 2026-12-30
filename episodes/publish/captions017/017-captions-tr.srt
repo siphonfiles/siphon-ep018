@@ -1,0 +1,651 @@
+1
+00:00:00,600 --> 00:00:06,300
+17 Aralık'ta Hindistan'ın Pune kentindeki bir şirket, bankasından bir SMS aldı.
+
+2
+00:00:06,660 --> 00:00:09,867
+Hesabından az önce 450.000 rupi (₹4,5 lakh) çıkmıştı.
+
+3
+00:00:09,867 --> 00:00:11,924
+Şirkette kimse o parayı göndermemişti.
+
+4
+00:00:12,284 --> 00:00:13,482
+Bankaya yazdılar.
+
+5
+00:00:13,482 --> 00:00:15,252
+Bankanın mühendisleri araştırmaya başladı.
+
+6
+00:00:15,252 --> 00:00:18,897
+Ve o küçük havale, çok uzun bir ipin ucu çıktı.
+
+7
+00:00:19,257 --> 00:00:23,736
+Dört günde Bank of Maharashtra'dan 1.100'den fazla havale çıkmıştı,
+
+8
+00:00:23,736 --> 00:00:25,818
+Hindistan'ın devlet bankalarından birinden.
+
+9
+00:00:26,178 --> 00:00:28,603
+925 milyon rupi (₹92,54 crore).
+
+10
+00:00:28,603 --> 00:00:29,887
+Yaklaşık 10 milyon dolar.
+
+11
+00:00:29,887 --> 00:00:32,669
+57 farklı bankadaki hesaplara gönderildi.
+
+12
+00:00:33,029 --> 00:00:36,463
+Boşaltılan hesaplar arasında: kırsal yollar için bir devlet fonu
+
+13
+00:00:36,463 --> 00:00:37,795
+ve Hindistan'ın kriket federasyonu.
+
+14
+00:00:38,155 --> 00:00:39,799
+Kimse kötü bir linke tıklamadı.
+
+15
+00:00:39,799 --> 00:00:41,569
+Kimse şifresini vermedi.
+
+16
+00:00:41,569 --> 00:00:44,730
+Peki para nasıl çıktı ve nereye gitti?
+
+17
+00:00:49,980 --> 00:00:52,851
+Bank of Maharashtra 1935'ten beri var.
+
+18
+00:00:52,851 --> 00:00:56,700
+Genel merkezi Pune'de ve sahibi Hindistan devleti.
+
+19
+00:00:57,060 --> 00:01:00,792
+Büyük şirketler ve devlet kurumları insanlara tek tek ödeme yapmaz.
+
+20
+00:01:00,792 --> 00:01:03,280
+Bütün bir listeyi yükler, banka da gönderir.
+
+21
+00:01:03,640 --> 00:01:06,639
+Bank of Maharashtra'da bu hizmetin adı MahaPay.
+
+22
+00:01:06,999 --> 00:01:09,657
+Ve tek bir yükleme milyonları taşıyabildiği için,
+
+23
+00:01:09,657 --> 00:01:12,026
+iki anahtarlı bir kapı gibi korunur.
+
+24
+00:01:12,386 --> 00:01:14,889
+İlk anahtar, "maker" denen bir kişi.
+
+25
+00:01:14,889 --> 00:01:16,694
+Maker ödemeyi hazırlar.
+
+26
+00:01:17,054 --> 00:01:19,659
+İkinci anahtar başka bir kişi, "checker".
+
+27
+00:01:19,659 --> 00:01:20,909
+Checker onaylar.
+
+28
+00:01:21,269 --> 00:01:22,968
+Bir kişi asla ikisini birden yapamaz.
+
+29
+00:01:22,968 --> 00:01:24,316
+Bütün mesele bu.
+
+30
+00:01:24,676 --> 00:01:26,825
+Üstüne bir de tek kullanımlık şifre,
+
+31
+00:01:26,825 --> 00:01:29,888
+bir şey çıkmadan önce müşterinin kendi telefonuna gönderilir.
+
+32
+00:01:30,248 --> 00:01:31,533
+İki kişi ve bir kod.
+
+33
+00:01:31,533 --> 00:01:33,109
+Yıllarca bu yetti.
+
+34
+00:01:35,609 --> 00:01:40,139
+14 Aralık Pazartesi günü ilk izinsiz ödeme çıktı.
+
+35
+00:01:40,499 --> 00:01:44,102
+Polis, saldırganların bankanın kendi sistemlerine girdiğini söylüyor.
+
+36
+00:01:44,462 --> 00:01:46,237
+Bir müşterinin telefonuna değil.
+
+37
+00:01:46,237 --> 00:01:49,027
+Bir müşterinin dizüstü bilgisayarına değil. Bankaya.
+
+38
+00:01:49,387 --> 00:01:52,972
+Hindistan basınında yer alan ön soruşturmaya göre,
+
+39
+00:01:52,972 --> 00:01:55,212
+kimin neyi onaylayabileceğini değiştirdiler.
+
+40
+00:01:55,572 --> 00:01:58,909
+İddiaya göre tek bir kimlik sonunda iki anahtarı birden tuttu.
+
+41
+00:01:59,269 --> 00:02:04,525
+Müfettişler kimsenin açıklayamadığı bir kullanıcı adı buldu.
+
+42
+00:02:04,525 --> 00:02:06,509
+Beş harf. TMPOS.
+
+43
+00:02:06,869 --> 00:02:08,244
+Peki tek kullanımlık şifreler?
+
+44
+00:02:08,244 --> 00:02:10,433
+Polis bu adımın da kurcalandığını söylüyor.
+
+45
+00:02:10,433 --> 00:02:14,506
+Ödemeler, gerçek hesap sahipleri hiç onaylamadan geçti.
+
+46
+00:02:14,866 --> 00:02:17,672
+Yani dört gün boyunca banka para gönderdi
+
+47
+00:02:17,672 --> 00:02:19,504
+ve yaptığı her kontrol evet dedi.
+
+48
+00:02:19,864 --> 00:02:23,958
+Havale üstüne havale. Tam 1.113 tane.
+
+49
+00:02:24,318 --> 00:02:25,537
+Tek bir büyük havale değil.
+
+50
+00:02:25,537 --> 00:02:29,079
+Dört güne yayılmış yüzlerce, yüzlerce küçük havale.
+
+51
+00:02:29,439 --> 00:02:34,876
+Paranın çoğu tek bir hesaptan çıktı: köylerdeki yollar için ödeme yapan bir Maharashtra hükümeti fonu.
+
+52
+00:02:34,876 --> 00:02:37,095
+Yaklaşık 860 milyon rupi (₹86,14 crore).
+
+53
+00:02:37,455 --> 00:02:41,735
+39 milyon (₹3,92 crore) daha, Hindistan'da kriketi yöneten kurum
+
+54
+00:02:41,735 --> 00:02:43,790
+BCCI'ye bağlı bir hesaptan çıktı.
+
+55
+00:02:44,150 --> 00:02:46,910
+Saldırganların ilk olarak nasıl girdiği hâlâ bilinmiyor.
+
+56
+00:02:47,270 --> 00:02:50,061
+Ve dört gün boyunca bankada kimse fark etmedi.
+
+57
+00:02:52,561 --> 00:02:54,866
+Bunu fark eden bankanın izleme sistemi değildi.
+
+58
+00:02:54,866 --> 00:02:55,788
+Bir müşteriydi.
+
+59
+00:02:56,148 --> 00:02:59,314
+SMS bildirimleri açık olan Pune'deki bir şirket,
+
+60
+00:02:59,314 --> 00:03:02,480
+17 Aralık'ta tanımadığı bir çekim gördü.
+
+61
+00:03:02,840 --> 00:03:05,358
+Bankaya yazdı: bu ödemeyi biz hiç yapmadık.
+
+62
+00:03:05,718 --> 00:03:08,147
+Bankanın yazılım ekibi MahaPay'i açtı.
+
+63
+00:03:08,147 --> 00:03:09,361
+Ve izi buldu.
+
+64
+00:03:09,721 --> 00:03:12,024
+18 Aralık'ta banka polise gitti.
+
+65
+00:03:12,024 --> 00:03:14,327
+19 Aralık'ta borsaları bilgilendirdi.
+
+66
+00:03:14,687 --> 00:03:17,161
+O ilk açıklama ne kadar paranın gittiğini söylemiyordu.
+
+67
+00:03:17,161 --> 00:03:19,846
+Etkinin önemli olmasının beklenmediğini söylüyordu.
+
+68
+00:03:20,206 --> 00:03:23,770
+Bir sonraki işlem gününde bankanın hisseleri yaklaşık %6 düştü.
+
+69
+00:03:24,130 --> 00:03:27,370
+20 Aralık'ta kriket federasyonu kendi açıklamasını yaptı.
+
+70
+00:03:27,370 --> 00:03:29,207
+Banka her rupiyi geri koymuştu.
+
+71
+00:03:29,207 --> 00:03:30,665
+Federasyon hiçbir şey kaybetmemişti.
+
+72
+00:03:31,025 --> 00:03:34,130
+Saldırının federasyonun kendi kontrollerini değil, bankanın sistemlerini vurduğunu ekledi;
+
+73
+00:03:34,130 --> 00:03:36,867
+federasyonun kontrolleri iki kişinin imzasını gerektiriyor.
+
+74
+00:03:37,227 --> 00:03:39,946
+Köy yollarının parası da geri geldi.
+
+75
+00:03:39,946 --> 00:03:43,317
+Yaklaşık 860 milyon rupi (₹86,14 crore), banka tarafından geri kondu.
+
+76
+00:03:43,677 --> 00:03:45,388
+Yani müşterilerin zararı karşılandı.
+
+77
+00:03:45,388 --> 00:03:48,239
+Bu da şu demek: Şu an eksik olan para bankanın.
+
+78
+00:03:48,599 --> 00:03:50,143
+Ve o para çoktan yola çıkmıştı.
+
+79
+00:03:52,643 --> 00:03:55,113
+Havaleler tek bir hesaba gitmedi.
+
+80
+00:03:55,113 --> 00:03:57,267
+57 bankadaki hesaplara gitti.
+
+81
+00:03:57,627 --> 00:04:01,686
+Polise göre bunların çoğu, müfettişlerin para katırı hesabı dediği hesaplar.
+
+82
+00:04:02,046 --> 00:04:04,471
+Para katırı hesabı, kiraya verilmiş bir banka hesabıdır.
+
+83
+00:04:04,471 --> 00:04:06,015
+Sahibi bir komisyon alır.
+
+84
+00:04:06,015 --> 00:04:07,944
+Başka biri onu para taşımak için kullanır.
+
+85
+00:04:08,304 --> 00:04:12,800
+Müfettişler şimdiye kadar 71.000'den fazla hesabı işaretledi.
+
+86
+00:04:12,800 --> 00:04:14,614
+35.000'den fazlası donduruldu.
+
+87
+00:04:14,974 --> 00:04:17,636
+Polise göre ilk gözaltına alınan altı kişi
+
+88
+00:04:17,636 --> 00:04:20,800
+toplamda 100 milyon rupiden (₹10 crore) fazla para almıştı.
+
+89
+00:04:21,160 --> 00:04:23,775
+Ama paranın büyük kısmı uzun süre dijital kalmadı.
+
+90
+00:04:24,135 --> 00:04:29,036
+Pune polis komiseri, yaklaşık 510 milyon rupinin (₹51 crore) nakit çekildiğini söylüyor.
+
+91
+00:04:29,036 --> 00:04:30,598
+Tüm paranın yarısından fazlası.
+
+92
+00:04:30,958 --> 00:04:34,743
+Ve nakit bir şubeden çıktığında, onu takip etmek çok daha zorlaşır.
+
+93
+00:04:35,103 --> 00:04:38,333
+13 eyalette. Maharashtra. Kerala.
+
+94
+00:04:38,333 --> 00:04:40,543
+Karnataka. Delhi. Gujarat.
+
+95
+00:04:40,903 --> 00:04:43,051
+ATM'lerin günlük limitleri var.
+
+96
+00:04:43,051 --> 00:04:45,333
+Bu yüzden çoğu, yaklaşık 450 milyon,
+
+97
+00:04:45,333 --> 00:04:49,428
+gişeden, çeklerle ve para çekme fişleriyle çıktı.
+
+98
+00:04:49,788 --> 00:04:52,056
+Sıradan şubeler. Sıradan formlar.
+
+99
+00:04:52,056 --> 00:04:53,924
+Gerçek hesaplarda gerçek isimler.
+
+100
+00:04:54,284 --> 00:04:57,556
+Müfettişlere göre kalanın bir kısmı kriptoya çevrildi.
+
+101
+00:04:57,556 --> 00:05:00,064
+Cüzdanları ve borsa hesaplarını takip ediyorlar.
+
+102
+00:05:00,424 --> 00:05:03,754
+Şimdiye kadar dondurulan: yaklaşık 210 milyon rupi (₹21 crore).
+
+103
+00:05:04,114 --> 00:05:05,918
+Yani kabaca dörtte biri durduruldu.
+
+104
+00:05:05,918 --> 00:05:07,215
+Yarısından fazlası nakit.
+
+105
+00:05:07,215 --> 00:05:09,301
+Ve bir yerlerde, biri onu tutuyor.
+
+106
+00:05:11,801 --> 00:05:13,882
+İşte Hindistan'da manşet olan kısım.
+
+107
+00:05:14,242 --> 00:05:17,110
+4 Aralık'ta, ilk havaleden on gün önce,
+
+108
+00:05:17,110 --> 00:05:22,101
+Hindistan merkez bankası başkanı bankalara yönelik siber tehditler konusunda kamuoyu önünde uyarmıştı.
+
+109
+00:05:22,461 --> 00:05:25,273
+19 Kasım'da, saldırıdan neredeyse bir ay önce,
+
+110
+00:05:25,273 --> 00:05:30,150
+Hindistan'ın ulusal güvenlik danışman yardımcısı bankalara yönelik siber tehditler üzerine bir toplantıya başkanlık etti.
+
+111
+00:05:30,510 --> 00:05:31,924
+Merkez bankası oradaydı.
+
+112
+00:05:31,924 --> 00:05:33,809
+Ulusal siber güvenlik ajansı oradaydı.
+
+113
+00:05:33,809 --> 00:05:34,699
+Bankalar oradaydı.
+
+114
+00:05:35,059 --> 00:05:38,121
+Şüpheli internet adreslerinden oluşan bir liste dağıtıldı,
+
+115
+00:05:38,121 --> 00:05:41,684
+bir talimatla: savunmanızı güçlendirin ve bunları izleyin.
+
+116
+00:05:42,044 --> 00:05:43,723
+Indian Express'e göre,
+
+117
+00:05:43,723 --> 00:05:47,553
+Bank of Maharashtra'ya karşı kullanılan adreslerden bazıları o listedeydi.
+
+118
+00:05:47,553 --> 00:05:49,652
+Çin ve Hong Kong'a uzanan adresler.
+
+119
+00:05:50,012 --> 00:05:52,540
+Bir adres, bağlantının nereden geldiğidir.
+
+120
+00:05:52,540 --> 00:05:53,976
+Arkasında kimin olduğu değildir.
+
+121
+00:05:53,976 --> 00:05:56,963
+Hiç kimse kamuoyu önünde saldırgan olarak tanımlanmadı.
+
+122
+00:05:57,323 --> 00:06:02,668
+Haftalar önce Hindistan'ın siber ajansı, Crafty Falcon dediği bir grup hakkında da uyarmıştı;
+
+123
+00:06:02,668 --> 00:06:06,332
+grup, ödeme sistemlerine saldırıları otomatikleştirmek için herkese açık yapay zeka araçları kullanıyor.
+
+124
+00:06:06,692 --> 00:06:09,450
+Hiçbir resmi kaynak o grubu bu davayla ilişkilendirmedi.
+
+125
+00:06:09,810 --> 00:06:13,077
+Kaynakların söylemediği şey, bankanın o listeyle ne yaptığı.
+
+126
+00:06:13,437 --> 00:06:15,057
+Ve Pune bunu daha önce de gördü.
+
+127
+00:06:15,417 --> 00:06:19,137
+Ağustos 2018'de aynı şehirdeki başka bir banka, Cosmos,
+
+128
+00:06:19,137 --> 00:06:23,064
+iki günde yaklaşık 940 milyon rupi (₹94,42 crore) kaybetti.
+
+129
+00:06:23,424 --> 00:06:27,123
+O sefer saldırganlar ATM'lerle iletişim kuran sistemden girdi.
+
+130
+00:06:27,123 --> 00:06:30,342
+Klonlanmış kartlarla 20'den fazla ülkede para çekildi.
+
+131
+00:06:30,702 --> 00:06:32,944
+Sekiz yıl sonra, neredeyse aynı miktar.
+
+132
+00:06:32,944 --> 00:06:33,851
+Farklı bir kapı.
+
+133
+00:06:36,351 --> 00:06:39,126
+Pune polisi davaya 200 kişiyi verdi.
+
+134
+00:06:39,486 --> 00:06:42,712
+27 Aralık'ta ilk tutuklamaları yaptı.
+
+135
+00:06:42,712 --> 00:06:44,765
+Pune'de yakalanan bir çift.
+
+136
+00:06:45,125 --> 00:06:48,326
+O zamana kadar polis 16'dan fazla kişiyi sorgulamıştı.
+
+137
+00:06:48,686 --> 00:06:52,539
+Polis, çiftin çalınan paradan yaklaşık 13 milyon rupi (₹1,30 crore) kullandığını iddia ediyor.
+
+138
+00:06:52,899 --> 00:06:56,080
+Ve çiftin, aracılar üzerinden banka hesapları bulduğunu iddia ediyor;
+
+139
+00:06:56,080 --> 00:06:59,262
+hesap sahiplerine yatırım kılığında bir komisyon teklif ederek.
+
+140
+00:06:59,622 --> 00:07:01,034
+Ertesi gün iki kişi daha.
+
+141
+00:07:01,034 --> 00:07:05,331
+Rajasthan'daki Barmer'den iki adam, nakit çekmekle suçlanıyor.
+
+142
+00:07:05,691 --> 00:07:06,941
+Dört kişi tutuklandı.
+
+143
+00:07:06,941 --> 00:07:09,560
+Hepsi, şimdilik, paranın çıkış yolunda.
+
+144
+00:07:09,920 --> 00:07:12,072
+Hiçbiri bankaya girmekle suçlanmıyor.
+
+145
+00:07:12,432 --> 00:07:14,633
+Bankanın sistemlerine girenler,
+
+146
+00:07:14,633 --> 00:07:16,639
+anahtarları yeniden yazanlar, isimlendirilmedi.
+
+147
+00:07:16,999 --> 00:07:19,913
+Polis parayı, kripto dahil, takip etmeye devam ediyor.
+
+148
+00:07:19,913 --> 00:07:21,316
+Soruşturma sürüyor.
+
+149
+00:07:24,416 --> 00:07:26,521
+Yani, aralık sonu itibarıyla.
+
+150
+00:07:26,521 --> 00:07:30,170
+Dört günde 925 milyon rupi (₹92,54 crore) çıktı.
+
+151
+00:07:30,530 --> 00:07:32,666
+Her müşterinin parası banka tarafından iade edildi.
+
+152
+00:07:32,666 --> 00:07:35,032
+Paranın yarısından fazlası nakit olarak gitti.
+
+153
+00:07:35,032 --> 00:07:36,360
+Yaklaşık dörtte biri donduruldu.
+
+154
+00:07:36,720 --> 00:07:38,677
+Dört tutuklama, nakit tarafında.
+
+155
+00:07:38,677 --> 00:07:40,760
+Kapının kendisi hâlâ bir sır.
+
+156
+00:07:41,120 --> 00:07:44,076
+Peki gerçekten içeri girenler? İsim yok.
+
+157
+00:07:44,076 --> 00:07:45,397
+Yüz yok. Tutuklama yok.
+
+158
+00:07:45,757 --> 00:07:48,461
+Ve biri size banka hesabınızı kullanmak için para teklif ederse,
+
+159
+00:07:48,461 --> 00:07:49,765
+artık ne için olduğunu biliyorsunuz.
+
+160
+00:07:50,125 --> 00:07:52,677
+Her şey tek bir SMS ile başladı:
+
+161
+00:07:52,677 --> 00:07:56,608
+bir şirketin görmezden gelmeyi reddettiği, yaklaşık 450.000 rupilik bir SMS.
+
+162
+00:07:56,968 --> 00:07:58,101
+Bu, Siphon Files.
+
+163
+00:07:58,101 --> 00:08:01,121
+Bu videodaki her iddianın kaynağı açıklamada.

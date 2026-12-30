@@ -1,0 +1,635 @@
+1
+00:00:00,600 --> 00:00:03,016
+29 Ekim 2026, saat 20:05'te,
+
+2
+00:00:03,016 --> 00:00:10,091
+dünyanın en büyük kripto borsasının içindeki beş cüzdan dışarıya para göndermeye başladı.
+
+3
+00:00:10,451 --> 00:00:14,431
+Dört dakikada 233 milyon XRP gitmişti.
+
+4
+00:00:14,791 --> 00:00:17,905
+Gece yarısına kadar toplam yaklaşık 6,3 milyar dolara ulaştı.
+
+5
+00:00:17,905 --> 00:00:20,544
+Kayıtlara geçmiş en büyük kripto hırsızlığı.
+
+6
+00:00:20,544 --> 00:00:23,184
+Önceki rekorun 4 katından fazla.
+
+7
+00:00:23,544 --> 00:00:26,670
+Binance müşterilerine tek kuruş kaybetmeyeceklerini söyledi.
+
+8
+00:00:26,670 --> 00:00:28,291
+Ve faturayı kendisi ödedi.
+
+9
+00:00:28,651 --> 00:00:30,861
+Ama 6 milyar dolar öylece buharlaşmaz.
+
+10
+00:00:30,861 --> 00:00:32,313
+Bir yere gitmesi gerekir.
+
+11
+00:00:32,673 --> 00:00:35,160
+İki ay sonra bir kısmı hâlâ hareket ediyor.
+
+12
+00:00:35,160 --> 00:00:36,597
+Peki para nereye gitti?
+
+13
+00:00:36,957 --> 00:00:39,508
+Bu, o paranın hikâyesi, adım adım.
+
+14
+00:00:39,508 --> 00:00:42,233
+Sahte bir iş görüşmesinden donmuş bir servete,
+
+15
+00:00:42,233 --> 00:00:44,552
+kimsenin dokunmadığı bir bitcoin yığınına kadar.
+
+16
+00:00:49,802 --> 00:00:51,668
+Kırılmış bir kilitle başlamadı.
+
+17
+00:00:51,668 --> 00:00:53,161
+Bir iş teklifiyle başladı.
+
+18
+00:00:53,521 --> 00:00:56,278
+Aslında ilk uyarı aylar önce gelmişti.
+
+19
+00:00:56,278 --> 00:00:58,231
+Haziranda başka bir Binance mühendisi,
+
+20
+00:00:58,231 --> 00:01:01,850
+yapay zekâlı bir kodlama aracı ararken zehirli bir kurulum dosyası indirdi.
+
+21
+00:01:02,210 --> 00:01:03,195
+Güvenlik ekibi bunu yakaladı.
+
+22
+00:01:03,195 --> 00:01:05,840
+Dizüstü bilgisayarını değiştirdiler ve şifrelerini yenilediler.
+
+23
+00:01:05,840 --> 00:01:08,744
+Ama ekibi aynı kişilerin hedefinde kaldı.
+
+24
+00:01:09,104 --> 00:01:14,939
+Eylülde bir Binance mühendisine, bir iş platformunda kendini proje direktörü olarak tanıtan biri ulaştı.
+
+25
+00:01:15,299 --> 00:01:18,203
+Güler yüzlü bir işe alım uzmanıyla görüntülü görüşme oldu.
+
+26
+00:01:18,203 --> 00:01:21,590
+Sonra ikincisi, var olmayan bir şirketin CEO'suyla.
+
+27
+00:01:21,950 --> 00:01:23,937
+Sonunda ona bir test verildi.
+
+28
+00:01:23,937 --> 00:01:26,544
+Bu projeyi indir ve çalıştır. O da yaptı.
+
+29
+00:01:26,544 --> 00:01:27,848
+İş bilgisayarında.
+
+30
+00:01:28,208 --> 00:01:31,447
+Kurulum betiği, araçlarından birini sessizce bir kopyayla değiştirdi.
+
+31
+00:01:31,447 --> 00:01:33,464
+Kopya, saldırganlara haber veriyordu.
+
+32
+00:01:33,824 --> 00:01:36,242
+Geliştiricilerin her gün kullandığı bir araç.
+
+33
+00:01:36,242 --> 00:01:37,682
+Kimse ikinci kez bakmaz.
+
+34
+00:01:38,042 --> 00:01:40,763
+Binance, güvenlik yazılımının bunu hiç görmediğini söylüyor.
+
+35
+00:01:41,123 --> 00:01:45,564
+Binance o yıl Kuzey Kore'ye bağladığı 57 saldırıyı durdurduğunu söylüyor.
+
+36
+00:01:45,564 --> 00:01:46,808
+Bu saldırı geçti.
+
+37
+00:01:47,168 --> 00:01:49,524
+20 Ekim'de, o tek dizüstü bilgisayardan,
+
+38
+00:01:49,524 --> 00:01:54,172
+saldırganlar şirket içi bir yapay zekâ aracını kullanarak iki mühendisin daha kontrolünü ele geçirdi.
+
+39
+00:01:54,532 --> 00:01:58,394
+Bunlardan birinin, cüzdan sisteminde yeni yazılım başlatabilen bir token'ı vardı.
+
+40
+00:01:58,754 --> 00:02:00,293
+Dokuz gün sonra onu kullandılar.
+
+41
+00:02:02,793 --> 00:02:06,950
+29 Ekim akşamı saldırganlar bir mühendisin bilgisayarına giriş yaptı,
+
+42
+00:02:06,950 --> 00:02:08,371
+kendi programlarını başlattı
+
+43
+00:02:08,371 --> 00:02:11,739
+ve onu Binance'in işlemlerini imzalayan servise yönelttiler.
+
+44
+00:02:12,099 --> 00:02:16,501
+İlk coin hareket etmeden önce o makinenin içinde neredeyse üç saattir bulunuyorlardı.
+
+45
+00:02:16,861 --> 00:02:20,319
+Sonra transferler başladı. Önce XRP.
+
+46
+00:02:20,319 --> 00:02:24,354
+Sonra Solana, Optimism ve 18.270 bitcoin.
+
+47
+00:02:24,714 --> 00:02:26,120
+Binance'te alarmlar çaldı.
+
+48
+00:02:26,120 --> 00:02:27,471
+Para çekme işlemleri durduruldu.
+
+49
+00:02:27,471 --> 00:02:28,931
+Ve para dışarı akmaya devam etti.
+
+50
+00:02:29,291 --> 00:02:32,504
+Çünkü saldırganlar bir anahtar çalmaktan daha zekice bir şey yapmıştı.
+
+51
+00:02:32,864 --> 00:02:34,544
+Ethereum'un yeni bir özelliğini kullanarak,
+
+52
+00:02:34,544 --> 00:02:39,112
+kendi programlarına sessizce Binance cüzdanlarından biri adına işlem yapma hakkı vermişlerdi.
+
+53
+00:02:39,472 --> 00:02:43,122
+Bunu, kopyalanıp doğrudan blokzincirin üzerine saklanmış yedek bir anahtar gibi düşünün.
+
+54
+00:02:43,122 --> 00:02:45,322
+Ön kapıyı kapatmak onu ortadan kaldırmadı.
+
+55
+00:02:45,682 --> 00:02:48,925
+Bunu kurmak için art arda 50 işlem imzalamışlardı.
+
+56
+00:02:48,925 --> 00:02:50,930
+Her biri rutin bir iş gibi görünüyordu.
+
+57
+00:02:51,290 --> 00:02:53,973
+Ve Binance'te kimse bunu tek başına iptal edemezdi.
+
+58
+00:02:53,973 --> 00:02:56,320
+Cüzdan, birden fazla tarafın imzasını gerektiriyordu.
+
+59
+00:02:56,320 --> 00:02:58,947
+Bu yüzden Binance o anda bir çıkış yolu inşa etmek zorunda kaldı.
+
+60
+00:02:59,307 --> 00:03:03,666
+Son çalıntı transfer 23:56'da geçti.
+
+61
+00:03:03,666 --> 00:03:04,911
+2.962 ether.
+
+62
+00:03:05,271 --> 00:03:08,342
+00:10'da yedek anahtar nihayet yok edildi.
+
+63
+00:03:08,342 --> 00:03:10,078
+Başladığından dört saat sonra.
+
+64
+00:03:12,578 --> 00:03:13,688
+Şimdi yarış başladı.
+
+65
+00:03:13,688 --> 00:03:17,018
+Ganimetin yarısından fazlası ne bitcoin ne de etherdi.
+
+66
+00:03:17,018 --> 00:03:19,121
+Stablecoin'lerdi. Dijital dolarlar.
+
+67
+00:03:19,481 --> 00:03:21,424
+Ve dijital doların bir zayıf noktası var.
+
+68
+00:03:21,424 --> 00:03:23,907
+Onları çıkaran şirketler dondurabilir.
+
+69
+00:03:24,267 --> 00:03:27,560
+Tether, coin'lerini geldikten 37 dakika sonra dondurdu.
+
+70
+00:03:27,560 --> 00:03:29,017
+1,5 milyar dolardan fazlası.
+
+71
+00:03:29,377 --> 00:03:35,682
+Circle, tek bir coin bile hareket etmeden önce USDC'deki 823 milyon doların tamamını dondurdu.
+
+72
+00:03:36,042 --> 00:03:37,795
+Ama o ilk dakikalarda
+
+73
+00:03:37,795 --> 00:03:44,158
+saldırganlar yaklaşık 786 milyon dolarlık stablecoin'i kimsenin donduramayacağı varlıklara çoktan çevirmişti.
+
+74
+00:03:44,518 --> 00:03:48,648
+Toplamda 2,85 milyar dolar donduruldu ya da yakalandı.
+
+75
+00:03:48,648 --> 00:03:49,703
+Neredeyse yarısı.
+
+76
+00:03:50,063 --> 00:03:54,111
+Binance'in kurucu ortağı Yi He, piyasanın ihtiyaç duyduğu cümleyi paylaştı.
+
+77
+00:03:54,111 --> 00:03:55,396
+Kullanıcıların fonları güvende.
+
+78
+00:03:55,396 --> 00:03:57,837
+Binance saldırıdan doğan tüm kayıpları karşılayacak.
+
+79
+00:03:58,197 --> 00:04:02,720
+Binance, iki gün içinde eksik coin'lerin %98'ini yerine koyduğunu söyledi,
+
+80
+00:04:02,720 --> 00:04:04,121
+kendi cebinden.
+
+81
+00:04:04,481 --> 00:04:07,165
+İki gün sonra FBI hırsızların adını verdi.
+
+82
+00:04:07,165 --> 00:04:08,508
+Kuzey Kore, dedi.
+
+83
+00:04:08,508 --> 00:04:10,425
+FBI'ın TraderTraitor dediği bir birim.
+
+84
+00:04:10,785 --> 00:04:13,218
+600'den fazla cüzdan adresi yayımladı
+
+85
+00:04:13,218 --> 00:04:16,426
+ve dünyadaki tüm kripto şirketlerinden bunları engellemelerini istedi.
+
+86
+00:04:16,786 --> 00:04:18,474
+Diğer yarısı çoktan kaçıyordu.
+
+87
+00:04:20,974 --> 00:04:22,443
+Hırsızlıktan altı saat sonra,
+
+88
+00:04:22,443 --> 00:04:26,173
+Tron ağındaki tek bir cüzdan küçücük tutarlar göndermeye başladı.
+
+89
+00:04:26,173 --> 00:04:28,151
+Yüzlerce yepyeni adrese.
+
+90
+00:04:28,511 --> 00:04:32,327
+Sonra binlerce. Sonunda yaklaşık 7.700.
+
+91
+00:04:32,687 --> 00:04:35,779
+Zirvede her 3 saniyede bir işlem gönderiyordu.
+
+92
+00:04:35,779 --> 00:04:36,567
+İki gün boyunca.
+
+93
+00:04:36,927 --> 00:04:40,949
+Oradan para, köprüler üzerinden başka blokzincirlere geçti.
+
+94
+00:04:40,949 --> 00:04:42,465
+2,5 saatte altı köprü.
+
+95
+00:04:42,825 --> 00:04:47,149
+Köprü, bir blokzincirdeki coin'leri kilitler ve diğerinde karşılık gelen coin'leri verir.
+
+96
+00:04:47,149 --> 00:04:50,870
+İzi süren biri için para birden dil değiştirir.
+
+97
+00:04:51,230 --> 00:04:54,333
+XRP, THORChain adlı bir takas servisi üzerinden çıktı,
+
+98
+00:04:54,333 --> 00:04:56,075
+ta ki THORChain onu tekrar tekrar durdurana kadar.
+
+99
+00:04:56,435 --> 00:04:59,652
+Solana'lar satıldı, köprüden geçirildi ve bitcoin'e çevrildi.
+
+100
+00:04:59,652 --> 00:05:01,678
+Ether'in bir kısmı Tornado Cash'e gitti.
+
+101
+00:05:02,038 --> 00:05:05,920
+Privacy Cash adlı bir gizlilik servisi yaklaşık 7 milyon dolar aldı
+
+102
+00:05:05,920 --> 00:05:08,346
+ve ardından yeni yatırımlara kapılarını kapattı.
+
+103
+00:05:08,706 --> 00:05:10,992
+Sonra bir süre her şey sessizleşti.
+
+104
+00:05:11,352 --> 00:05:13,683
+17 Kasım'da uyandı.
+
+105
+00:05:13,683 --> 00:05:17,567
+Dört sabah boyunca yaklaşık 500.000 ether hareket etti.
+
+106
+00:05:17,567 --> 00:05:19,207
+Yaklaşık 860 milyon dolar.
+
+107
+00:05:19,567 --> 00:05:21,652
+Hep 12.000'lik paketler hâlinde.
+
+108
+00:05:21,652 --> 00:05:24,035
+Hep aynı sabah erken saatlerde.
+
+109
+00:05:24,395 --> 00:05:26,352
+Ether bitcoin'e çevrildi.
+
+110
+00:05:26,352 --> 00:05:28,364
+Ve bitcoin'ler coinjoin'lere girdi.
+
+111
+00:05:28,724 --> 00:05:29,389
+Neden bitcoin?
+
+112
+00:05:29,389 --> 00:05:33,378
+Çünkü dijital doların aksine onu dondurabilecek bir şirket yok.
+
+113
+00:05:33,738 --> 00:05:35,956
+Coinjoin büyük, ortak bir işlemdir.
+
+114
+00:05:35,956 --> 00:05:38,913
+Yüzlerce kişi içine coin koyar ve içinden coin çıkarır.
+
+115
+00:05:38,913 --> 00:05:41,586
+Sonrasında hangi coin'in kime ait olduğunu kimse söyleyemez.
+
+116
+00:05:41,946 --> 00:05:47,722
+Aralık ortasına kadar bu hırsızlıktan en az 14.300 bitcoin bunlardan geçmişti.
+
+117
+00:05:47,722 --> 00:05:49,111
+Yaklaşık 830 milyon dolar.
+
+118
+00:05:49,471 --> 00:05:54,110
+Elliptic'in blokzincir analistleri 27.000'den fazla cüzdan saydı,
+
+119
+00:05:54,110 --> 00:05:57,405
+16 blokzincirde ve yaklaşık 90.000 işlem.
+
+120
+00:05:57,765 --> 00:06:01,400
+Tron'da her dolar yaklaşık 9 kez taşındı.
+
+121
+00:06:01,760 --> 00:06:07,907
+Ve yaklaşık 16 milyon dolar, bu yılki başka bir borsa hırsızlığından da para tutan cüzdanlara ulaştı.
+
+122
+00:06:07,907 --> 00:06:08,901
+Bitget saldırısı.
+
+123
+00:06:11,401 --> 00:06:13,252
+Aralıkta satışlar hızlandı.
+
+124
+00:06:13,612 --> 00:06:17,166
+Bir cüzdan bir günde 17.000 ether sattı.
+
+125
+00:06:17,166 --> 00:06:19,504
+Sonra 12.000. Sonra 26.000.
+
+126
+00:06:19,504 --> 00:06:21,748
+24 saatte 38 milyon dolar.
+
+127
+00:06:22,108 --> 00:06:24,089
+Her paket aynı yolu izledi.
+
+128
+00:06:24,089 --> 00:06:26,709
+Ether'den dolara. Dolardan bitcoin'e.
+
+129
+00:06:26,709 --> 00:06:28,243
+Bitcoin'den bir coinjoin'e.
+
+130
+00:06:28,603 --> 00:06:33,402
+15 Aralık'ta o cüzdanda hâlâ 150.000'den fazla ether vardı.
+
+131
+00:06:33,762 --> 00:06:35,370
+Ve sonra en tuhaf kısım geliyor.
+
+132
+00:06:35,730 --> 00:06:39,208
+İlk gece alınan 18.270 bitcoin,
+
+133
+00:06:39,208 --> 00:06:43,239
+o gün yaklaşık 1,5 milyar dolar değerindeydi ve hiç hareket etmedi.
+
+134
+00:06:43,239 --> 00:06:43,950
+Bir kez bile.
+
+135
+00:06:44,310 --> 00:06:47,585
+Bütün dünyanın izlediği 19 adreste duruyorlar.
+
+136
+00:06:47,945 --> 00:06:51,640
+Hareket ederlerse, FBI'ın listesiyle çalışan her borsa bunu görecek.
+
+137
+00:06:52,000 --> 00:06:54,381
+Blokzincirde görülebildiği kadarıyla,
+
+138
+00:06:54,381 --> 00:06:57,204
+bu paranın hiçbir kısmının nakde çevrildiği doğrulanmadı.
+
+139
+00:06:57,204 --> 00:06:57,647
+Henüz değil.
+
+140
+00:06:58,007 --> 00:07:01,824
+Chainalysis, nakde çevirme işleminin 2027'nin içlerine kadar sürmesini bekliyor.
+
+141
+00:07:02,184 --> 00:07:08,222
+2025'te çalınan stablecoin'ler, Kuzey Kore'yle bağlantılı cüzdanlarda hareket etmeden önce bir günden fazla kalıyordu.
+
+142
+00:07:08,222 --> 00:07:11,637
+Bu yıl, Chainalysis'e göre ortalama 29 dakika.
+
+143
+00:07:11,997 --> 00:07:16,529
+Tüm yılın hesabı: kriptoda 10 milyar dolardan fazla çalındı.
+
+144
+00:07:16,529 --> 00:07:19,146
+Yaklaşık üçte ikisi bu tek gecede.
+
+145
+00:07:19,506 --> 00:07:22,883
+Ve bunun yaklaşık 8 milyar dolarının arkasında, diyorlar, Kuzey Kore var.
+
+146
+00:07:23,243 --> 00:07:25,571
+Binance müşterilerinin zararı tamamen karşılandı.
+
+147
+00:07:25,571 --> 00:07:28,674
+26 Kasım'a kadar tüm para çekme işlemleri yeniden açıldı.
+
+148
+00:07:29,034 --> 00:07:32,761
+Faturayı Binance kendi rezervlerinden ödedi.
+
+149
+00:07:36,661 --> 00:07:39,099
+Peki 6,3 milyar dolar nereye gitti?
+
+150
+00:07:39,459 --> 00:07:41,640
+Neredeyse yarısı saatler içinde donduruldu.
+
+151
+00:07:42,000 --> 00:07:44,376
+Bir bitcoin yığını hareketsiz duruyor, bekliyor.
+
+152
+00:07:44,736 --> 00:07:47,268
+Ve geri kalanı binlerce cüzdandan,
+
+153
+00:07:47,268 --> 00:07:50,554
+birkaç köprüden ve paranın kime ait olduğunu hiç sormayan bir karıştırıcıdan geçti.
+
+154
+00:07:50,914 --> 00:07:52,441
+Bunların hiçbiri bir mucize gerektirmedi.
+
+155
+00:07:52,441 --> 00:07:53,804
+Hiçbir blokzincir kırılmadı.
+
+156
+00:07:53,804 --> 00:07:57,620
+Kırılan, bir insanın kendisine iş teklif eden bir yabancıya duyduğu güvendi.
+
+157
+00:07:57,980 --> 00:08:01,615
+Her şey bir iş görüşmesiyle ve yanlış bilgisayarda çalıştırılan bir testle başladı.
+
+158
+00:08:01,975 --> 00:08:03,107
+Bu, Siphon Files.
+
+159
+00:08:03,107 --> 00:08:06,127
+Bu videodaki her iddianın kaynağı açıklamada.

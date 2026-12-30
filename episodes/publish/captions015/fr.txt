@@ -1,0 +1,159 @@
+À 20:05, le 29 octobre 2026,
+cinq portefeuilles de la plus grande plateforme crypto du monde ont commencé à envoyer de l'argent vers l'extérieur.
+En quatre minutes, 233 millions de XRP avaient disparu.
+À minuit, le total atteignait environ 6,3 milliards de dollars.
+Le plus gros vol de crypto jamais enregistré.
+Plus de 4 fois le record précédent.
+Binance a dit à ses clients qu'ils ne perdraient pas un centime.
+Et elle a payé la facture elle-même.
+Mais 6 milliards de dollars ne s'évaporent pas comme ça.
+Ils doivent bien aller quelque part.
+Deux mois plus tard, une partie bouge encore.
+Alors, où est passé l'argent ?
+Voici l'histoire de cet argent, étape par étape.
+D'un faux entretien d'embauche à une fortune gelée,
+jusqu'à un tas de bitcoins auquel personne n'a touché.
+Ça n'a pas commencé par une serrure forcée.
+Ça a commencé par une offre d'emploi.
+En fait, la première alerte est arrivée des mois plus tôt.
+En juin, un autre ingénieur de Binance,
+qui cherchait un outil de programmation à base d'IA, a téléchargé un installateur piégé.
+La sécurité l'a repéré.
+On a remplacé son ordinateur portable et changé ses mots de passe.
+Mais son équipe restait dans le viseur des mêmes personnes.
+En septembre, un ingénieur de Binance a été contacté sur une plateforme d'emploi par quelqu'un qui se disait directeur de projet.
+Il y a eu un entretien vidéo avec une recruteuse sympathique.
+Puis un deuxième, avec le PDG d'une entreprise qui n'existait pas.
+À la fin, on lui a donné un test.
+Télécharge ce projet et lance-le. Il l'a fait.
+Sur son ordinateur de travail.
+Le script d'installation a discrètement remplacé l'un de ses outils par une copie.
+La copie appelait la maison, chez les attaquants.
+C'est un outil que les développeurs utilisent tous les jours.
+Personne ne le regarde à deux fois.
+Binance dit que son logiciel de sécurité ne l'a jamais vu.
+Cette année-là, Binance dit avoir stoppé 57 attaques qu'elle relie à la Corée du Nord.
+Celle-ci est passée.
+Le 20 octobre, depuis ce seul ordinateur portable,
+les attaquants ont utilisé un outil interne d'IA pour prendre le contrôle de deux autres ingénieurs.
+L'un d'eux détenait un jeton capable de lancer de nouveaux logiciels dans le système des portefeuilles.
+Neuf jours plus tard, ils s'en sont servis.
+Le soir du 29 octobre, les attaquants se sont connectés à l'ordinateur d'un ingénieur,
+ont lancé leur propre programme
+et l'ont pointé vers le service qui signe les transactions de Binance.
+Ils étaient dans cette machine depuis près de trois heures avant que la première pièce ne bouge.
+Puis les transferts ont commencé. D'abord le XRP.
+Puis Solana, Optimism et 18 270 bitcoins.
+Les alarmes de Binance se sont déclenchées.
+Les retraits ont été stoppés.
+Et l'argent continuait de partir.
+Parce que les attaquants avaient fait plus malin que voler une clé.
+Grâce à une fonction récente d'Ethereum,
+ils avaient discrètement donné à leur propre programme le droit d'agir pour l'un des portefeuilles de Binance.
+Imaginez un double de clé, taillé et caché sur la blockchain elle-même.
+Fermer la porte d'entrée ne l'a pas fait disparaître.
+Pour le mettre en place, ils avaient signé 50 transactions d'affilée.
+Chacune ressemblait à du travail de routine.
+Et personne chez Binance ne pouvait l'annuler seul.
+Le portefeuille exigeait la signature de plusieurs parties.
+Binance a donc dû bâtir une issue, sur le moment.
+Le dernier transfert volé est passé à 23:56.
+2 962 ethers.
+À 00:10, le double de clé a enfin été détruit.
+Quatre heures après le début.
+Alors la course a commencé.
+Plus de la moitié du butin n'était ni du bitcoin ni de l'ether.
+C'étaient des stablecoins. Des dollars numériques.
+Et les dollars numériques ont un point faible.
+Les entreprises qui les émettent peuvent les geler.
+Tether a gelé ses jetons 37 minutes après leur arrivée.
+Plus de 1,5 milliard de dollars.
+Circle a gelé la totalité des 823 millions de dollars de son USDC avant qu'un seul jeton ne bouge.
+Mais dans ces premières minutes,
+les attaquants avaient déjà échangé environ 786 millions de dollars de stablecoins contre des actifs que personne ne peut geler.
+Au total, 2,85 milliards de dollars ont été gelés ou interceptés.
+Presque la moitié.
+La cofondatrice de Binance, Yi He, a publié la phrase dont le marché avait besoin.
+Les fonds des utilisateurs sont en sécurité.
+Binance couvrira toutes les pertes du piratage.
+En deux jours, Binance a dit avoir remis 98% des jetons manquants,
+de sa propre poche.
+Deux jours plus tard, le FBI a désigné les voleurs.
+La Corée du Nord, a-t-il dit.
+Une unité qu'il appelle TraderTraitor.
+Il a publié plus de 600 adresses de portefeuilles
+et demandé à toutes les entreprises crypto du monde de les bloquer.
+L'autre moitié était déjà en fuite.
+Six heures après le vol,
+un seul portefeuille du réseau Tron a commencé à verser de toutes petites sommes.
+À des centaines d'adresses toutes neuves.
+Puis des milliers. Environ 7 700 au final.
+Au plus fort, il envoyait une transaction toutes les 3 secondes.
+Pendant deux jours.
+De là, l'argent est passé sur d'autres blockchains par des ponts.
+Six, en 2,5 heures.
+Un pont bloque des jetons sur une blockchain et en délivre l'équivalent sur une autre.
+Pour qui suit la piste, l'argent change soudain de langue.
+Le XRP est sorti par un service d'échange appelé THORChain,
+jusqu'à ce que THORChain le stoppe encore et encore.
+Les Solana ont été vendus, passés par un pont et transformés en bitcoin.
+Une partie de l'ether est allée dans Tornado Cash.
+Un service de confidentialité appelé Privacy Cash a reçu près de 7 millions de dollars,
+puis a fermé ses portes aux nouveaux dépôts.
+Puis, pendant un moment, tout s'est tu.
+Le 17 novembre, ça s'est réveillé.
+En quatre matinées, près de 500 000 ethers ont bougé.
+Environ 860 millions de dollars.
+Toujours par lots de 12 000.
+Toujours dans le même créneau matinal.
+L'ether a été échangé contre du bitcoin.
+Et le bitcoin est parti dans des coinjoins.
+Pourquoi le bitcoin ?
+Parce que, contrairement à un dollar numérique, aucune entreprise ne peut le geler.
+Un coinjoin est une grande transaction partagée.
+Des centaines de personnes y mettent des pièces et en retirent.
+Ensuite, personne ne peut dire quelle pièce appartient à qui.
+À la mi-décembre, au moins 14 300 bitcoins de ce vol y étaient passés.
+Environ 830 millions de dollars.
+Les analystes blockchain d'Elliptic ont compté plus de 27 000 portefeuilles,
+sur 16 blockchains, et environ 90 000 transactions.
+Sur Tron, chaque dollar a été déplacé environ 9 fois.
+Et environ 16 millions de dollars ont atterri dans des portefeuilles qui détenaient aussi de l'argent d'un autre vol de plateforme cette année.
+Le piratage de Bitget.
+En décembre, les ventes se sont accélérées.
+Un portefeuille a vendu 17 000 ethers en une journée.
+Puis 12 000. Puis 26 000.
+38 millions de dollars en 24 heures.
+Chaque lot a pris le même chemin.
+L'ether en dollars. Les dollars en bitcoin.
+Le bitcoin dans un coinjoin.
+Le 15 décembre, ce portefeuille détenait encore plus de 150 000 ethers.
+Et puis vient le plus étrange.
+Les 18 270 bitcoins pris la première nuit,
+qui valaient environ 1,5 milliard de dollars ce jour-là, n'ont pas bougé.
+Pas une seule fois.
+Ils dorment sur 19 adresses que le monde entier surveille.
+S'ils bougent, toute plateforme qui travaille avec la liste du FBI le verra.
+D'après ce qu'on peut voir sur la blockchain,
+aucun encaissement de cet argent n'a été confirmé.
+Pas encore.
+Chainalysis s'attend à ce que l'encaissement se prolonge bien en 2027.
+En 2025, les stablecoins volés restaient plus d'un jour dans des portefeuilles liés à la Corée du Nord avant de bouger.
+Cette année, selon Chainalysis, la moyenne était de 29 minutes.
+Leur bilan pour toute l'année : plus de 10 milliards de dollars volés en crypto.
+Environ deux tiers en cette seule nuit.
+Et la Corée du Nord, disent-ils, est derrière environ 8 milliards de dollars.
+Les clients de Binance ont été intégralement remboursés.
+Au 26 novembre, tous les retraits étaient de nouveau ouverts.
+La facture a été payée par Binance elle-même, sur ses propres réserves.
+Alors, où sont passés les 6,3 milliards de dollars ?
+Près de la moitié a été gelée en quelques heures.
+Un tas de bitcoins reste immobile, à attendre.
+Et le reste est passé par des milliers de portefeuilles,
+quelques ponts et un mixeur qui ne demande jamais à qui est l'argent.
+Rien de tout cela n'a demandé de miracle.
+Aucune blockchain n'a été cassée.
+Ce qui s'est brisé, c'est la confiance d'une personne envers un inconnu qui lui offrait un emploi.
+Tout a commencé par un entretien d'embauche, et un test lancé sur le mauvais ordinateur.
+Vous regardez Siphon Files.
+Chaque affirmation de cette vidéo est sourcée dans la description.

@@ -1,0 +1,635 @@
+1
+00:00:00,600 --> 00:00:03,016
+Lúc 20:05, ngày 29 tháng 10 năm 2026,
+
+2
+00:00:03,016 --> 00:00:10,091
+năm ví bên trong sàn giao dịch tiền mã hóa lớn nhất thế giới bắt đầu chuyển tiền ra ngoài.
+
+3
+00:00:10,451 --> 00:00:14,431
+Trong bốn phút, 233 triệu XRP đã biến mất.
+
+4
+00:00:14,791 --> 00:00:17,905
+Đến nửa đêm, tổng số lên tới khoảng 6,3 tỷ đô la.
+
+5
+00:00:17,905 --> 00:00:20,544
+Vụ trộm tiền mã hóa lớn nhất từng được ghi nhận.
+
+6
+00:00:20,544 --> 00:00:23,184
+Gấp hơn 4 lần kỷ lục trước đó.
+
+7
+00:00:23,544 --> 00:00:26,670
+Binance nói với khách hàng rằng họ sẽ không mất một xu nào.
+
+8
+00:00:26,670 --> 00:00:28,291
+Và tự mình trả hóa đơn.
+
+9
+00:00:28,651 --> 00:00:30,861
+Nhưng 6 tỷ đô la không thể tự bốc hơi.
+
+10
+00:00:30,861 --> 00:00:32,313
+Nó phải đi đâu đó.
+
+11
+00:00:32,673 --> 00:00:35,160
+Hai tháng sau, một phần vẫn còn đang di chuyển.
+
+12
+00:00:35,160 --> 00:00:36,597
+Vậy, tiền đã đi đâu?
+
+13
+00:00:36,957 --> 00:00:39,508
+Đây là câu chuyện về số tiền đó, từng chặng một.
+
+14
+00:00:39,508 --> 00:00:42,233
+Từ một buổi phỏng vấn xin việc giả đến một khối tài sản bị đóng băng,
+
+15
+00:00:42,233 --> 00:00:44,552
+đến một đống bitcoin mà chưa ai chạm vào.
+
+16
+00:00:49,802 --> 00:00:51,668
+Mọi chuyện không bắt đầu bằng một ổ khóa bị phá.
+
+17
+00:00:51,668 --> 00:00:53,161
+Nó bắt đầu bằng một lời mời làm việc.
+
+18
+00:00:53,521 --> 00:00:56,278
+Thật ra, cảnh báo đầu tiên đến từ nhiều tháng trước.
+
+19
+00:00:56,278 --> 00:00:58,231
+Vào tháng Sáu, một kỹ sư khác của Binance,
+
+20
+00:00:58,231 --> 00:01:01,850
+khi tìm một công cụ lập trình bằng AI, đã tải về một trình cài đặt bị nhiễm độc.
+
+21
+00:01:02,210 --> 00:01:03,195
+Bộ phận an ninh đã phát hiện ra.
+
+22
+00:01:03,195 --> 00:01:05,840
+Họ thay máy tính xách tay và đổi mật khẩu cho anh ta.
+
+23
+00:01:05,840 --> 00:01:08,744
+Nhưng nhóm của anh vẫn nằm trong tầm ngắm của cùng những kẻ đó.
+
+24
+00:01:09,104 --> 00:01:14,939
+Vào tháng Chín, một kỹ sư Binance được liên hệ trên một trang việc làm bởi người tự xưng là giám đốc dự án.
+
+25
+00:01:15,299 --> 00:01:18,203
+Có một buổi phỏng vấn video với một nhà tuyển dụng thân thiện.
+
+26
+00:01:18,203 --> 00:01:21,590
+Rồi buổi thứ hai, với CEO của một công ty không hề tồn tại.
+
+27
+00:01:21,950 --> 00:01:23,937
+Cuối cùng, anh được giao một bài kiểm tra.
+
+28
+00:01:23,937 --> 00:01:26,544
+Tải dự án này về và chạy nó. Anh đã làm vậy.
+
+29
+00:01:26,544 --> 00:01:27,848
+Trên máy tính làm việc của mình.
+
+30
+00:01:28,208 --> 00:01:31,447
+Tập lệnh cài đặt lặng lẽ tráo một trong các công cụ của anh bằng một bản sao.
+
+31
+00:01:31,447 --> 00:01:33,464
+Bản sao đó liên lạc về với kẻ tấn công.
+
+32
+00:01:33,824 --> 00:01:36,242
+Đó là công cụ mà lập trình viên dùng hằng ngày.
+
+33
+00:01:36,242 --> 00:01:37,682
+Không ai nhìn nó đến lần thứ hai.
+
+34
+00:01:38,042 --> 00:01:40,763
+Binance nói phần mềm bảo mật của họ chưa bao giờ phát hiện ra nó.
+
+35
+00:01:41,123 --> 00:01:45,564
+Năm đó, Binance nói đã chặn 57 cuộc tấn công mà họ cho là có liên hệ với Triều Tiên.
+
+36
+00:01:45,564 --> 00:01:46,808
+Cuộc tấn công này đã lọt qua.
+
+37
+00:01:47,168 --> 00:01:49,524
+Ngày 20 tháng 10, từ chiếc máy tính xách tay đó,
+
+38
+00:01:49,524 --> 00:01:54,172
+kẻ tấn công dùng một công cụ AI nội bộ để chiếm quyền thêm hai kỹ sư nữa.
+
+39
+00:01:54,532 --> 00:01:58,394
+Một người trong số họ giữ một token có thể khởi chạy phần mềm mới trong hệ thống ví.
+
+40
+00:01:58,754 --> 00:02:00,293
+Chín ngày sau, chúng đã dùng nó.
+
+41
+00:02:02,793 --> 00:02:06,950
+Tối ngày 29 tháng 10, kẻ tấn công đăng nhập vào máy tính của một kỹ sư,
+
+42
+00:02:06,950 --> 00:02:08,371
+khởi chạy chương trình riêng của chúng,
+
+43
+00:02:08,371 --> 00:02:11,739
+và hướng nó vào dịch vụ ký các giao dịch của Binance.
+
+44
+00:02:12,099 --> 00:02:16,501
+Chúng đã ở trong cỗ máy đó gần ba giờ trước khi đồng coin đầu tiên di chuyển.
+
+45
+00:02:16,861 --> 00:02:20,319
+Rồi các lệnh chuyển bắt đầu. XRP trước tiên.
+
+46
+00:02:20,319 --> 00:02:24,354
+Sau đó là Solana, Optimism và 18.270 bitcoin.
+
+47
+00:02:24,714 --> 00:02:26,120
+Chuông báo động của Binance vang lên.
+
+48
+00:02:26,120 --> 00:02:27,471
+Việc rút tiền bị dừng lại.
+
+49
+00:02:27,471 --> 00:02:28,931
+Và tiền vẫn tiếp tục chảy ra.
+
+50
+00:02:29,291 --> 00:02:32,504
+Bởi vì kẻ tấn công đã làm một việc khôn ngoan hơn là trộm chìa khóa.
+
+51
+00:02:32,864 --> 00:02:34,544
+Dùng một tính năng mới của Ethereum,
+
+52
+00:02:34,544 --> 00:02:39,112
+chúng lặng lẽ trao cho chương trình của mình quyền hành động thay cho một trong các ví của Binance.
+
+53
+00:02:39,472 --> 00:02:43,122
+Hãy hình dung một chiếc chìa khóa dự phòng, được làm lại và giấu ngay trên blockchain.
+
+54
+00:02:43,122 --> 00:02:45,322
+Đóng cửa chính cũng không gỡ bỏ được nó.
+
+55
+00:02:45,682 --> 00:02:48,925
+Để thiết lập, chúng đã ký 50 giao dịch liên tiếp.
+
+56
+00:02:48,925 --> 00:02:50,930
+Mỗi giao dịch trông như công việc thường lệ.
+
+57
+00:02:51,290 --> 00:02:53,973
+Và không một người nào ở Binance có thể tự mình thu hồi nó.
+
+58
+00:02:53,973 --> 00:02:56,320
+Chiếc ví cần chữ ký của nhiều bên.
+
+59
+00:02:56,320 --> 00:02:58,947
+Vì vậy Binance phải dựng một lối thoát ngay tại chỗ.
+
+60
+00:02:59,307 --> 00:03:03,666
+Lệnh chuyển bị đánh cắp cuối cùng hoàn tất lúc 23:56.
+
+61
+00:03:03,666 --> 00:03:04,911
+2.962 ether.
+
+62
+00:03:05,271 --> 00:03:08,342
+Lúc 00:10, chiếc chìa khóa dự phòng cuối cùng cũng bị hủy.
+
+63
+00:03:08,342 --> 00:03:10,078
+Bốn giờ sau khi mọi chuyện bắt đầu.
+
+64
+00:03:12,578 --> 00:03:13,688
+Giờ thì cuộc đua bắt đầu.
+
+65
+00:03:13,688 --> 00:03:17,018
+Hơn một nửa số chiến lợi phẩm không phải bitcoin hay ether.
+
+66
+00:03:17,018 --> 00:03:19,121
+Đó là stablecoin. Đô la kỹ thuật số.
+
+67
+00:03:19,481 --> 00:03:21,424
+Và đô la kỹ thuật số có một điểm yếu.
+
+68
+00:03:21,424 --> 00:03:23,907
+Các công ty phát hành chúng có thể đóng băng chúng.
+
+69
+00:03:24,267 --> 00:03:27,560
+Tether đóng băng số coin của mình 37 phút sau khi chúng đến nơi.
+
+70
+00:03:27,560 --> 00:03:29,017
+Hơn 1,5 tỷ đô la.
+
+71
+00:03:29,377 --> 00:03:35,682
+Circle đóng băng toàn bộ 823 triệu đô la USDC trước khi một đồng nào kịp di chuyển.
+
+72
+00:03:36,042 --> 00:03:37,795
+Nhưng trong những phút đầu tiên đó,
+
+73
+00:03:37,795 --> 00:03:44,158
+kẻ tấn công đã kịp đổi khoảng 786 triệu đô la stablecoin sang những thứ không ai đóng băng được.
+
+74
+00:03:44,518 --> 00:03:48,648
+Tổng cộng, 2,85 tỷ đô la đã bị đóng băng hoặc chặn lại.
+
+75
+00:03:48,648 --> 00:03:49,703
+Gần một nửa.
+
+76
+00:03:50,063 --> 00:03:54,111
+Đồng sáng lập Binance Yi He đăng câu nói mà thị trường cần.
+
+77
+00:03:54,111 --> 00:03:55,396
+Tiền của người dùng vẫn an toàn.
+
+78
+00:03:55,396 --> 00:03:57,837
+Binance sẽ chịu mọi tổn thất từ vụ tấn công.
+
+79
+00:03:58,197 --> 00:04:02,720
+Trong vòng hai ngày, Binance nói đã bù lại 98% số coin bị mất,
+
+80
+00:04:02,720 --> 00:04:04,121
+bằng tiền túi của mình.
+
+81
+00:04:04,481 --> 00:04:07,165
+Hai ngày sau, FBI nêu tên những kẻ trộm.
+
+82
+00:04:07,165 --> 00:04:08,508
+Triều Tiên, họ nói.
+
+83
+00:04:08,508 --> 00:04:10,425
+Một đơn vị mà FBI gọi là TraderTraitor.
+
+84
+00:04:10,785 --> 00:04:13,218
+FBI công bố hơn 600 địa chỉ ví
+
+85
+00:04:13,218 --> 00:04:16,426
+và yêu cầu mọi công ty tiền mã hóa trên thế giới chặn chúng.
+
+86
+00:04:16,786 --> 00:04:18,474
+Nửa còn lại thì đã đang chạy trốn.
+
+87
+00:04:20,974 --> 00:04:22,443
+Sáu giờ sau vụ trộm,
+
+88
+00:04:22,443 --> 00:04:26,173
+một ví duy nhất trên mạng Tron bắt đầu chia ra những khoản cực nhỏ.
+
+89
+00:04:26,173 --> 00:04:28,151
+Đến hàng trăm địa chỉ hoàn toàn mới.
+
+90
+00:04:28,511 --> 00:04:32,327
+Rồi hàng nghìn. Cuối cùng khoảng 7.700.
+
+91
+00:04:32,687 --> 00:04:35,779
+Lúc cao điểm, nó gửi một giao dịch mỗi 3 giây.
+
+92
+00:04:35,779 --> 00:04:36,567
+Suốt hai ngày.
+
+93
+00:04:36,927 --> 00:04:40,949
+Từ đó, tiền đi qua các cây cầu sang những blockchain khác.
+
+94
+00:04:40,949 --> 00:04:42,465
+Sáu cây cầu, trong 2,5 giờ.
+
+95
+00:04:42,825 --> 00:04:47,149
+Một cây cầu khóa coin trên một blockchain và phát ra coin tương ứng trên blockchain khác.
+
+96
+00:04:47,149 --> 00:04:50,870
+Với người lần theo dấu vết, đồng tiền bỗng đổi sang một ngôn ngữ khác.
+
+97
+00:04:51,230 --> 00:04:54,333
+XRP đi ra qua một dịch vụ hoán đổi tên là THORChain,
+
+98
+00:04:54,333 --> 00:04:56,075
+cho đến khi THORChain liên tục tạm dừng nó.
+
+99
+00:04:56,435 --> 00:04:59,652
+Số Solana bị bán, được chuyển qua cầu và đổi thành bitcoin.
+
+100
+00:04:59,652 --> 00:05:01,678
+Một phần ether đi vào Tornado Cash.
+
+101
+00:05:02,038 --> 00:05:05,920
+Một dịch vụ bảo mật tên là Privacy Cash nhận gần 7 triệu đô la,
+
+102
+00:05:05,920 --> 00:05:08,346
+rồi đóng cửa với các khoản nạp mới.
+
+103
+00:05:08,706 --> 00:05:10,992
+Rồi, trong một thời gian, mọi thứ im lặng.
+
+104
+00:05:11,352 --> 00:05:13,683
+Ngày 17 tháng 11, nó thức dậy.
+
+105
+00:05:13,683 --> 00:05:17,567
+Trong bốn buổi sáng, gần 500.000 ether đã di chuyển.
+
+106
+00:05:17,567 --> 00:05:19,207
+Khoảng 860 triệu đô la.
+
+107
+00:05:19,567 --> 00:05:21,652
+Luôn theo từng gói 12.000.
+
+108
+00:05:21,652 --> 00:05:24,035
+Luôn trong cùng một khung giờ sáng sớm.
+
+109
+00:05:24,395 --> 00:05:26,352
+Số ether được đổi sang bitcoin.
+
+110
+00:05:26,352 --> 00:05:28,364
+Và số bitcoin đi vào coinjoin.
+
+111
+00:05:28,724 --> 00:05:29,389
+Tại sao lại là bitcoin?
+
+112
+00:05:29,389 --> 00:05:33,378
+Vì không giống đô la kỹ thuật số, không có công ty nào có thể đóng băng nó.
+
+113
+00:05:33,738 --> 00:05:35,956
+Coinjoin là một giao dịch lớn dùng chung.
+
+114
+00:05:35,956 --> 00:05:38,913
+Hàng trăm người bỏ coin vào và lấy coin ra.
+
+115
+00:05:38,913 --> 00:05:41,586
+Sau đó, không ai biết được đồng coin nào là của ai.
+
+116
+00:05:41,946 --> 00:05:47,722
+Đến giữa tháng 12, ít nhất 14.300 bitcoin từ vụ trộm này đã đi qua đó.
+
+117
+00:05:47,722 --> 00:05:49,111
+Khoảng 830 triệu đô la.
+
+118
+00:05:49,471 --> 00:05:54,110
+Các nhà phân tích blockchain tại Elliptic đếm được hơn 27.000 ví,
+
+119
+00:05:54,110 --> 00:05:57,405
+trên 16 blockchain, và khoảng 90.000 giao dịch.
+
+120
+00:05:57,765 --> 00:06:01,400
+Trên Tron, mỗi đô la bị di chuyển khoảng 9 lần.
+
+121
+00:06:01,760 --> 00:06:07,907
+Và khoảng 16 triệu đô la rơi vào những ví cũng đang giữ tiền từ một vụ trộm sàn khác trong năm nay.
+
+122
+00:06:07,907 --> 00:06:08,901
+Vụ hack Bitget.
+
+123
+00:06:11,401 --> 00:06:13,252
+Vào tháng 12, việc bán ra tăng tốc.
+
+124
+00:06:13,612 --> 00:06:17,166
+Một ví bán 17.000 ether trong một ngày.
+
+125
+00:06:17,166 --> 00:06:19,504
+Rồi 12.000. Rồi 26.000.
+
+126
+00:06:19,504 --> 00:06:21,748
+38 triệu đô la trong 24 giờ.
+
+127
+00:06:22,108 --> 00:06:24,089
+Mỗi gói đều đi cùng một con đường.
+
+128
+00:06:24,089 --> 00:06:26,709
+Ether sang đô la. Đô la sang bitcoin.
+
+129
+00:06:26,709 --> 00:06:28,243
+Bitcoin vào coinjoin.
+
+130
+00:06:28,603 --> 00:06:33,402
+Ngày 15 tháng 12, ví đó vẫn còn giữ hơn 150.000 ether.
+
+131
+00:06:33,762 --> 00:06:35,370
+Và rồi đến phần kỳ lạ nhất.
+
+132
+00:06:35,730 --> 00:06:39,208
+18.270 bitcoin bị lấy trong đêm đầu tiên,
+
+133
+00:06:39,208 --> 00:06:43,239
+trị giá khoảng 1,5 tỷ đô la vào ngày hôm đó, vẫn chưa hề di chuyển.
+
+134
+00:06:43,239 --> 00:06:43,950
+Không một lần nào.
+
+135
+00:06:44,310 --> 00:06:47,585
+Chúng nằm ở 19 địa chỉ mà cả thế giới đang theo dõi.
+
+136
+00:06:47,945 --> 00:06:51,640
+Nếu chúng di chuyển, mọi sàn làm việc với danh sách của FBI sẽ thấy.
+
+137
+00:06:52,000 --> 00:06:54,381
+Theo những gì có thể thấy trên blockchain,
+
+138
+00:06:54,381 --> 00:06:57,204
+chưa có phần nào của số tiền này được xác nhận đã rút ra tiền mặt.
+
+139
+00:06:57,204 --> 00:06:57,647
+Chưa.
+
+140
+00:06:58,007 --> 00:07:01,824
+Chainalysis dự đoán việc rút tiền sẽ kéo dài sang tận năm 2027.
+
+141
+00:07:02,184 --> 00:07:08,222
+Năm 2025, stablecoin bị đánh cắp nằm trong các ví liên quan đến Triều Tiên hơn một ngày rồi mới di chuyển.
+
+142
+00:07:08,222 --> 00:07:11,637
+Năm nay, theo Chainalysis, trung bình là 29 phút.
+
+143
+00:07:11,997 --> 00:07:16,529
+Con số của họ cho cả năm: hơn 10 tỷ đô la tiền mã hóa bị đánh cắp.
+
+144
+00:07:16,529 --> 00:07:19,146
+Khoảng hai phần ba trong chỉ một đêm này.
+
+145
+00:07:19,506 --> 00:07:22,883
+Và Triều Tiên, theo họ, đứng sau khoảng 8 tỷ đô la trong đó.
+
+146
+00:07:23,243 --> 00:07:25,571
+Khách hàng của Binance được bồi hoàn đầy đủ.
+
+147
+00:07:25,571 --> 00:07:28,674
+Đến ngày 26 tháng 11, mọi lệnh rút tiền đã được mở lại.
+
+148
+00:07:29,034 --> 00:07:32,761
+Hóa đơn do chính Binance trả, từ quỹ dự trữ của mình.
+
+149
+00:07:36,661 --> 00:07:39,099
+Vậy, 6,3 tỷ đô la đã đi đâu?
+
+150
+00:07:39,459 --> 00:07:41,640
+Gần một nửa bị đóng băng trong vòng vài giờ.
+
+151
+00:07:42,000 --> 00:07:44,376
+Một đống bitcoin nằm im, chờ đợi.
+
+152
+00:07:44,736 --> 00:07:47,268
+Và phần còn lại đi qua hàng nghìn ví,
+
+153
+00:07:47,268 --> 00:07:50,554
+vài cây cầu và một máy trộn chẳng bao giờ hỏi tiền là của ai.
+
+154
+00:07:50,914 --> 00:07:52,441
+Không điều gì trong số đó cần đến phép màu.
+
+155
+00:07:52,441 --> 00:07:53,804
+Không blockchain nào bị bẻ khóa.
+
+156
+00:07:53,804 --> 00:07:57,620
+Thứ bị phá vỡ là lòng tin của một người dành cho một người lạ đã mời anh làm việc.
+
+157
+00:07:57,980 --> 00:08:01,615
+Tất cả bắt đầu từ một buổi phỏng vấn xin việc, và một bài kiểm tra chạy trên nhầm máy tính.
+
+158
+00:08:01,975 --> 00:08:03,107
+Đây là Siphon Files.
+
+159
+00:08:03,107 --> 00:08:06,127
+Mọi khẳng định trong video này đều có nguồn trong phần mô tả.

@@ -1,0 +1,163 @@
+Pe 17 decembrie, o firmă din orașul indian Pune a primit un SMS de la banca ei.
+450.000 de rupii (₹4,5 lakh) tocmai plecaseră din contul ei.
+Nimeni din firmă nu îi trimisese.
+Au scris băncii.
+Inginerii băncii au început să caute.
+Iar transferul mic s-a dovedit capătul unui fir foarte lung.
+În patru zile, peste 1.100 de transferuri plecaseră de la Bank of Maharashtra,
+una dintre băncile de stat ale Indiei.
+925 de milioane de rupii (₹92,54 crore).
+Cam 10 milioane de dolari.
+Trimise în conturi de la 57 de bănci diferite.
+Printre conturile golite: un fond de stat pentru drumuri rurale
+și federația de cricket a Indiei.
+Nimeni n-a dat clic pe un link dubios.
+Nimeni n-a dat vreo parolă.
+Deci cum au ieșit banii și unde s-au dus?
+Bank of Maharashtra există din 1935.
+Sediul ei e în Pune și e deținută de statul indian.
+Companiile mari și instituțiile statului nu plătesc oamenii pe rând.
+Încarcă o listă întreagă, iar banca o trimite.
+La Bank of Maharashtra, serviciul se numește MahaPay.
+Și pentru că o singură încărcare poate muta milioane,
+e protejat ca o ușă cu două chei.
+Prima cheie e o persoană numită „maker”.
+Ea pregătește plata.
+A doua cheie e o altă persoană, „checker”-ul.
+El o aprobă.
+Nimeni nu poate face ambele lucruri.
+Asta e tot rostul.
+Iar peste toate, o parolă unică,
+trimisă pe telefonul clientului, înainte să plece ceva.
+Doi oameni și un cod.
+Ani la rând, a fost de ajuns.
+Luni, 14 decembrie, a plecat prima plată neautorizată.
+Poliția spune că atacatorii intraseră în sistemele băncii înseși.
+Nu în telefonul unui client.
+Nu în laptopul unui client. În bancă.
+Potrivit anchetei preliminare relatate de presa indiană,
+au schimbat cine avea voie să aprobe ce.
+O singură identitate, susțin ei, a ajuns să țină ambele chei.
+Anchetatorii au găsit un nume de utilizator pe care nimeni nu-l putea explica.
+Cinci litere. TMPOS.
+Și parolele unice?
+Poliția spune că și pasul acela a fost manipulat.
+Plățile au trecut fără ca titularii reali să le confirme vreodată.
+Așa că, patru zile, banca a trimis bani,
+și fiecare verificare făcută a spus da.
+Transfer după transfer. 1.113.
+Nu un singur transfer mare.
+Sute și sute de transferuri mai mici, întinse pe patru zile.
+Cei mai mulți au venit dintr-un singur cont: un fond al guvernului din Maharashtra care plătește drumuri în sate.
+Cam 860 de milioane de rupii (₹86,14 crore).
+Alte 39 de milioane (₹3,92 crore) au ieșit dintr-un cont legat de BCCI,
+organismul care conduce cricketul în India.
+Cum au intrat atacatorii prima dată încă nu se știe.
+Și patru zile, nimeni din bancă n-a observat.
+Nu sistemele de monitorizare ale băncii au observat.
+A fost un client.
+O firmă din Pune, cu alertele SMS pornite,
+a văzut pe 17 decembrie o plată pe care n-o recunoștea.
+I-a scris băncii: noi n-am făcut plata asta.
+Echipa software a băncii a deschis MahaPay.
+Și a găsit urma.
+Pe 18 decembrie, banca a mers la poliție.
+Pe 19 decembrie, a anunțat bursele.
+Prima comunicare nu spunea câți bani lipseau.
+Spunea că impactul nu era de așteptat să fie semnificativ.
+În următoarea zi de tranzacționare, acțiunile băncii au scăzut cu circa 6%.
+Pe 20 decembrie, federația de cricket a dat propriul comunicat.
+Banca pusese înapoi fiecare rupie.
+Federația nu pierduse nimic.
+Federația a adăugat că atacul lovise sistemele băncii,
+nu controalele ei, care cer semnătura a doi oameni.
+Și fondul de drumuri a fost realimentat.
+Cam 860 de milioane de rupii (₹86,14 crore), puse înapoi de bancă.
+Deci clienții și-au primit banii înapoi.
+Ceea ce înseamnă că banii care lipsesc acum sunt ai băncii.
+Iar banii aceia deja se mișcau.
+Transferurile nu au mers într-un singur cont.
+Au mers în conturi de la 57 de bănci.
+Multe dintre ele, spune poliția, sunt ceea ce anchetatorii numesc conturi-catâr.
+Un cont-catâr e un cont bancar închiriat.
+Titularul primește un comision.
+Altcineva îl folosește ca să mute bani.
+Anchetatorii au semnalat până acum peste 71.000 de conturi.
+Peste 35.000 sunt înghețate.
+Primele șase persoane reținute de poliție primiseră, spune poliția,
+peste 100 de milioane de rupii (₹10 crore) în total.
+Dar mulți dintre bani n-au rămas mult timp digitali.
+Comisarul poliției din Pune spune că circa 510 milioane de rupii (₹51 crore) au fost scoase cash.
+Mai mult de jumătate din tot.
+Iar odată ce banii cash ies dintr-o sucursală, urmărirea lor devine mult mai grea.
+În 13 state. Maharashtra. Kerala.
+Karnataka. Delhi. Gujarat.
+Bancomatele au limite zilnice.
+Așa că cea mai mare parte, cam 450 de milioane,
+a ieșit la ghișeu, cu cecuri și formulare de retragere.
+Sucursale obișnuite. Formulare obișnuite.
+Nume reale pe conturi reale.
+O parte din rest, spun anchetatorii, a fost transformată în cripto.
+Urmăresc portofele și conturi de exchange.
+Înghețați până acum: circa 210 milioane de rupii (₹21 crore).
+Deci cam un sfert e oprit.
+Mai mult de jumătate e cash.
+Și undeva, cineva îi ține.
+Iată partea care a făcut titluri în India.
+Pe 4 decembrie, cu zece zile înainte de primul transfer,
+guvernatorul băncii centrale a Indiei avertizase public despre amenințările cibernetice la adresa băncilor.
+Pe 19 noiembrie, cu aproape o lună înainte de atac,
+adjunctul consilierului național de securitate al Indiei a condus o ședință despre amenințările cibernetice la adresa băncilor.
+Banca centrală a fost acolo.
+Agenția națională de securitate cibernetică a fost acolo.
+Băncile au fost acolo.
+S-a împărțit o listă de adrese de internet suspecte,
+cu o instrucțiune: întăriți-vă apărarea și urmăriți-le pe acestea.
+Potrivit Indian Express,
+unele dintre adresele folosite împotriva Bank of Maharashtra erau pe acea listă.
+Adrese urmărite până în China și Hong Kong.
+O adresă e locul de unde vine o conexiune.
+Nu e cine se află în spatele ei.
+Nimeni n-a fost identificat public ca atacator.
+Cu câteva săptămâni înainte, agenția cibernetică a Indiei avertizase și despre un grup pe care îl numește Crafty Falcon,
+care folosește unelte AI publice ca să automatizeze atacuri asupra sistemelor de plăți.
+Nicio sursă oficială n-a legat acel grup de acest caz.
+Ce nu spun sursele e ce a făcut banca cu lista.
+Iar Pune a mai văzut asta.
+În august 2018, o altă bancă din Pune, Cosmos,
+a pierdut circa 940 de milioane de rupii (₹94,42 crore) în două zile.
+Atunci, atacatorii au trecut prin sistemul care comunică cu bancomatele.
+Carduri clonate au fost folosite ca să scoată bani în peste 20 de țări.
+Opt ani mai târziu, aproape aceeași sumă.
+O altă ușă.
+Poliția din Pune a pus 200 de oameni pe caz.
+Pe 27 decembrie, a făcut primele arestări.
+Un cuplu, ridicat în Pune.
+Până atunci, poliția interogase peste 16 persoane.
+Poliția susține că au folosit circa 13 milioane de rupii (₹1,30 crore) din banii furați.
+Și susține că cuplul a găsit conturi bancare prin intermediari,
+oferind titularilor un comision, deghizat în investiție.
+A doua zi, încă doi.
+Doi bărbați din Barmer, în Rajasthan, acuzați că au făcut retrageri cash.
+Patru persoane arestate.
+Toate, deocamdată, pe drumul de ieșire al banilor.
+Niciuna nu e acuzată că a spart banca.
+Cei care au intrat în sistemele băncii,
+care au rescris cheile, n-au fost numiți.
+Poliția încă urmărește banii, inclusiv cripto.
+Ancheta e deschisă.
+Deci, la final de decembrie.
+925 de milioane de rupii (₹92,54 crore) ieșiți, în patru zile.
+Fiecare client despăgubit, de bancă.
+Mai mult de jumătate din bani dispăruți cash.
+Cam un sfert înghețat.
+Patru arestări, pe partea de cash.
+Ușa în sine, încă un mister.
+Iar cei care chiar au spart? Niciun nume.
+Nicio față. Nicio arestare.
+Și dacă cineva îți oferă bani ca să-ți folosească contul bancar,
+acum știi la ce folosește.
+Totul a început cu un singur SMS,
+de circa 450.000 de rupii, pe care o firmă a refuzat să-l ignore.
+Acesta e Siphon Files.
+Fiecare afirmație din acest video are sursa în descriere.

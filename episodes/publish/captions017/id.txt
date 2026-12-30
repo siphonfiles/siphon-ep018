@@ -1,0 +1,163 @@
+Pada 17 Desember, sebuah perusahaan di kota Pune, India, menerima SMS dari banknya.
+450.000 rupee (₹4,5 lakh) baru saja keluar dari rekeningnya.
+Tak seorang pun di perusahaan itu yang mengirimnya.
+Mereka menulis ke bank.
+Para teknisi bank mulai mencari.
+Dan transfer kecil itu ternyata ujung dari benang yang sangat panjang.
+Dalam empat hari, lebih dari 1.100 transfer keluar dari Bank of Maharashtra,
+salah satu bank milik negara di India.
+925 juta rupee (₹92,54 crore).
+Sekitar 10 juta dolar.
+Dikirim ke rekening di 57 bank berbeda.
+Di antara rekening yang dikuras: dana negara untuk jalan pedesaan
+dan badan kriket India.
+Tak ada yang mengeklik tautan berbahaya.
+Tak ada yang memberikan kata sandi.
+Jadi, bagaimana uang itu keluar, dan ke mana perginya?
+Bank of Maharashtra sudah ada sejak 1935.
+Kantor pusatnya di Pune, dan bank ini milik negara India.
+Perusahaan besar dan instansi pemerintah tidak membayar orang satu per satu.
+Mereka mengunggah satu daftar penuh, dan bank yang mengirimkannya.
+Di Bank of Maharashtra, layanan itu bernama MahaPay.
+Dan karena satu unggahan bisa memindahkan jutaan,
+layanan itu dilindungi seperti pintu dengan dua kunci.
+Kunci pertama adalah seseorang yang disebut "maker".
+Maker menyiapkan pembayaran.
+Kunci kedua adalah orang lain, "checker".
+Checker menyetujuinya.
+Satu orang tak boleh melakukan keduanya.
+Itulah intinya.
+Dan di atas itu, kata sandi sekali pakai,
+dikirim ke ponsel nasabah sendiri, sebelum apa pun keluar.
+Dua orang dan satu kode.
+Selama bertahun-tahun, itu sudah cukup.
+Pada Senin, 14 Desember, pembayaran tanpa izin pertama keluar.
+Polisi mengatakan para penyerang sudah masuk ke sistem milik bank itu sendiri.
+Bukan ke ponsel nasabah.
+Bukan ke laptop nasabah. Ke bank.
+Menurut penyelidikan awal yang diberitakan media India,
+mereka mengubah siapa yang boleh menyetujui apa.
+Satu identitas, menurut tuduhan mereka, akhirnya memegang kedua kunci.
+Penyidik menemukan nama pengguna yang tak bisa dijelaskan siapa pun.
+Lima huruf. TMPOS.
+Lalu kata sandi sekali pakai?
+Polisi bilang langkah itu juga diakali.
+Pembayaran lolos tanpa pernah dikonfirmasi pemilik rekening yang sebenarnya.
+Jadi selama empat hari, bank terus mengirim uang,
+dan setiap pemeriksaan yang dijalankannya berkata ya.
+Transfer demi transfer. Sebanyak 1.113.
+Bukan satu transfer besar.
+Ratusan demi ratusan transfer yang lebih kecil, tersebar dalam empat hari.
+Sebagian besar keluar dari satu rekening: dana pemerintah Maharashtra untuk membiayai jalan di desa-desa.
+Sekitar 860 juta rupee (₹86,14 crore).
+39 juta lagi (₹3,92 crore) keluar dari rekening yang terkait dengan BCCI,
+badan yang mengelola kriket di India.
+Bagaimana para penyerang pertama kali masuk masih belum diketahui.
+Dan selama empat hari, tak seorang pun di bank menyadarinya.
+Bukan sistem pemantauan bank yang menyadarinya.
+Seorang nasabah.
+Sebuah perusahaan di Pune, dengan notifikasi SMS aktif,
+melihat debet yang tak dikenalnya pada 17 Desember.
+Perusahaan itu mengirim email ke bank: kami tidak pernah melakukan pembayaran ini.
+Tim perangkat lunak bank membuka MahaPay.
+Dan menemukan jejaknya.
+Pada 18 Desember, bank melapor ke polisi.
+Pada 19 Desember, bank memberi tahu bursa saham.
+Laporan pertama itu tidak menyebut berapa yang hilang.
+Isinya mengatakan dampaknya tidak diperkirakan material.
+Pada hari perdagangan berikutnya, saham bank turun sekitar 6%.
+Pada 20 Desember, badan kriket mengeluarkan pernyataannya sendiri.
+Bank sudah mengembalikan setiap rupee.
+Badan itu tidak kehilangan apa pun.
+Badan itu menambahkan bahwa serangan mengenai sistem bank,
+bukan kontrolnya sendiri, yang memerlukan tanda tangan dua orang.
+Uang untuk jalan desa juga kembali.
+Sekitar 860 juta rupee (₹86,14 crore), dikembalikan oleh bank.
+Jadi kerugian nasabah sudah diganti.
+Artinya, uang yang hilang sekarang adalah uang bank.
+Dan uang itu sudah bergerak.
+Transfer-transfer itu tidak masuk ke satu rekening.
+Semuanya masuk ke rekening di 57 bank.
+Banyak di antaranya, kata polisi, adalah yang disebut penyidik sebagai rekening keledai uang.
+Rekening keledai adalah rekening bank yang disewakan.
+Pemiliknya mendapat komisi.
+Orang lain memakainya untuk memindahkan uang.
+Penyidik kini sudah menandai lebih dari 71.000 rekening.
+Lebih dari 35.000 dibekukan.
+Enam orang pertama yang ditahan polisi, menurut polisi,
+secara total menerima lebih dari 100 juta rupee (₹10 crore).
+Tapi banyak dari uang itu tak lama tetap berbentuk digital.
+Komisaris polisi Pune mengatakan sekitar 510 juta rupee (₹51 crore) ditarik tunai.
+Lebih dari separuh seluruhnya.
+Dan begitu uang tunai keluar dari kantor cabang, melacaknya jadi jauh lebih sulit.
+Di 13 negara bagian. Maharashtra. Kerala.
+Karnataka. Delhi. Gujarat.
+Mesin ATM punya batas harian.
+Jadi sebagian besar, sekitar 450 juta,
+keluar lewat teller, dengan cek dan slip penarikan.
+Kantor cabang biasa. Formulir biasa.
+Nama asli di rekening asli.
+Sebagian sisanya, kata penyidik, diubah menjadi kripto.
+Mereka sedang melacak dompet dan akun di bursa.
+Yang dibekukan sejauh ini: sekitar 210 juta rupee (₹21 crore).
+Jadi kira-kira seperempat sudah dihentikan.
+Lebih dari separuh berupa uang tunai.
+Dan di suatu tempat, seseorang memegangnya.
+Inilah bagian yang menjadi berita utama di India.
+Pada 4 Desember, sepuluh hari sebelum transfer pertama,
+gubernur bank sentral India sudah memperingatkan secara terbuka soal ancaman siber terhadap bank.
+Pada 19 November, hampir sebulan sebelum serangan,
+wakil penasihat keamanan nasional India memimpin rapat tentang ancaman siber terhadap bank.
+Bank sentral hadir.
+Badan keamanan siber nasional hadir.
+Bank-bank hadir.
+Sebuah daftar alamat internet yang mencurigakan dibagikan,
+dengan instruksi: perkuat pertahanan kalian, dan awasi alamat-alamat ini.
+Menurut Indian Express,
+sebagian alamat yang dipakai untuk menyerang Bank of Maharashtra ada di daftar itu.
+Alamat yang dilacak ke Tiongkok dan Hong Kong.
+Alamat menunjukkan dari mana sebuah koneksi datang.
+Bukan siapa yang ada di baliknya.
+Tak ada yang diidentifikasi secara publik sebagai penyerang.
+Beberapa minggu sebelumnya, badan siber India juga memperingatkan soal kelompok yang disebutnya Crafty Falcon,
+yang memakai alat AI publik untuk mengotomatiskan serangan ke sistem pembayaran.
+Tak ada sumber resmi yang mengaitkan kelompok itu dengan kasus ini.
+Yang tidak disebutkan sumber-sumber itu adalah apa yang dilakukan bank dengan daftar tersebut.
+Dan Pune pernah mengalami ini sebelumnya.
+Pada Agustus 2018, bank lain di kota yang sama, Cosmos,
+kehilangan sekitar 940 juta rupee (₹94,42 crore) dalam dua hari.
+Saat itu, para penyerang masuk lewat sistem yang terhubung dengan mesin ATM.
+Kartu kloning dipakai untuk menarik uang di lebih dari 20 negara.
+Delapan tahun kemudian, jumlahnya hampir sama.
+Pintunya berbeda.
+Polisi Pune mengerahkan 200 orang untuk kasus ini.
+Pada 27 Desember, mereka melakukan penangkapan pertama.
+Sepasang suami istri, ditangkap di Pune.
+Saat itu, polisi sudah memeriksa lebih dari 16 orang.
+Polisi menuduh mereka memakai sekitar 13 juta rupee (₹1,30 crore) dari uang curian.
+Dan menuduh pasangan itu mendapatkan rekening bank lewat perantara,
+dengan menawarkan komisi kepada pemiliknya, dikemas seolah investasi.
+Keesokan harinya, dua orang lagi.
+Dua pria dari Barmer, di Rajasthan, dituduh melakukan penarikan tunai.
+Empat orang ditangkap.
+Semuanya, sejauh ini, di jalur keluarnya uang.
+Tak satu pun dituduh membobol bank.
+Orang-orang yang masuk ke sistem bank,
+yang menulis ulang kunci-kuncinya, belum disebut namanya.
+Polisi masih mengikuti jejak uangnya, termasuk kripto.
+Penyelidikan masih berjalan.
+Jadi, per akhir Desember.
+925 juta rupee (₹92,54 crore) keluar, dalam empat hari.
+Semua nasabah mendapat ganti rugi, dari bank.
+Lebih dari separuh uang hilang dalam bentuk tunai.
+Sekitar seperempat dibekukan.
+Empat penangkapan, di sisi uang tunai.
+Pintunya sendiri masih misteri.
+Lalu orang-orang yang benar-benar membobolnya? Tanpa nama.
+Tanpa wajah. Tanpa penangkapan.
+Dan kalau ada yang menawarimu uang untuk memakai rekening bankmu,
+sekarang kamu tahu untuk apa.
+Semuanya berawal dari satu SMS,
+sekitar 450.000 rupee, yang menolak diabaikan oleh satu perusahaan.
+Ini Siphon Files.
+Setiap klaim dalam video ini bersumber di deskripsi.
