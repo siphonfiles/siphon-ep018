@@ -1,15 +1,15 @@
-"""Ep. 017: accepted Z-Image stills (siphon-ep013 renders branch, runs 9-11) -> illustrations/ep018/img/<id>.jpg
+"""Ep. 018: accepted Z-Image stills (siphon-ep013 renders branch, runs 14-15) -> illustrations/ep018/img/<id>.jpg
 + <id>_depth.png (8-bit 1024x576, blurred) + lights.json.
-CPU fixes: the invented emblems and sign lettering on the two bank buildings blurred. Usage: python scripts/ep018_prep_images.py <renders_illustrations_dir>"""
+CPU fixes: the invented lettering on the bank sign in t4b blurred. Usage: python scripts/ep018_prep_images.py <renders_illustrations_dir>"""
 import os, sys, json, math
 import numpy as np, cv2
 
 R = sys.argv[1]
 OUT = "illustrations/ep018/img"; os.makedirs(OUT, exist_ok=True)
-RUNS = ["run-12", "run-13"]           # later runs replace earlier ones (fixes)
+RUNS = ["run-14", "run-15"]           # later runs replace earlier ones (fixes)
 REJECT = set(json.load(open("illustrations/ep018/rejected.json")))
-BLUR = {"t4_bank_building_night": [(1135, 410, 1220, 490), (942, 545, 1042, 590)], "f1_bank_dawn": [(1080, 0, 1215, 130)]}
-OUTSIDE = {"t4_bank_building_night", "t6_village_road", "t6b_cricket_ground_night", "k5_police_station_exterior", "k8_cricket_pavilion_morning", "d7_highway_india_night", "d8b_atm_night", "h5_desert_town_dusk", "f1_bank_dawn"}
+BLUR = {"t4b_parking_clock": [(815, 435, 945, 545)]}
+OUTSIDE = {"t1_bank_drivethru_dusk", "t4_car_taillights_leaving", "t4b_parking_clock", "a1_atm_wall_outside", "b1_vegas_strip_night", "k1_mexico_street_atm", "k7_lone_machine_street", "k9_parking_lot_car", "d6_second_bank_dawn", "d7_texas_gas_station", "d8_new_years_eve", "e2_courthouse_nebraska", "e5_cars_convoy_highway", "e6_credit_union_night", "e11b_maine_town_winter", "h9_street_atm_watch"}
 
 
 def blur(im, box):

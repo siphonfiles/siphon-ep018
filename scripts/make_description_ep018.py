@@ -1,4 +1,4 @@
-"""Description for ep. 017 with chapter times read from the timeline. -> episodes/publish/017-description.txt"""
+"""Description for ep. 018 with chapter times read from the timeline. -> episodes/publish/018-description.txt"""
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 tl = json.load(open(os.path.join(ROOT, "graphics/doc/ep018_full.timeline.json")))
@@ -10,33 +10,31 @@ def mmss(s):
     return f"{s // 60}:{s % 60:02d}"
 
 
-CH = [(0, "One text message"), (st["c1"], "A door with two keys"), (st["c2"], "Four days"),
-      (st["c3"], "The text message"), (st["c4"], "Where the money went"), (st["c5"], "The warning"),
-      (st["c6"], "The hunt"), (st["c7a"], "Status as of 30 December 2026")]
-intro = ("Between 14 and 17 December 2026, about ₹92.54 crore (roughly $10 million) left Bank of Maharashtra in 1,113 unauthorised transfers to accounts at 57 banks, "
-         "including money from a Maharashtra rural roads fund and an account linked to the BCCI. Nobody clicked a bad link: police say the attackers got inside the bank's own systems "
-         "and tampered with the maker-checker approvals and the one-time password step on its corporate payments platform. It was a customer's text alert that exposed it. "
-         "Where did the money go? Mule accounts, about ₹51 crore withdrawn in cash across 13 states, some of it into crypto, about ₹21 crore frozen. "
-         "Plus the warning a month earlier, and the first arrests.")
+CH = [(0, "Two men, a key, an hour"), (st["c1"], "The machine in the wall"), (st["c2"], "The show in Las Vegas"),
+      (st["c3"], "From a stage to the street"), (st["c4"], "Seven hundred times"), (st["c5"], "The crews"),
+      (st["c6"], "Closing the door"), (st["c7a"], "Status as of 30 December 2026")]
+intro = ("No card. No PIN. In Glendale, Wisconsin, two men opened a bank's cash machine with a key, drove away, and came back an hour later "
+         "to collect about $110,000. The FBI calls ATM jackpotting a new way to rob a bank: 1,900 attacks in the US since 2020, more than 700 of them in 2025 alone, "
+         "with over $20 million lost that year. How a cash machine is made to pay out without the bank ever being asked, how a 2010 stage demo in Las Vegas became a crime wave, "
+         "who prosecutors say is behind it, and why your own account was never at risk.")
 src = """Sources
-[S1] Business Standard / PTI, report on the Bank of Maharashtra cyber fraud and Pune Police Commissioner Amitesh Kumar's briefing (20 December 2026); the bank's stock exchange filing (19 December 2026)
-[S2] BCCI statement signed by Hon. Secretary Devajit Saikia (20 December 2026)
-[S3] DQ India, report on how an SMS alert exposed the fraud, citing the bank's disclosure and the preliminary investigation reported by The Indian Express (29-30 December 2026)
-[S4] Pune Police Commissioner Amitesh Kumar on the cash withdrawals (23 December 2026), as reported by NDTV Profit and others; Inc42 on the six people detained
-[S5] The Indian Express on the IP addresses flagged at the 19 November 2026 meeting (23 December 2026), via Inc42 and The Quint
-[S6] CERT-In advisories of 9 October and 4 November 2026 ("Crafty Falcon"), as reported by Inc42 and The420
-[S7] ANI, The Statesman and Daily Pioneer on the first arrests in Pune (27 December 2026)
-[S8] India Today, Deccan Chronicle and CNBC-TV18 on the further arrests and the crypto trail (28 December 2026)
-[S9] Business Today on the share price (21-22 December 2026)
-[S10] RBI Governor Sanjay Malhotra, monetary policy press conference (4 December 2026)
-[S11] Hindustan Times on the Cosmos Bank cyber attack in Pune (15 and 17 August 2018)
-[S12] Bank of Maharashtra: founded 1935, head office in Pune, nationalised 1969"""
-tail = """All images are illustrations. Messages, screens, user IDs and addresses shown on screen are reconstructions for illustration; the IP addresses are masked. No real people are shown.
-The investigation is ongoing and nobody has been convicted. The method described is what police and the preliminary investigation allege. Nobody has been publicly identified as the attacker, and no official source has linked the "Crafty Falcon" group to this case.
-Rupee figures are converted to US dollars approximately. Figures are as of the date this video was made (30 December 2026). AI tools helped create this video.
-Never let anyone use your bank account for a commission: in India, report cyber fraud at cybercrime.gov.in or on 1930.
+[S1] FBI FLASH-20260219-001, "Increase in Malware Enabled ATM Jackpotting Incidents Across United States" (19 February 2026)
+[S2] WISN 12 / CNN, "FBI warns of growing bank robbery trend where thieves install malware on ATMs" (15 November 2026): Glendale and Greenfield, Wisconsin
+[S3] US Department of Justice, Office of Public Affairs, "Six More Defendants Charged in International 'ATM Jackpotting' Scheme" (20 February 2026)
+[S4] US Department of Justice, 87 defendants charged (26 January 2026); earlier charges reported by SecurityWeek and The Register (December 2025); total DOJ jackpotting losses as reported by Security Affairs (20 February 2026)
+[S5] Wired and Computerworld on Barnaby Jack's Black Hat demonstration (July 2010); The Register and Computerworld on the pulled 2009 talk
+[S6] Symantec on Ploutus in Mexico (2013); The Hacker News citing the FBI (February 2026)
+[S7] KrebsOnSecurity (27 January 2018) and the US Secret Service (January 2018) on the first jackpotting attacks in the US; Fortune, Washington Post / Newser and Reuters coverage
+[S8] FDIC Office of Inspector General, "ATM Jackpotting" alert (2026)
+[S9] US Attorney's Office, District of Massachusetts, as reported by Yahoo News (February 2026): Augusta, Maine and Norwich, Connecticut
+[S10] Moneywise / Yahoo on jackpotting in Harris County, Texas (2026)
+[S11] Payments Journal, "FBI Warns ATM Jackpotting Fraud Attempts Are Back on the Rise" (23 February 2026)"""
+tail = """All images are illustrations. No real people, banks or ATM makers are shown; the bank camera sequence is described from news reports, not reproduced.
+Everyone mentioned in the federal cases has been charged, not convicted, and is presumed innocent. This video describes what happened and how banks are told to defend themselves; it is not a guide.
+Figures are as of the date this video was made (30 December 2026). AI tools helped create this video.
+If you see a cash machine with its front open and no bank staff around, tell the bank or call the police.
 
-#cybercrime #banking #india"""
-with open(os.path.join(ROOT, "episodes/publish/017-description.txt"), "w") as f:
+#atm #jackpotting #truecrime"""
+with open(os.path.join(ROOT, "episodes/publish/018-description.txt"), "w") as f:
     f.write(intro + "\n\nChapters\n" + "\n".join(f"{mmss(t)} {n}" for t, n in CH) + "\n\n" + src + "\n\n" + tail + "\n")
-print(open(os.path.join(ROOT, "episodes/publish/017-description.txt")).read()[:900])
+print(open(os.path.join(ROOT, "episodes/publish/018-description.txt")).read()[:600])
