@@ -111,7 +111,7 @@ def build(tl):
             T.append((x0, x1, fn, p))
 
     def C(k, n, title):
-        L(k, P(M.chapter, n=n, title=title, v=n))
+        L(k, P(M.chapter, n=n, title=title, v=n, total=6))
 
     A, R_, I_, G_ = S.AMBER, S.RED, S.INK, S.GREY
 

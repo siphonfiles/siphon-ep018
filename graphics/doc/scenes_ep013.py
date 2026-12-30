@@ -224,16 +224,20 @@ def title_ep(ctx, t, d):
     _label(ctx, "BERNARD L. MADOFF · 1938–2021", W / 2, 740, a * ease_out(prog(t, 0.8, 0.6)), GREY, 24, "center")
 
 
-def chapter(ctx, t, d, n, title, v=0):
-    """Chapter card styled as a statement section header."""
+def chapter(ctx, t, d, n, title, v=0, total=5):
+    """Chapter card styled as a statement section header (title shrinks to fit the frame)."""
+    from engine import text_width
     a = fade_io(t, d, 0.25, 0.3)
     q = ease_out(prog(t, 0.05, 0.5))
-    _label(ctx, f"SECTION {n} OF 5", 300, 430, a * q, GREY, 24)
+    _label(ctx, f"SECTION {n} OF {total}", 300, 430, a * q, GREY, 24)
     rgba(ctx, AMBER, a)
     ctx.rectangle(300, 460, 1320 * q, 3)
     ctx.fill()
-    text(ctx, title, 300, 600, INK, a * ease_out(prog(t, 0.2, 0.5)), face=HEAD, size=120)
-    for i in range(5):
+    size = 120
+    while size > 60 and text_width(ctx, title, face=HEAD, size=size) > W - 420:
+        size -= 4
+    text(ctx, title, 300, 600, INK, a * ease_out(prog(t, 0.2, 0.5)), face=HEAD, size=size)
+    for i in range(total):
         rgba(ctx, AMBER if i < n else DIM, a)
         ctx.rectangle(300 + i * 70, 680, 54, 8)
         ctx.fill()

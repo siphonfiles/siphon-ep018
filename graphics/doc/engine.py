@@ -259,6 +259,21 @@ elif THEME == "ep017":
     SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
 
 
+# SIPHON_THEME=ep018 (ATM jackpotting): near-black navy, cold cyan screen light as accent, warm sodium only
+# as a second colour, red only for the thefts; backdrop: a faint cash-machine keypad grid and a dispenser slot
+# whose light breathes, with thin "notes" sliding out now and then.
+elif THEME == "ep018":
+    BG = (0x0A / 255, 0x0E / 255, 0x14 / 255)
+    AMBER = (0x5C / 255, 0xD6 / 255, 0xE8 / 255)
+    INK = (0xEC / 255, 0xEF / 255, 0xF2 / 255)
+    GREY = (0x8A / 255, 0x96 / 255, 0xA3 / 255)
+    DIM = (0x16 / 255, 0x1D / 255, 0x27 / 255)
+    RED = (0xE8 / 255, 0x4A / 255, 0x3C / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Inter")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -961,6 +976,41 @@ def backdrop_boxes(ctx, t):
     ctx.restore()
 
 
+def backdrop_keypad(ctx, t):
+    """ep018 backdrop: a faint 3x4 keypad on the right, a dispenser slot whose light breathes, notes sliding out."""
+    ctx.save()
+    x0, y0, k, g = W - 420, 300, 92, 18
+    for r in range(4):
+        for c in range(3):
+            x, y = x0 + c * (k + g), y0 + r * (k + g)
+            ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.030)
+            ctx.set_line_width(1.2)
+            ctx.rectangle(x, y, k, k * 0.7)
+            ctx.stroke()
+    sx, sy, sw = 160, H - 230, 520
+    br = 0.5 + 0.5 * math.sin(t * 0.9)
+    g2 = cairo.LinearGradient(0, sy - 60, 0, sy + 60)
+    g2.add_color_stop_rgba(0, AMBER[0], AMBER[1], AMBER[2], 0)
+    g2.add_color_stop_rgba(0.5, AMBER[0], AMBER[1], AMBER[2], 0.035 + 0.035 * br)
+    g2.add_color_stop_rgba(1, AMBER[0], AMBER[1], AMBER[2], 0)
+    ctx.set_source(g2)
+    ctx.rectangle(sx - 40, sy - 60, sw + 80, 120)
+    ctx.fill()
+    ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.07)
+    ctx.rectangle(sx, sy - 3, sw, 6)
+    ctx.fill()
+    ph = (t * 0.25) % 1.0
+    if ph < 0.4:
+        u = ph / 0.4
+        for j in range(3):
+            off = (u * 120 - j * 14)
+            if off > 0:
+                ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.05 * (1 - u))
+                ctx.rectangle(sx + 40 + j * 6, sy + 4, sw - 80, min(off, 110))
+                ctx.fill()
+    ctx.restore()
+
+
 def backdrop_transfers(ctx, t):
     """ep017 backdrop: one source fanning out faint transfer lines to 57 bank ticks; pulses run along the lines."""
     ctx.save()
@@ -1043,6 +1093,8 @@ def _render_frame(i):
         backdrop_boxes(ctx, t)
     elif THEME == "ep017":
         backdrop_transfers(ctx, t)
+    elif THEME == "ep018":
+        backdrop_keypad(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
