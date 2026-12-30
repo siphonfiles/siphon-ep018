@@ -407,229 +407,229 @@ Yang menanggung adalah bank, atau usaha kecil pemilik mesin.
 Dan itu juga sebabnya kebanyakan orang tak pernah mendengarnya.
 
 103
-00:05:09,435 --> 00:05:13,100
+00:05:09,435 --> 00:05:10,620
 Jadi, siapa pelakunya?
 
 104
-00:05:13,460 --> 00:05:14,927
+00:05:10,980 --> 00:05:12,447
 Di sebuah pengadilan di Nebraska,
 
 105
-00:05:14,927 --> 00:05:18,491
+00:05:12,447 --> 00:05:16,011
 jaksa federal sedang menyusun perkara terbesar dari jenis ini.
 
 106
-00:05:18,851 --> 00:05:21,823
+00:05:16,371 --> 00:05:19,343
 Hingga Februari, 93 orang telah didakwa.
 
 107
-00:05:22,183 --> 00:05:25,294
+00:05:19,703 --> 00:05:22,814
 Dimulai dengan 54 orang pada Desember 2025.
 
 108
-00:05:25,294 --> 00:05:28,664
+00:05:22,814 --> 00:05:26,184
 Lalu 31 orang lagi pada Januari. Lalu enam lagi.
 
 109
-00:05:29,024 --> 00:05:35,698
+00:05:26,544 --> 00:05:33,218
 Departemen Kehakiman mengaitkan perkara ini dengan geng Venezuela yang ditetapkan pemerintah AS sebagai organisasi teroris.
 
 110
-00:05:36,058 --> 00:05:37,524
+00:05:33,578 --> 00:05:35,043
 Menurut surat dakwaan,
 
 111
-00:05:37,524 --> 00:05:40,202
+00:05:35,043 --> 00:05:37,721
 para kru bepergian dalam kelompok, dengan beberapa kendaraan.
 
 112
-00:05:40,562 --> 00:05:43,055
+00:05:38,081 --> 00:05:40,574
 Mereka lebih dulu mengamati sebuah bank atau koperasi kredit.
 
 113
-00:05:43,055 --> 00:05:44,355
+00:05:40,574 --> 00:05:41,874
 Di mana mesinnya berada.
 
 114
-00:05:44,355 --> 00:05:45,764
+00:05:41,874 --> 00:05:43,283
 Alarm seperti apa yang dimilikinya.
 
 115
-00:05:46,124 --> 00:05:50,142
+00:05:43,643 --> 00:05:47,661
 Lalu, menurut jaksa, mereka membuka mesin dan memasang perangkat lunak jahat itu.
 
 116
-00:05:50,502 --> 00:05:54,656
+00:05:48,021 --> 00:05:52,175
 Kerugian bank dalam perkara itu sejauh ini: lebih dari $6 million.
 
 117
-00:05:55,016 --> 00:05:58,960
+00:05:52,535 --> 00:05:56,479
 Dan setidaknya $1.7 million lagi yang coba mereka ambil tapi gagal.
 
 118
-00:05:59,320 --> 00:06:02,231
+00:05:56,839 --> 00:05:59,750
 Setiap percobaan, menurut Departemen Kehakiman,
 
 119
-00:06:02,231 --> 00:06:04,152
+00:05:59,750 --> 00:06:01,672
 merugikan bank lebih dari $100,000.
 
 120
-00:06:04,512 --> 00:06:08,892
+00:06:02,032 --> 00:06:06,412
 Dakwaannya termasuk penipuan bank, pembobolan bank, dan perusakan komputer.
 
 121
-00:06:09,252 --> 00:06:13,510
+00:06:06,772 --> 00:06:11,030
 Hukuman maksimalnya berkisar dari 20 tahun hingga 335.
 
 122
-00:06:13,870 --> 00:06:15,149
+00:06:11,390 --> 00:06:12,669
 Bukan hanya Nebraska.
 
 123
-00:06:15,149 --> 00:06:18,042
+00:06:12,669 --> 00:06:15,562
 Awal tahun ini, dua pria ditangkap di Augusta,
 
 124
-00:06:18,042 --> 00:06:21,379
+00:06:15,562 --> 00:06:18,899
 Maine, setelah apa yang disebut jaksa sebagai percobaan jackpotting.
 
 125
-00:06:21,739 --> 00:06:23,817
+00:06:19,259 --> 00:06:21,337
 Belum ada satu pun dari ini yang terbukti di pengadilan.
 
 126
-00:06:23,817 --> 00:06:24,707
+00:06:21,337 --> 00:06:22,227
 Ini masih dakwaan.
 
 127
-00:06:24,707 --> 00:06:26,637
+00:06:22,227 --> 00:06:24,157
 Setiap orang dari mereka dianggap tidak bersalah.
 
 128
-00:06:29,137 --> 00:06:32,359
+00:06:26,657 --> 00:06:29,878
 Jadi mengapa trik dari konferensi 2010 masih berhasil?
 
 129
-00:06:32,719 --> 00:06:35,055
+00:06:30,238 --> 00:06:32,574
 Karena kelemahannya bukan cacat pada satu mesin.
 
 130
-00:06:35,055 --> 00:06:36,855
+00:06:32,574 --> 00:06:34,374
 Kelemahannya ada pada cara mesin-mesin ini dibuat.
 
 131
-00:06:37,215 --> 00:06:40,476
+00:06:34,734 --> 00:06:37,995
 Sejak 2018, saran Secret Service sudah tegas.
 
 132
-00:06:40,476 --> 00:06:44,176
+00:06:37,995 --> 00:06:41,695
 Mesin yang masih memakai Windows XP adalah sasaran paling mudah.
 
 133
-00:06:44,176 --> 00:06:44,929
+00:06:41,695 --> 00:06:42,448
 Perbarui.
 
 134
-00:06:45,289 --> 00:06:49,280
+00:06:42,808 --> 00:06:46,799
 Saran FBI kepada bank hampir seperti daftar hal yang dibiarkan terbuka.
 
 135
-00:06:49,640 --> 00:06:51,689
+00:06:47,159 --> 00:06:49,208
 Kunci yang tidak bisa begitu saja dibeli secara daring.
 
 136
-00:06:51,689 --> 00:06:55,064
+00:06:49,208 --> 00:06:52,583
 Alarm saat pintu servis terbuka padahal tak ada jadwal.
 
 137
-00:06:55,424 --> 00:06:57,302
+00:06:52,943 --> 00:06:54,821
 Sensor getaran dan panas.
 
 138
-00:06:57,302 --> 00:06:59,241
+00:06:54,821 --> 00:06:56,760
 Kamera yang menyimpan rekamannya.
 
 139
-00:06:59,601 --> 00:07:01,240
+00:06:57,120 --> 00:06:58,759
 Enkripsi komputer di dalamnya.
 
 140
-00:07:01,240 --> 00:07:05,748
+00:06:58,759 --> 00:07:03,267
 Periksa, setiap kali menyala, bahwa itu masih komputer yang dipasang bank.
 
 141
-00:07:06,108 --> 00:07:09,388
+00:07:03,627 --> 00:07:06,908
 Dan jika ada yang janggal, matikan mesin sebelum mengeluarkan uang.
 
 142
-00:07:09,748 --> 00:07:13,292
+00:07:07,268 --> 00:07:10,812
 Latih petugas perawatan mesin agar sadar saat ada yang tidak beres.
 
 143
-00:07:13,292 --> 00:07:15,304
+00:07:10,812 --> 00:07:12,823
 Dan beri tahu bank lain apa yang Anda lihat.
 
 144
-00:07:15,664 --> 00:07:17,317
+00:07:13,183 --> 00:07:14,836
 Tak satu pun dari itu teknologi baru.
 
 145
-00:07:17,317 --> 00:07:19,877
+00:07:14,836 --> 00:07:17,396
 Itu ide yang sama yang ditunjukkan Barnaby Jack di panggung.
 
 146
-00:07:19,877 --> 00:07:21,957
+00:07:17,396 --> 00:07:19,476
 Jangan percaya apa pun yang berbicara dengan Anda.
 
 147
-00:07:22,317 --> 00:07:25,468
+00:07:19,836 --> 00:07:22,987
 Jika suatu saat Anda melihat seseorang dengan bagian depan ATM terbuka,
 
 148
-00:07:25,468 --> 00:07:27,805
+00:07:22,987 --> 00:07:25,325
 dan tak ada mobil bank di dekatnya, itu layak dilaporkan.
 
 149
-00:07:30,905 --> 00:07:32,921
+00:07:28,425 --> 00:07:30,440
 Jadi, per akhir Desember.
 
 150
-00:07:32,921 --> 00:07:36,011
+00:07:30,440 --> 00:07:33,530
 1,900 serangan di Amerika Serikat sejak 2020.
 
 151
-00:07:36,371 --> 00:07:39,159
+00:07:33,890 --> 00:07:36,678
 Lebih dari $20 million dalam satu tahun.
 
 152
-00:07:39,159 --> 00:07:41,732
+00:07:36,678 --> 00:07:39,251
 93 orang didakwa dalam satu perkara saja.
 
 153
-00:07:42,092 --> 00:07:45,182
+00:07:39,611 --> 00:07:42,702
 Tak ada rekening nasabah yang dikuras. Hanya mesinnya.
 
 154
-00:07:45,542 --> 00:07:47,812
+00:07:43,062 --> 00:07:45,332
 Dan di Glendale, pria-pria dalam video itu?
 
 155
-00:07:47,812 --> 00:07:51,218
+00:07:45,332 --> 00:07:48,738
 Dalam laporan yang kami temukan, belum ada yang didakwa atas kejadian itu.
 
 156
-00:07:51,578 --> 00:07:54,213
+00:07:49,098 --> 00:07:51,733
 Di suatu tempat, ada swafoto dengan kipas uang kertas.
 
 157
-00:07:54,213 --> 00:07:56,950
+00:07:51,733 --> 00:07:54,469
 Diambil di depan kamera yang merekam setiap detik.
 
 158
-00:07:57,310 --> 00:07:58,442
+00:07:54,829 --> 00:07:55,962
 Ini Siphon Files.
 
 159
-00:07:58,442 --> 00:08:01,462
+00:07:55,962 --> 00:07:58,982
 Setiap klaim dalam video ini punya sumber di deskripsi.

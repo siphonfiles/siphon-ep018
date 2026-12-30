@@ -407,229 +407,229 @@ Paga el banco, o el pequeño negocio dueño de la máquina.
 Y por eso mismo la mayoría de la gente nunca ha oído hablar de él.
 
 103
-00:05:09,435 --> 00:05:13,100
+00:05:09,435 --> 00:05:10,620
 Entonces, ¿quién está detrás?
 
 104
-00:05:13,460 --> 00:05:14,927
+00:05:10,980 --> 00:05:12,447
 En un tribunal de Nebraska,
 
 105
-00:05:14,927 --> 00:05:18,491
+00:05:12,447 --> 00:05:16,011
 los fiscales federales han ido armando el mayor caso de este tipo.
 
 106
-00:05:18,851 --> 00:05:21,823
+00:05:16,371 --> 00:05:19,343
 Para febrero, 93 personas habían sido acusadas.
 
 107
-00:05:22,183 --> 00:05:25,294
+00:05:19,703 --> 00:05:22,814
 Empezó con 54 en diciembre de 2025.
 
 108
-00:05:25,294 --> 00:05:28,664
+00:05:22,814 --> 00:05:26,184
 Luego 31 más en enero. Luego seis más.
 
 109
-00:05:29,024 --> 00:05:35,698
+00:05:26,544 --> 00:05:33,218
 El Departamento de Justicia vincula el caso a una banda venezolana que el gobierno de Estados Unidos ha designado organización terrorista.
 
 110
-00:05:36,058 --> 00:05:37,524
+00:05:33,578 --> 00:05:35,043
 Según las acusaciones,
 
 111
-00:05:37,524 --> 00:05:40,202
+00:05:35,043 --> 00:05:37,721
 los grupos viajaban juntos, en varios vehículos.
 
 112
-00:05:40,562 --> 00:05:43,055
+00:05:38,081 --> 00:05:40,574
 Primero miraban un banco o una cooperativa de crédito.
 
 113
-00:05:43,055 --> 00:05:44,355
+00:05:40,574 --> 00:05:41,874
 Dónde estaba la máquina.
 
 114
-00:05:44,355 --> 00:05:45,764
+00:05:41,874 --> 00:05:43,283
 Qué tipo de alarma tenía.
 
 115
-00:05:46,124 --> 00:05:50,142
+00:05:43,643 --> 00:05:47,661
 Luego, alega la fiscalía, abrían la máquina y le instalaban el programa malicioso.
 
 116
-00:05:50,502 --> 00:05:54,656
+00:05:48,021 --> 00:05:52,175
 Las pérdidas de los bancos en ese caso, hasta ahora: más de $6 million.
 
 117
-00:05:55,016 --> 00:05:58,960
+00:05:52,535 --> 00:05:56,479
 Y al menos $1.7 million más que intentaron llevarse y no consiguieron.
 
 118
-00:05:59,320 --> 00:06:02,231
+00:05:56,839 --> 00:05:59,750
 Cada intento, según el Departamento de Justicia,
 
 119
-00:06:02,231 --> 00:06:04,152
+00:05:59,750 --> 00:06:01,672
 le costó al banco más de $100,000.
 
 120
-00:06:04,512 --> 00:06:08,892
+00:06:02,032 --> 00:06:06,412
 Los cargos incluyen fraude bancario, robo con fuerza en banco y daños a ordenadores.
 
 121
-00:06:09,252 --> 00:06:13,510
+00:06:06,772 --> 00:06:11,030
 Las penas máximas van de 20 años a 335.
 
 122
-00:06:13,870 --> 00:06:15,149
+00:06:11,390 --> 00:06:12,669
 No es solo Nebraska.
 
 123
-00:06:15,149 --> 00:06:18,042
+00:06:12,669 --> 00:06:15,562
 A principios de este año, dos hombres fueron detenidos en Augusta,
 
 124
-00:06:18,042 --> 00:06:21,379
+00:06:15,562 --> 00:06:18,899
 Maine, tras lo que la fiscalía llama un intento de jackpotting.
 
 125
-00:06:21,739 --> 00:06:23,817
+00:06:19,259 --> 00:06:21,337
 Nada de esto se ha probado todavía en un tribunal.
 
 126
-00:06:23,817 --> 00:06:24,707
+00:06:21,337 --> 00:06:22,227
 Son acusaciones.
 
 127
-00:06:24,707 --> 00:06:26,637
+00:06:22,227 --> 00:06:24,157
 Cada uno de ellos se presume inocente.
 
 128
-00:06:29,137 --> 00:06:32,359
+00:06:26,657 --> 00:06:29,878
 Entonces, ¿por qué sigue funcionando un truco de una conferencia de 2010?
 
 129
-00:06:32,719 --> 00:06:35,055
+00:06:30,238 --> 00:06:32,574
 Porque el punto débil no es un fallo de una sola máquina.
 
 130
-00:06:35,055 --> 00:06:36,855
+00:06:32,574 --> 00:06:34,374
 Está en cómo se construyen estas máquinas.
 
 131
-00:06:37,215 --> 00:06:40,476
+00:06:34,734 --> 00:06:37,995
 Ya en 2018, el consejo del Secret Service fue tajante.
 
 132
-00:06:40,476 --> 00:06:44,176
+00:06:37,995 --> 00:06:41,695
 Las máquinas que aún usaban Windows XP eran los blancos más fáciles.
 
 133
-00:06:44,176 --> 00:06:44,929
+00:06:41,695 --> 00:06:42,448
 Actualícenlas.
 
 134
-00:06:45,289 --> 00:06:49,280
+00:06:42,808 --> 00:06:46,799
 El consejo del FBI a los bancos parece casi una lista de lo que se ha dejado abierto.
 
 135
-00:06:49,640 --> 00:06:51,689
+00:06:47,159 --> 00:06:49,208
 Cerraduras que no se puedan comprar sin más por internet.
 
 136
-00:06:51,689 --> 00:06:55,064
+00:06:49,208 --> 00:06:52,583
 Una alarma cuando la puerta de servicio se abre y no había nadie previsto.
 
 137
-00:06:55,424 --> 00:06:57,302
+00:06:52,943 --> 00:06:54,821
 Sensores de vibración y de calor.
 
 138
-00:06:57,302 --> 00:06:59,241
+00:06:54,821 --> 00:06:56,760
 Cámaras que conserven sus grabaciones.
 
 139
-00:06:59,601 --> 00:07:01,240
+00:06:57,120 --> 00:06:58,759
 Cifrar el ordenador de dentro.
 
 140
-00:07:01,240 --> 00:07:05,748
+00:06:58,759 --> 00:07:03,267
 Comprobar, cada vez que arranca, que sigue siendo el ordenador que instaló el banco.
 
 141
-00:07:06,108 --> 00:07:09,388
+00:07:03,627 --> 00:07:06,908
 Y si algo parece raro, apagar la máquina antes de que pague.
 
 142
-00:07:09,748 --> 00:07:13,292
+00:07:07,268 --> 00:07:10,812
 Formar a quienes hacen el mantenimiento para que noten cuando algo no cuadra.
 
 143
-00:07:13,292 --> 00:07:15,304
+00:07:10,812 --> 00:07:12,823
 Y contar a los demás bancos lo que se ha visto.
 
 144
-00:07:15,664 --> 00:07:17,317
+00:07:13,183 --> 00:07:14,836
 Nada de eso es tecnología nueva.
 
 145
-00:07:17,317 --> 00:07:19,877
+00:07:14,836 --> 00:07:17,396
 Es la misma idea que Barnaby Jack mostró en el escenario.
 
 146
-00:07:19,877 --> 00:07:21,957
+00:07:17,396 --> 00:07:19,476
 No te fíes de cualquiera que te hable.
 
 147
-00:07:22,317 --> 00:07:25,468
+00:07:19,836 --> 00:07:22,987
 Si alguna vez ves a alguien con el frente de un cajero abierto,
 
 148
-00:07:25,468 --> 00:07:27,805
+00:07:22,987 --> 00:07:25,325
 y ninguna furgoneta del banco a la vista, vale la pena llamar.
 
 149
-00:07:30,905 --> 00:07:32,921
+00:07:28,425 --> 00:07:30,440
 Así que, a finales de diciembre.
 
 150
-00:07:32,921 --> 00:07:36,011
+00:07:30,440 --> 00:07:33,530
 1,900 ataques en Estados Unidos desde 2020.
 
 151
-00:07:36,371 --> 00:07:39,159
+00:07:33,890 --> 00:07:36,678
 Más de $20 million en un solo año.
 
 152
-00:07:39,159 --> 00:07:41,732
+00:07:36,678 --> 00:07:39,251
 93 personas acusadas solo en un caso.
 
 153
-00:07:42,092 --> 00:07:45,182
+00:07:39,611 --> 00:07:42,702
 Ninguna cuenta de cliente vaciada. Solo las máquinas.
 
 154
-00:07:45,542 --> 00:07:47,812
+00:07:43,062 --> 00:07:45,332
 ¿Y en Glendale, los hombres del vídeo?
 
 155
-00:07:47,812 --> 00:07:51,218
+00:07:45,332 --> 00:07:48,738
 En los reportes que encontramos, nadie ha sido acusado todavía por ello.
 
 156
-00:07:51,578 --> 00:07:54,213
+00:07:49,098 --> 00:07:51,733
 En algún lugar hay un selfie con un abanico de billetes.
 
 157
-00:07:54,213 --> 00:07:56,950
+00:07:51,733 --> 00:07:54,469
 Hecho delante de una cámara que grabó cada segundo.
 
 158
-00:07:57,310 --> 00:07:58,442
+00:07:54,829 --> 00:07:55,962
 Esto es Siphon Files.
 
 159
-00:07:58,442 --> 00:08:01,462
+00:07:55,962 --> 00:07:58,982
 Cada afirmación de este vídeo tiene su fuente en la descripción.

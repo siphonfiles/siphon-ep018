@@ -407,230 +407,230 @@ The bank, or the small business that owns the machine, pays.
 Which is also why most people have never heard of it.
 
 103
-00:05:09,435 --> 00:05:13,100
+00:05:09,435 --> 00:05:10,620
 So who is doing this?
 
 104
-00:05:13,460 --> 00:05:14,927
+00:05:10,980 --> 00:05:12,447
 In a courthouse in Nebraska,
 
 105
-00:05:14,927 --> 00:05:18,491
+00:05:12,447 --> 00:05:16,011
 federal prosecutors have been building the biggest case of its kind.
 
 106
-00:05:18,851 --> 00:05:21,823
+00:05:16,371 --> 00:05:19,343
 By February, 93 people had been charged.
 
 107
-00:05:22,183 --> 00:05:25,294
+00:05:19,703 --> 00:05:22,814
 It started with 54 in December 2025.
 
 108
-00:05:25,294 --> 00:05:28,664
+00:05:22,814 --> 00:05:26,184
 Then 31 more in January. Then six more.
 
 109
-00:05:29,024 --> 00:05:35,698
+00:05:26,544 --> 00:05:33,218
 The Justice Department links the case to a Venezuelan gang that the US government has designated a terrorist organisation.
 
 110
-00:05:36,058 --> 00:05:37,524
+00:05:33,578 --> 00:05:35,043
 According to the indictments,
 
 111
-00:05:37,524 --> 00:05:40,202
+00:05:35,043 --> 00:05:37,721
 the crews travelled in groups, with several vehicles.
 
 112
-00:05:40,562 --> 00:05:43,055
+00:05:38,081 --> 00:05:40,574
 They'd look at a bank or a credit union first.
 
 113
-00:05:43,055 --> 00:05:44,355
+00:05:40,574 --> 00:05:41,874
 Where the machine stood.
 
 114
-00:05:44,355 --> 00:05:45,764
+00:05:41,874 --> 00:05:43,283
 What kind of alarm it had.
 
 115
-00:05:46,124 --> 00:05:50,142
+00:05:43,643 --> 00:05:47,661
 Then, prosecutors allege, they opened the machine and put the malware on it.
 
 116
-00:05:50,502 --> 00:05:54,656
+00:05:48,021 --> 00:05:52,175
 The losses to the banks in that case, so far: more than $6 million.
 
 117
-00:05:55,016 --> 00:05:58,960
+00:05:52,535 --> 00:05:56,479
 And at least $1.7 million more that they tried to take and didn't get.
 
 118
-00:05:59,320 --> 00:06:02,231
+00:05:56,839 --> 00:05:59,750
 Each attempt, according to the Justice Department,
 
 119
-00:06:02,231 --> 00:06:04,152
+00:05:59,750 --> 00:06:01,672
 cost the bank more than $100,000.
 
 120
-00:06:04,512 --> 00:06:08,892
+00:06:02,032 --> 00:06:06,412
 The charges include bank fraud, bank burglary and damage to computers.
 
 121
-00:06:09,252 --> 00:06:13,510
+00:06:06,772 --> 00:06:11,030
 The maximum sentences run from 20 years to 335.
 
 122
-00:06:13,870 --> 00:06:15,149
+00:06:11,390 --> 00:06:12,669
 It isn't only Nebraska.
 
 123
-00:06:15,149 --> 00:06:18,042
+00:06:12,669 --> 00:06:15,562
 Earlier this year, two men were arrested in Augusta,
 
 124
-00:06:18,042 --> 00:06:21,379
+00:06:15,562 --> 00:06:18,899
 Maine, after what prosecutors call an attempted jackpotting.
 
 125
-00:06:21,739 --> 00:06:23,817
+00:06:19,259 --> 00:06:21,337
 None of this has been proven in court yet.
 
 126
-00:06:23,817 --> 00:06:24,707
+00:06:21,337 --> 00:06:22,227
 These are charges.
 
 127
-00:06:24,707 --> 00:06:26,637
+00:06:22,227 --> 00:06:24,157
 Every one of them is presumed innocent.
 
 128
-00:06:29,137 --> 00:06:32,359
+00:06:26,657 --> 00:06:29,878
 So why is a trick from a 2010 conference still working?
 
 129
-00:06:32,719 --> 00:06:35,055
+00:06:30,238 --> 00:06:32,574
 Because the weakness isn't a bug in one machine.
 
 130
-00:06:35,055 --> 00:06:36,855
+00:06:32,574 --> 00:06:34,374
 It's in how these machines are built.
 
 131
-00:06:37,215 --> 00:06:40,476
+00:06:34,734 --> 00:06:37,995
 Back in 2018, the Secret Service's advice was blunt.
 
 132
-00:06:40,476 --> 00:06:44,176
+00:06:37,995 --> 00:06:41,695
 Machines still running Windows XP were the easiest targets.
 
 133
-00:06:44,176 --> 00:06:44,929
+00:06:41,695 --> 00:06:42,448
 Update them.
 
 134
-00:06:45,289 --> 00:06:49,280
+00:06:42,808 --> 00:06:46,799
 The FBI's advice to banks reads almost like a list of what's been left open.
 
 135
-00:06:49,640 --> 00:06:51,689
+00:06:47,159 --> 00:06:49,208
 Locks you can't simply buy online.
 
 136
-00:06:51,689 --> 00:06:55,064
+00:06:49,208 --> 00:06:52,583
 An alarm when the service door opens and nobody was due.
 
 137
-00:06:55,424 --> 00:06:57,302
+00:06:52,943 --> 00:06:54,821
 Sensors for vibration and heat.
 
 138
-00:06:57,302 --> 00:06:59,241
+00:06:54,821 --> 00:06:56,760
 Cameras that keep their footage.
 
 139
-00:06:59,601 --> 00:07:01,240
+00:06:57,120 --> 00:06:58,759
 Encrypt the computer inside.
 
 140
-00:07:01,240 --> 00:07:05,748
+00:06:58,759 --> 00:07:03,267
 Check, every time it starts, that it's still the computer the bank installed.
 
 141
-00:07:06,108 --> 00:07:09,388
+00:07:03,627 --> 00:07:06,908
 And if anything looks wrong, shut the machine down before it pays out.
 
 142
-00:07:09,748 --> 00:07:13,292
+00:07:07,268 --> 00:07:10,812
 Train the people who service the machines to notice when something is off.
 
 143
-00:07:13,292 --> 00:07:15,304
+00:07:10,812 --> 00:07:12,823
 And tell the other banks what you've seen.
 
 144
-00:07:15,664 --> 00:07:17,317
+00:07:13,183 --> 00:07:14,836
 None of that is new technology.
 
 145
-00:07:17,317 --> 00:07:19,877
+00:07:14,836 --> 00:07:17,396
 It's the same idea Barnaby Jack showed on stage.
 
 146
-00:07:19,877 --> 00:07:21,957
+00:07:17,396 --> 00:07:19,476
 Don't trust whatever is talking to you.
 
 147
-00:07:22,317 --> 00:07:25,468
+00:07:19,836 --> 00:07:22,987
 If you ever see someone with the front of a cash machine open,
 
 148
-00:07:25,468 --> 00:07:27,805
+00:07:22,987 --> 00:07:25,325
 and no bank van in sight, that's worth a call.
 
 149
-00:07:30,905 --> 00:07:32,921
+00:07:28,425 --> 00:07:30,440
 So, as of the end of December.
 
 150
-00:07:32,921 --> 00:07:36,011
+00:07:30,440 --> 00:07:33,530
 1,900 attacks in the United States since 2020.
 
 151
-00:07:36,371 --> 00:07:39,159
+00:07:33,890 --> 00:07:36,678
 More than $20 million in a single year.
 
 152
-00:07:39,159 --> 00:07:41,732
+00:07:36,678 --> 00:07:39,251
 93 people charged in one case alone.
 
 153
-00:07:42,092 --> 00:07:45,182
+00:07:39,611 --> 00:07:42,702
 No customer accounts emptied. Just the machines.
 
 154
-00:07:45,542 --> 00:07:47,812
+00:07:43,062 --> 00:07:45,332
 And in Glendale, the men from the video?
 
 155
-00:07:47,812 --> 00:07:51,218
+00:07:45,332 --> 00:07:48,738
 In the reports we found, nobody has been charged for it yet.
 
 156
-00:07:51,578 --> 00:07:54,213
+00:07:49,098 --> 00:07:51,733
 Somewhere, there's a selfie with a fan of banknotes.
 
 157
-00:07:54,213 --> 00:07:56,950
+00:07:51,733 --> 00:07:54,469
 Taken in front of a camera that recorded every second.
 
 158
-00:07:57,310 --> 00:07:58,442
+00:07:54,829 --> 00:07:55,962
 This is Siphon Files.
 
 159
-00:07:58,442 --> 00:08:01,462
+00:07:55,962 --> 00:07:58,982
 Every claim in this video is sourced in the description.
 

@@ -407,229 +407,229 @@ Bedeli banka ya da makinenin sahibi olan küçük işletme öder.
 Ve çoğu insanın bunu hiç duymamasının nedeni de bu.
 
 103
-00:05:09,435 --> 00:05:13,100
+00:05:09,435 --> 00:05:10,620
 Peki bunu kim yapıyor?
 
 104
-00:05:13,460 --> 00:05:14,927
+00:05:10,980 --> 00:05:12,447
 Nebraska'daki bir mahkemede,
 
 105
-00:05:14,927 --> 00:05:18,491
+00:05:12,447 --> 00:05:16,011
 federal savcılar türünün en büyük davasını kuruyor.
 
 106
-00:05:18,851 --> 00:05:21,823
+00:05:16,371 --> 00:05:19,343
 Şubat itibarıyla 93 kişi suçlanmıştı.
 
 107
-00:05:22,183 --> 00:05:25,294
+00:05:19,703 --> 00:05:22,814
 Aralık 2025'te 54 kişiyle başladı.
 
 108
-00:05:25,294 --> 00:05:28,664
+00:05:22,814 --> 00:05:26,184
 Sonra ocakta 31 kişi daha. Sonra altı kişi daha.
 
 109
-00:05:29,024 --> 00:05:35,698
+00:05:26,544 --> 00:05:33,218
 Adalet Bakanlığı davayı, ABD hükümetinin terör örgütü olarak tanımladığı bir Venezuela çetesiyle ilişkilendiriyor.
 
 110
-00:05:36,058 --> 00:05:37,524
+00:05:33,578 --> 00:05:35,043
 İddianamelere göre,
 
 111
-00:05:37,524 --> 00:05:40,202
+00:05:35,043 --> 00:05:37,721
 ekipler birkaç araçla, gruplar halinde hareket ediyordu.
 
 112
-00:05:40,562 --> 00:05:43,055
+00:05:38,081 --> 00:05:40,574
 Önce bir bankaya ya da kredi birliğine bakıyorlardı.
 
 113
-00:05:43,055 --> 00:05:44,355
+00:05:40,574 --> 00:05:41,874
 Makinenin nerede durduğuna.
 
 114
-00:05:44,355 --> 00:05:45,764
+00:05:41,874 --> 00:05:43,283
 Ne tür bir alarmı olduğuna.
 
 115
-00:05:46,124 --> 00:05:50,142
+00:05:43,643 --> 00:05:47,661
 Sonra, savcıların iddiasına göre, makineyi açıp zararlı yazılımı yüklüyorlardı.
 
 116
-00:05:50,502 --> 00:05:54,656
+00:05:48,021 --> 00:05:52,175
 O davadaki bankaların kayıpları şimdiye kadar: $6 million'dan fazla.
 
 117
-00:05:55,016 --> 00:05:58,960
+00:05:52,535 --> 00:05:56,479
 Ve almaya çalışıp alamadıkları en az $1.7 million daha.
 
 118
-00:05:59,320 --> 00:06:02,231
+00:05:56,839 --> 00:05:59,750
 Adalet Bakanlığı'na göre her girişim,
 
 119
-00:06:02,231 --> 00:06:04,152
+00:05:59,750 --> 00:06:01,672
 bankaya $100,000'dan fazlasına mal oldu.
 
 120
-00:06:04,512 --> 00:06:08,892
+00:06:02,032 --> 00:06:06,412
 Suçlamalar arasında banka dolandırıcılığı, banka hırsızlığı ve bilgisayarlara zarar verme var.
 
 121
-00:06:09,252 --> 00:06:13,510
+00:06:06,772 --> 00:06:11,030
 Azami cezalar 20 yıldan 335'e kadar uzanıyor.
 
 122
-00:06:13,870 --> 00:06:15,149
+00:06:11,390 --> 00:06:12,669
 Mesele sadece Nebraska değil.
 
 123
-00:06:15,149 --> 00:06:18,042
+00:06:12,669 --> 00:06:15,562
 Bu yılın başında iki adam Augusta,
 
 124
-00:06:18,042 --> 00:06:21,379
+00:06:15,562 --> 00:06:18,899
 Maine'de, savcıların jackpotting girişimi dediği olayın ardından tutuklandı.
 
 125
-00:06:21,739 --> 00:06:23,817
+00:06:19,259 --> 00:06:21,337
 Bunların hiçbiri henüz mahkemede kanıtlanmadı.
 
 126
-00:06:23,817 --> 00:06:24,707
+00:06:21,337 --> 00:06:22,227
 Bunlar suçlamalar.
 
 127
-00:06:24,707 --> 00:06:26,637
+00:06:22,227 --> 00:06:24,157
 Her biri masum kabul ediliyor.
 
 128
-00:06:29,137 --> 00:06:32,359
+00:06:26,657 --> 00:06:29,878
 Peki 2010'daki bir konferansın numarası neden hâlâ işe yarıyor?
 
 129
-00:06:32,719 --> 00:06:35,055
+00:06:30,238 --> 00:06:32,574
 Çünkü zayıflık tek bir makinedeki bir hata değil.
 
 130
-00:06:35,055 --> 00:06:36,855
+00:06:32,574 --> 00:06:34,374
 Bu makinelerin nasıl yapıldığında yatıyor.
 
 131
-00:06:37,215 --> 00:06:40,476
+00:06:34,734 --> 00:06:37,995
 Daha 2018'de Secret Service'in tavsiyesi açıktı.
 
 132
-00:06:40,476 --> 00:06:44,176
+00:06:37,995 --> 00:06:41,695
 Hâlâ Windows XP çalıştıran makineler en kolay hedeflerdi.
 
 133
-00:06:44,176 --> 00:06:44,929
+00:06:41,695 --> 00:06:42,448
 Güncelleyin.
 
 134
-00:06:45,289 --> 00:06:49,280
+00:06:42,808 --> 00:06:46,799
 FBI'ın bankalara tavsiyesi neredeyse açık bırakılanların listesi gibi okunuyor.
 
 135
-00:06:49,640 --> 00:06:51,689
+00:06:47,159 --> 00:06:49,208
 İnternetten öylece satın alınamayan kilitler.
 
 136
-00:06:51,689 --> 00:06:55,064
+00:06:49,208 --> 00:06:52,583
 Servis kapısı açıldığında ve kimse beklenmiyorken çalan bir alarm.
 
 137
-00:06:55,424 --> 00:06:57,302
+00:06:52,943 --> 00:06:54,821
 Titreşim ve ısı sensörleri.
 
 138
-00:06:57,302 --> 00:06:59,241
+00:06:54,821 --> 00:06:56,760
 Kayıtlarını saklayan kameralar.
 
 139
-00:06:59,601 --> 00:07:01,240
+00:06:57,120 --> 00:06:58,759
 İçerideki bilgisayarı şifreleyin.
 
 140
-00:07:01,240 --> 00:07:05,748
+00:06:58,759 --> 00:07:03,267
 Her açılışta, hâlâ bankanın kurduğu bilgisayar olup olmadığını kontrol edin.
 
 141
-00:07:06,108 --> 00:07:09,388
+00:07:03,627 --> 00:07:06,908
 Ve bir şeyler ters görünürse, makineyi ödeme yapmadan kapatın.
 
 142
-00:07:09,748 --> 00:07:13,292
+00:07:07,268 --> 00:07:10,812
 Makinelerin bakımını yapanları bir şeyler ters gittiğinde fark etmeleri için eğitin.
 
 143
-00:07:13,292 --> 00:07:15,304
+00:07:10,812 --> 00:07:12,823
 Ve diğer bankalara ne gördüğünüzü anlatın.
 
 144
-00:07:15,664 --> 00:07:17,317
+00:07:13,183 --> 00:07:14,836
 Bunların hiçbiri yeni teknoloji değil.
 
 145
-00:07:17,317 --> 00:07:19,877
+00:07:14,836 --> 00:07:17,396
 Barnaby Jack'in sahnede gösterdiği fikrin aynısı.
 
 146
-00:07:19,877 --> 00:07:21,957
+00:07:17,396 --> 00:07:19,476
 Sizinle konuşan her şeye güvenmeyin.
 
 147
-00:07:22,317 --> 00:07:25,468
+00:07:19,836 --> 00:07:22,987
 Bir gün bir ATM'nin ön kapağı açık birini görürseniz,
 
 148
-00:07:25,468 --> 00:07:27,805
+00:07:22,987 --> 00:07:25,325
 ve etrafta bankanın aracı yoksa, aramaya değer.
 
 149
-00:07:30,905 --> 00:07:32,921
+00:07:28,425 --> 00:07:30,440
 Yani aralık sonu itibarıyla.
 
 150
-00:07:32,921 --> 00:07:36,011
+00:07:30,440 --> 00:07:33,530
 2020'den bu yana Amerika Birleşik Devletleri'nde 1,900 saldırı.
 
 151
-00:07:36,371 --> 00:07:39,159
+00:07:33,890 --> 00:07:36,678
 Tek bir yılda $20 million'dan fazlası.
 
 152
-00:07:39,159 --> 00:07:41,732
+00:07:36,678 --> 00:07:39,251
 Sadece bir davada 93 kişi suçlandı.
 
 153
-00:07:42,092 --> 00:07:45,182
+00:07:39,611 --> 00:07:42,702
 Hiçbir müşteri hesabı boşaltılmadı. Sadece makineler.
 
 154
-00:07:45,542 --> 00:07:47,812
+00:07:43,062 --> 00:07:45,332
 Ya Glendale'deki, videodaki adamlar?
 
 155
-00:07:47,812 --> 00:07:51,218
+00:07:45,332 --> 00:07:48,738
 Bulduğumuz haberlerde, bunun için henüz kimse suçlanmadı.
 
 156
-00:07:51,578 --> 00:07:54,213
+00:07:49,098 --> 00:07:51,733
 Bir yerlerde, banknot yelpazesiyle çekilmiş bir selfie var.
 
 157
-00:07:54,213 --> 00:07:56,950
+00:07:51,733 --> 00:07:54,469
 Her saniyeyi kaydeden bir kameranın önünde çekilmiş.
 
 158
-00:07:57,310 --> 00:07:58,442
+00:07:54,829 --> 00:07:55,962
 Burası Siphon Files.
 
 159
-00:07:58,442 --> 00:08:01,462
+00:07:55,962 --> 00:07:58,982
 Bu videodaki her iddianın kaynağı açıklamada.
