@@ -1,10 +1,5 @@
 [
  {
-  "id": "k1",
-  "text": "That same year, 2013, security researchers found something new on cash machines in Mexico.",
-  "seed": 1
- },
- {
   "id": "k2",
   "text": "A piece of malware. They called it Ploutus, after the Greek god of wealth.",
   "seed": 1
@@ -47,6 +42,16 @@
  {
   "id": "k6d",
   "text": "And in earlier attacks, the alert said, the notes came out at forty every twenty-three seconds.",
+  "seed": 1
+ },
+ {
+  "id": "k6e",
+  "text": "The cash went into a large bag. Then the technicians came back to collect their equipment.",
+  "seed": 1
+ },
+ {
+  "id": "k6f",
+  "text": "In those first American cases, the Secret Service said, more than a million dollars was taken.",
   "seed": 1
  },
  {
@@ -122,6 +127,11 @@
  {
   "id": "d10",
   "text": "Jackpotting doesn't take money from accounts. It takes it from the machine. The bank, or the small business that owns the machine, pays.",
+  "seed": 1
+ },
+ {
+  "id": "d10b",
+  "text": "Which is also why most people have never heard of it.",
   "seed": 1
  },
  {

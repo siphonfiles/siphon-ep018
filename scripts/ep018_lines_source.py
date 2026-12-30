@@ -54,6 +54,7 @@ vo("b4", "One of the machines, he reached from somewhere else entirely, over a n
 vo("b5", "The screen lit up with a single word. Jackpot. A little tune started playing.", "S5")
 vo("b6", "And the machines began to spit out money, in front of the whole room.", "S5")
 vo("b7", "He wasn't stealing. He was warning the industry.", "S5")
+vo("b7b", "The two makers whose machines he used had already fixed the flaws he showed.", "S5")
 vo("b8", "His message was simple: these machines trust whatever is talking to them.", "S5")
 vo("b9", "Barnaby Jack died in 2013. By then, the warning had already left the conference hall.", "S5, S6")
 
@@ -69,6 +70,8 @@ vo("k6", "The attacks had crossed the border. For the first time, cash machines 
 vo("k6b", "According to the warning, the crews dressed as ATM technicians. Nobody looks twice at a man fixing a cash machine.", "S7")
 vo("k6c", "To anyone walking past, the screen just said the machine was out of service.", "S7")
 vo("k6d", "And in earlier attacks, the alert said, the notes came out at forty every twenty-three seconds.", "S7")
+vo("k6e", "The cash went into a large bag. Then the technicians came back to collect their equipment.", "S7")
+vo("k6f", "In those first American cases, the Secret Service said, more than a million dollars was taken.", "S7")
 vo("k7", "The method needed one thing the stage show didn't. Somebody had to stand at the machine.", "S7, S1")
 vo("k8", "Which is exactly what the camera in Glendale shows.", "S2")
 vo("k9", "Not a hacker in a dark room on the other side of the world. Two men in a car park, with a key.", "S2")
@@ -87,6 +90,7 @@ vo("d7", "In Texas, across one county, more than two hundred and thirty-six thou
 vo("d8", "On New Year's Eve 2025, prosecutors say, a machine in Norwich, Connecticut was hit too.", "S9")
 vo("d9", "And here's the part people get wrong. If you used one of those machines, your money was never in danger.", "S10, S1")
 vo("d10", "Jackpotting doesn't take money from accounts. It takes it from the machine. The bank, or the small business that owns the machine, pays.", "S10")
+vo("d10b", "Which is also why most people have never heard of it.", None)
 
 # ------------------------------------------------------------------ act 5: the crews
 card("c5", 1.8, "5 · THE CREWS")
@@ -110,6 +114,7 @@ vo("e12", "None of this has been proven in court yet. These are charges. Every o
 card("c6", 1.8, "6 · CLOSING THE DOOR")
 vo("h1", "So why is a trick from a 2010 conference still working?", None)
 vo("h2", "Because the weakness isn't a bug in one machine. It's in how these machines are built.", "S1")
+vo("h2b", "Back in 2018, the Secret Service's advice was blunt. Machines still running Windows XP were the easiest targets. Update them.", "S7")
 vo("h3", "The FBI's advice to banks reads almost like a list of what's been left open.", "S1")
 vo("h4", "Locks you can't simply buy online. An alarm when the service door opens and nobody was due.", "S1")
 vo("h5", "Sensors for vibration and heat. Cameras that keep their footage.", "S1")

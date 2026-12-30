@@ -1,6 +1,6 @@
 # Ep. 018 — ATM Jackpotting: The New Way to Rob a Bank
 
-Script v1, 84 lines, 1335 words. Facts: research/ep018-facts.md.
+Script v1, 89 lines, 1412 words. Facts: research/ep018-facts.md.
 
 - `t1` March, this year. A bank in Glendale, Wisconsin. Two men pull up to its cash machine.  _[S2]_
 - `t2` Neither of them puts in a card. Neither of them types a PIN.  _[S2]_
@@ -37,6 +37,7 @@ Script v1, 84 lines, 1335 words. Facts: research/ep018-facts.md.
 - `b5` The screen lit up with a single word. Jackpot. A little tune started playing.  _[S5]_
 - `b6` And the machines began to spit out money, in front of the whole room.  _[S5]_
 - `b7` He wasn't stealing. He was warning the industry.  _[S5]_
+- `b7b` The two makers whose machines he used had already fixed the flaws he showed.  _[S5]_
 - `b8` His message was simple: these machines trust whatever is talking to them.  _[S5]_
 - `b9` Barnaby Jack died in 2013. By then, the warning had already left the conference hall.  _[S5, S6]_
 
@@ -52,6 +53,8 @@ Script v1, 84 lines, 1335 words. Facts: research/ep018-facts.md.
 - `k6b` According to the warning, the crews dressed as ATM technicians. Nobody looks twice at a man fixing a cash machine.  _[S7]_
 - `k6c` To anyone walking past, the screen just said the machine was out of service.  _[S7]_
 - `k6d` And in earlier attacks, the alert said, the notes came out at forty every twenty-three seconds.  _[S7]_
+- `k6e` The cash went into a large bag. Then the technicians came back to collect their equipment.  _[S7]_
+- `k6f` In those first American cases, the Secret Service said, more than a million dollars was taken.  _[S7]_
 - `k7` The method needed one thing the stage show didn't. Somebody had to stand at the machine.  _[S7, S1]_
 - `k8` Which is exactly what the camera in Glendale shows.  _[S2]_
 - `k9` Not a hacker in a dark room on the other side of the world. Two men in a car park, with a key.  _[S2]_
@@ -70,6 +73,7 @@ Script v1, 84 lines, 1335 words. Facts: research/ep018-facts.md.
 - `d8` On New Year's Eve 2025, prosecutors say, a machine in Norwich, Connecticut was hit too.  _[S9]_
 - `d9` And here's the part people get wrong. If you used one of those machines, your money was never in danger.  _[S10, S1]_
 - `d10` Jackpotting doesn't take money from accounts. It takes it from the machine. The bank, or the small business that owns the machine, pays.  _[S10]_
+- `d10b` Which is also why most people have never heard of it.
 
 **[CARD 1.8s] 5 · THE CREWS**
 
@@ -93,6 +97,7 @@ Script v1, 84 lines, 1335 words. Facts: research/ep018-facts.md.
 
 - `h1` So why is a trick from a 2010 conference still working?
 - `h2` Because the weakness isn't a bug in one machine. It's in how these machines are built.  _[S1]_
+- `h2b` Back in 2018, the Secret Service's advice was blunt. Machines still running Windows XP were the easiest targets. Update them.  _[S7]_
 - `h3` The FBI's advice to banks reads almost like a list of what's been left open.  _[S1]_
 - `h4` Locks you can't simply buy online. An alarm when the service door opens and nobody was due.  _[S1]_
 - `h5` Sensors for vibration and heat. Cameras that keep their footage.  _[S1]_

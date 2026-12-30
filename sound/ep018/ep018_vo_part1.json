@@ -130,6 +130,11 @@
   "seed": 1
  },
  {
+  "id": "b7b",
+  "text": "The two makers whose machines he used had already fixed the flaws he showed.",
+  "seed": 1
+ },
+ {
   "id": "b8",
   "text": "His message was simple: these machines trust whatever is talking to them.",
   "seed": 1
@@ -137,6 +142,11 @@
  {
   "id": "b9",
   "text": "Barnaby Jack died in 2013. By then, the warning had already left the conference hall.",
+  "seed": 1
+ },
+ {
+  "id": "k1",
+  "text": "That same year, 2013, security researchers found something new on cash machines in Mexico.",
   "seed": 1
  }
 ]
