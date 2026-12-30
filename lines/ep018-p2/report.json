@@ -1,0 +1,142 @@
+[
+  {
+    "id": "k1",
+    "audio_s": 6.3,
+    "gen_s": 7.0
+  },
+  {
+    "id": "k2",
+    "audio_s": 4.6,
+    "gen_s": 4.5
+  },
+  {
+    "id": "k3",
+    "audio_s": 4.6,
+    "gen_s": 4.5
+  },
+  {
+    "id": "k3b",
+    "audio_s": 4.8,
+    "gen_s": 4.7
+  },
+  {
+    "id": "k4",
+    "audio_s": 5.4,
+    "gen_s": 5.4
+  },
+  {
+    "id": "k5",
+    "audio_s": 5.7,
+    "gen_s": 5.5
+  },
+  {
+    "id": "k6",
+    "audio_s": 5.9,
+    "gen_s": 5.7
+  },
+  {
+    "id": "k6b",
+    "audio_s": 6.6,
+    "gen_s": 6.4
+  },
+  {
+    "id": "k6c",
+    "audio_s": 4.6,
+    "gen_s": 4.6
+  },
+  {
+    "id": "k6d",
+    "audio_s": 6.1,
+    "gen_s": 6.2
+  },
+  {
+    "id": "k7",
+    "audio_s": 5.1,
+    "gen_s": 5.1
+  },
+  {
+    "id": "k8",
+    "audio_s": 3.3,
+    "gen_s": 3.4
+  },
+  {
+    "id": "k9",
+    "audio_s": 5.7,
+    "gen_s": 5.5
+  },
+  {
+    "id": "d1",
+    "audio_s": 4.9,
+    "gen_s": 4.9
+  },
+  {
+    "id": "d2",
+    "audio_s": 5.7,
+    "gen_s": 5.6
+  },
+  {
+    "id": "d3",
+    "audio_s": 3.8,
+    "gen_s": 3.9
+  },
+  {
+    "id": "d4",
+    "audio_s": 3.7,
+    "gen_s": 3.7
+  },
+  {
+    "id": "d4b",
+    "audio_s": 7.2,
+    "gen_s": 6.8
+  },
+  {
+    "id": "d5",
+    "audio_s": 6.6,
+    "gen_s": 6.3
+  },
+  {
+    "id": "d6",
+    "audio_s": 8.2,
+    "gen_s": 7.8
+  },
+  {
+    "id": "d6b",
+    "audio_s": 2.8,
+    "gen_s": 3.0
+  },
+  {
+    "id": "d7",
+    "audio_s": 5.5,
+    "gen_s": 5.4
+  },
+  {
+    "id": "d8",
+    "audio_s": 6.3,
+    "gen_s": 6.0
+  },
+  {
+    "id": "d9",
+    "audio_s": 5.8,
+    "gen_s": 5.6
+  },
+  {
+    "id": "d10",
+    "audio_s": 7.4,
+    "gen_s": 7.0
+  },
+  {
+    "id": "e1",
+    "audio_s": 4.1,
+    "gen_s": 4.1
+  },
+  {
+    "id": "e2",
+    "audio_s": 5.5,
+    "gen_s": 5.5
+  },
+  {
+    "id": "e3",
+    "audio_s": 3.5,
+    "gen_s": 3.5
+  }
+]
