@@ -169,7 +169,7 @@ def build(tl):
     L("k6c", IL("k6c_out_of_service", "in", statement="\u201cOut of service.\u201d"))
     L("k6d", P(N.count_up, v=0, value=40, prefix="", suffix=" NOTES", caption="EVERY 23 SECONDS · PAST ATTACKS · SECRET SERVICE", source="[S7]"), ST("Forty notes. Every twenty-three seconds.", R_, v=36))
     L("k6e", ST("Into a large bag.", I_, v=11), ST("Then the technicians came back for their kit.", G_, v=12))
-    L("k6f", P(E.big_number_v, v=0, value=1, prefix="> $", suffix=" MILLION", decimals=0, caption="THE FIRST US CASES · SECRET SERVICE", source="[S7]"))
+    L("k6f", P(E.big_number_v, v=0, value=1, prefix="> $", suffix=" MILLION", decimals=0, caption="THE FIRST US CASES · SECRET SERVICE", source="[S7]"), ST("The first American cases.", G_, v=49))
     L("k7", IL("k7_lone_machine_street", "in", statement="Somebody had to stand at the machine."))
     L("k8", P(G.cam_timeline, upto=2, v=3, source="[S2]"))
     L("k9", ST("Not a hacker on the other side of the world.", G_, v=37), IL("k9_parking_lot_car", "in", statement="Two men in a car park, with a key."))
