@@ -1,16 +1,16 @@
 {
- "photo": "assets/commons/atm_pin_buttons.jpg",
+ "photo": "assets/commons/hood_atm_generated.jpg",
  "focus": [
-  0.55,
-  0.55
+  0.5,
+  0.5
  ],
  "side": "left",
  "dark": [
-  700,
-  380
+  600,
+  300
  ],
- "bright": 0.85,
- "contrast": 1.25,
+ "bright": 1.1,
+ "contrast": 1.15,
  "y": 50,
  "lines": [
   [
@@ -28,5 +28,14 @@
    "R",
    150
   ]
- ]
+ ],
+ "pre": [
+  200,
+  0,
+  2048,
+  1152
+ ],
+ "pw": 880,
+ "px": 400,
+ "feather": 180
 }
