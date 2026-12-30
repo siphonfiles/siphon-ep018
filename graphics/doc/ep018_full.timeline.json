@@ -204,453 +204,488 @@
    "text": "He wasn't stealing. He was warning the industry."
   },
   {
-   "id": "b8",
+   "id": "b7b",
    "kind": "vo",
    "start": 144.128,
-   "end": 147.977,
+   "end": 147.772,
+   "text": "The two makers whose machines he used had already fixed the flaws he showed."
+  },
+  {
+   "id": "b8",
+   "kind": "vo",
+   "start": 148.132,
+   "end": 151.98,
    "text": "His message was simple: these machines trust whatever is talking to them."
   },
   {
    "id": "b9",
    "kind": "vo",
-   "start": 148.337,
-   "end": 153.496,
+   "start": 152.34,
+   "end": 157.499,
    "text": "Barnaby Jack died in 2013. By then, the warning had already left the conference hall."
   },
   {
    "id": "c3",
    "kind": "card",
-   "start": 153.846,
-   "end": 155.646,
+   "start": 157.849,
+   "end": 159.649,
    "text": "3 \u00b7 FROM A STAGE TO THE STREET"
   },
   {
    "id": "k1",
    "kind": "vo",
-   "start": 155.996,
-   "end": 161.846,
+   "start": 159.999,
+   "end": 165.849,
    "text": "That same year, 2013, security researchers found something new on cash machines in Mexico."
   },
   {
    "id": "k2",
    "kind": "vo",
-   "start": 162.206,
-   "end": 166.06,
+   "start": 166.209,
+   "end": 170.064,
    "text": "A piece of malware. They called it Ploutus, after the Greek god of wealth."
   },
   {
    "id": "k3",
    "kind": "vo",
-   "start": 166.42,
-   "end": 170.498,
+   "start": 170.424,
+   "end": 174.501,
    "text": "Once it was on a machine, the cash mechanism answered to it instead of the bank."
   },
   {
    "id": "k3b",
    "kind": "vo",
-   "start": 170.858,
-   "end": 174.994,
+   "start": 174.861,
+   "end": 178.998,
    "text": "A later version could be told to pay out by a text message, sent from a phone."
   },
   {
    "id": "k4",
    "kind": "vo",
-   "start": 175.354,
-   "end": 180.293,
+   "start": 179.358,
+   "end": 184.296,
    "text": "For almost five years after that, there wasn't a single confirmed case in the United States."
   },
   {
    "id": "k5",
    "kind": "vo",
-   "start": 180.653,
-   "end": 185.94,
+   "start": 184.656,
+   "end": 189.944,
    "text": "Then, in January 2018, the US Secret Service sent a quiet warning to American banks."
   },
   {
    "id": "k6",
    "kind": "vo",
-   "start": 186.3,
-   "end": 191.716,
+   "start": 190.304,
+   "end": 195.72,
    "text": "The attacks had crossed the border. For the first time, cash machines in the United States had been emptied this way."
   },
   {
    "id": "k6b",
    "kind": "vo",
-   "start": 192.076,
-   "end": 198.2,
+   "start": 196.08,
+   "end": 202.204,
    "text": "According to the warning, the crews dressed as ATM technicians. Nobody looks twice at a man fixing a cash machine."
   },
   {
    "id": "k6c",
    "kind": "vo",
-   "start": 198.56,
-   "end": 202.661,
+   "start": 202.564,
+   "end": 206.665,
    "text": "To anyone walking past, the screen just said the machine was out of service."
   },
   {
    "id": "k6d",
    "kind": "vo",
-   "start": 203.021,
-   "end": 208.653,
+   "start": 207.025,
+   "end": 212.656,
    "text": "And in earlier attacks, the alert said, the notes came out at forty every twenty-three seconds."
+  },
+  {
+   "id": "k6e",
+   "kind": "vo",
+   "start": 213.016,
+   "end": 217.301,
+   "text": "The cash went into a large bag. Then the technicians came back to collect their equipment."
+  },
+  {
+   "id": "k6f",
+   "kind": "vo",
+   "start": 217.661,
+   "end": 222.696,
+   "text": "In those first American cases, the Secret Service said, more than a million dollars was taken."
   },
   {
    "id": "k7",
    "kind": "vo",
-   "start": 209.013,
-   "end": 213.542,
+   "start": 223.056,
+   "end": 227.586,
    "text": "The method needed one thing the stage show didn't. Somebody had to stand at the machine."
   },
   {
    "id": "k8",
    "kind": "vo",
-   "start": 213.902,
-   "end": 216.539,
+   "start": 227.946,
+   "end": 230.583,
    "text": "Which is exactly what the camera in Glendale shows."
   },
   {
    "id": "k9",
    "kind": "vo",
-   "start": 216.899,
-   "end": 222.122,
+   "start": 230.943,
+   "end": 236.166,
    "text": "Not a hacker in a dark room on the other side of the world. Two men in a car park, with a key."
   },
   {
    "id": "c4",
    "kind": "card",
-   "start": 222.472,
-   "end": 224.272,
+   "start": 236.516,
+   "end": 238.316,
    "text": "4 \u00b7 SEVEN HUNDRED TIMES"
   },
   {
    "id": "d1",
    "kind": "vo",
-   "start": 224.622,
-   "end": 229.057,
+   "start": 238.666,
+   "end": 243.101,
    "text": "In February this year, the FBI put out an alert to banks across the country."
   },
   {
    "id": "d2",
    "kind": "vo",
-   "start": 229.417,
-   "end": 234.722,
+   "start": 243.461,
+   "end": 248.765,
    "text": "Since 2020, one thousand nine hundred jackpotting attacks had been reported in the United States."
   },
   {
    "id": "d3",
    "kind": "vo",
-   "start": 235.082,
-   "end": 238.431,
+   "start": 249.125,
+   "end": 252.475,
    "text": "More than seven hundred of them happened in 2025 alone."
   },
   {
    "id": "d4",
    "kind": "vo",
-   "start": 238.791,
-   "end": 241.724,
+   "start": 252.835,
+   "end": 255.768,
    "text": "That one year cost banks more than twenty million dollars."
   },
   {
    "id": "d4b",
    "kind": "vo",
-   "start": 242.084,
-   "end": 248.683,
+   "start": 256.128,
+   "end": 262.726,
    "text": "Across the cases it has brought since 2021, the Justice Department puts the losses at roughly forty million dollars."
   },
   {
    "id": "d5",
    "kind": "vo",
-   "start": 249.043,
-   "end": 255.145,
+   "start": 263.086,
+   "end": 269.188,
    "text": "In the FBI's words, the cash can come out in minutes. And often, nobody notices until it's gone."
   },
   {
    "id": "d6",
    "kind": "vo",
-   "start": 255.505,
-   "end": 263.164,
+   "start": 269.548,
+   "end": 277.208,
    "text": "A week after Glendale, in Greenfield, another town near Milwaukee, about two hundred and thirty thousand dollars came out of another bank's machine."
   },
   {
    "id": "d6b",
    "kind": "vo",
-   "start": 263.524,
-   "end": 265.853,
+   "start": 277.568,
+   "end": 279.897,
    "text": "Nobody has said whether the two were connected."
   },
   {
    "id": "d7",
    "kind": "vo",
-   "start": 266.213,
-   "end": 271.109,
+   "start": 280.257,
+   "end": 285.153,
    "text": "In Texas, across one county, more than two hundred and thirty-six thousand dollars went the same way."
   },
   {
    "id": "d8",
    "kind": "vo",
-   "start": 271.469,
-   "end": 277.349,
+   "start": 285.513,
+   "end": 291.393,
    "text": "On New Year's Eve 2025, prosecutors say, a machine in Norwich, Connecticut was hit too."
   },
   {
    "id": "d9",
    "kind": "vo",
-   "start": 277.709,
-   "end": 282.969,
+   "start": 291.753,
+   "end": 297.013,
    "text": "And here's the part people get wrong. If you used one of those machines, your money was never in danger."
   },
   {
    "id": "d10",
    "kind": "vo",
-   "start": 283.329,
-   "end": 290.173,
+   "start": 297.373,
+   "end": 304.217,
    "text": "Jackpotting doesn't take money from accounts. It takes it from the machine. The bank, or the small business that owns the machine, pays."
+  },
+  {
+   "id": "d10b",
+   "kind": "vo",
+   "start": 304.577,
+   "end": 306.935,
+   "text": "Which is also why most people have never heard of it."
   },
   {
    "id": "c5",
    "kind": "card",
-   "start": 290.523,
-   "end": 292.323,
+   "start": 307.285,
+   "end": 309.085,
    "text": "5 \u00b7 THE CREWS"
   },
   {
    "id": "e1",
    "kind": "vo",
-   "start": 292.673,
-   "end": 296.338,
+   "start": 309.435,
+   "end": 313.1,
    "text": "So who is doing this?"
   },
   {
    "id": "e2",
    "kind": "vo",
-   "start": 296.698,
-   "end": 301.729,
+   "start": 313.46,
+   "end": 318.491,
    "text": "In a courthouse in Nebraska, federal prosecutors have been building the biggest case of its kind."
   },
   {
    "id": "e3",
    "kind": "vo",
-   "start": 302.089,
-   "end": 305.062,
+   "start": 318.851,
+   "end": 321.823,
    "text": "By February, ninety-three people had been charged."
   },
   {
    "id": "e3b",
    "kind": "vo",
-   "start": 305.422,
-   "end": 311.902,
+   "start": 322.183,
+   "end": 328.664,
    "text": "It started with fifty-four in December 2025. Then thirty-one more in January. Then six more."
   },
   {
    "id": "e4",
    "kind": "vo",
-   "start": 312.262,
-   "end": 318.936,
+   "start": 329.024,
+   "end": 335.698,
    "text": "The Justice Department links the case to a Venezuelan gang that the US government has designated a terrorist organisation."
   },
   {
    "id": "e5",
    "kind": "vo",
-   "start": 319.296,
-   "end": 323.44,
+   "start": 336.058,
+   "end": 340.202,
    "text": "According to the indictments, the crews travelled in groups, with several vehicles."
   },
   {
    "id": "e6",
    "kind": "vo",
-   "start": 323.8,
-   "end": 329.002,
+   "start": 340.562,
+   "end": 345.764,
    "text": "They'd look at a bank or a credit union first. Where the machine stood. What kind of alarm it had."
   },
   {
    "id": "e7",
    "kind": "vo",
-   "start": 329.362,
-   "end": 333.38,
+   "start": 346.124,
+   "end": 350.142,
    "text": "Then, prosecutors allege, they opened the machine and put the malware on it."
   },
   {
    "id": "e8",
    "kind": "vo",
-   "start": 333.74,
-   "end": 337.894,
+   "start": 350.502,
+   "end": 354.656,
    "text": "The losses to the banks in that case, so far: more than six million dollars."
   },
   {
    "id": "e8b",
    "kind": "vo",
-   "start": 338.254,
-   "end": 342.198,
+   "start": 355.016,
+   "end": 358.96,
    "text": "And at least one point seven million more that they tried to take and didn't get."
   },
   {
    "id": "e9",
    "kind": "vo",
-   "start": 342.558,
-   "end": 347.391,
+   "start": 359.32,
+   "end": 364.152,
    "text": "Each attempt, according to the Justice Department, cost the bank more than a hundred thousand dollars."
   },
   {
    "id": "e10",
    "kind": "vo",
-   "start": 347.751,
-   "end": 352.13,
+   "start": 364.512,
+   "end": 368.892,
    "text": "The charges include bank fraud, bank burglary and damage to computers."
   },
   {
    "id": "e11",
    "kind": "vo",
-   "start": 352.49,
-   "end": 356.748,
+   "start": 369.252,
+   "end": 373.51,
    "text": "The maximum sentences run from twenty years to three hundred and thirty-five."
   },
   {
    "id": "e11b",
    "kind": "vo",
-   "start": 357.108,
-   "end": 364.617,
+   "start": 373.87,
+   "end": 381.379,
    "text": "It isn't only Nebraska. Earlier this year, two men were arrested in Augusta, Maine, after what prosecutors call an attempted jackpotting."
   },
   {
    "id": "e12",
    "kind": "vo",
-   "start": 364.977,
-   "end": 369.876,
+   "start": 381.739,
+   "end": 386.637,
    "text": "None of this has been proven in court yet. These are charges. Every one of them is presumed innocent."
   },
   {
    "id": "c6",
    "kind": "card",
-   "start": 370.226,
-   "end": 372.026,
+   "start": 386.987,
+   "end": 388.787,
    "text": "6 \u00b7 CLOSING THE DOOR"
   },
   {
    "id": "h1",
    "kind": "vo",
-   "start": 372.376,
-   "end": 375.597,
+   "start": 389.137,
+   "end": 392.359,
    "text": "So why is a trick from a 2010 conference still working?"
   },
   {
    "id": "h2",
    "kind": "vo",
-   "start": 375.957,
-   "end": 380.093,
+   "start": 392.719,
+   "end": 396.855,
    "text": "Because the weakness isn't a bug in one machine. It's in how these machines are built."
+  },
+  {
+   "id": "h2b",
+   "kind": "vo",
+   "start": 397.215,
+   "end": 404.929,
+   "text": "Back in 2018, the Secret Service's advice was blunt. Machines still running Windows XP were the easiest targets. Update them."
   },
   {
    "id": "h3",
    "kind": "vo",
-   "start": 380.453,
-   "end": 384.444,
+   "start": 405.289,
+   "end": 409.28,
    "text": "The FBI's advice to banks reads almost like a list of what's been left open."
   },
   {
    "id": "h4",
    "kind": "vo",
-   "start": 384.804,
-   "end": 390.228,
+   "start": 409.64,
+   "end": 415.064,
    "text": "Locks you can't simply buy online. An alarm when the service door opens and nobody was due."
   },
   {
    "id": "h5",
    "kind": "vo",
-   "start": 390.588,
-   "end": 394.405,
+   "start": 415.424,
+   "end": 419.241,
    "text": "Sensors for vibration and heat. Cameras that keep their footage."
   },
   {
    "id": "h6",
    "kind": "vo",
-   "start": 394.765,
-   "end": 400.912,
+   "start": 419.601,
+   "end": 425.748,
    "text": "Encrypt the computer inside. Check, every time it starts, that it's still the computer the bank installed."
   },
   {
    "id": "h7",
    "kind": "vo",
-   "start": 401.272,
-   "end": 404.552,
+   "start": 426.108,
+   "end": 429.388,
    "text": "And if anything looks wrong, shut the machine down before it pays out."
   },
   {
    "id": "h7b",
    "kind": "vo",
-   "start": 404.912,
-   "end": 410.468,
+   "start": 429.748,
+   "end": 435.304,
    "text": "Train the people who service the machines to notice when something is off. And tell the other banks what you've seen."
   },
   {
    "id": "h8",
    "kind": "vo",
-   "start": 410.828,
-   "end": 417.121,
+   "start": 435.664,
+   "end": 441.957,
    "text": "None of that is new technology. It's the same idea Barnaby Jack showed on stage. Don't trust whatever is talking to you."
   },
   {
    "id": "h9",
    "kind": "vo",
-   "start": 417.481,
-   "end": 422.969,
+   "start": 442.317,
+   "end": 447.805,
    "text": "If you ever see someone with the front of a cash machine open, and no bank van in sight, that's worth a call."
   },
   {
    "id": "c7a",
    "kind": "card",
-   "start": 423.319,
-   "end": 425.719,
+   "start": 448.155,
+   "end": 450.555,
    "text": "STATUS \u00b7 30 DECEMBER 2026"
   },
   {
    "id": "f1",
    "kind": "vo",
-   "start": 426.069,
-   "end": 431.175,
+   "start": 450.905,
+   "end": 456.011,
    "text": "So, as of the end of December. Nineteen hundred attacks in the United States since 2020."
   },
   {
    "id": "f2",
    "kind": "vo",
-   "start": 431.535,
-   "end": 436.896,
+   "start": 456.371,
+   "end": 461.732,
    "text": "More than twenty million dollars in a single year. Ninety-three people charged in one case alone."
   },
   {
    "id": "f3",
    "kind": "vo",
-   "start": 437.256,
-   "end": 440.346,
+   "start": 462.092,
+   "end": 465.182,
    "text": "No customer accounts emptied. Just the machines."
   },
   {
    "id": "f4",
    "kind": "vo",
-   "start": 440.706,
-   "end": 446.382,
+   "start": 465.542,
+   "end": 471.218,
    "text": "And in Glendale, the men from the video? In the reports we found, nobody has been charged for it yet."
   },
   {
    "id": "f5",
    "kind": "vo",
-   "start": 446.742,
-   "end": 452.114,
+   "start": 471.578,
+   "end": 476.95,
    "text": "Somewhere, there's a selfie with a fan of banknotes. Taken in front of a camera that recorded every second."
   },
   {
    "id": "f6",
    "kind": "vo",
-   "start": 452.474,
-   "end": 456.626,
+   "start": 477.31,
+   "end": 481.462,
    "text": "This is Siphon Files. Every claim in this video is sourced in the description."
   },
   {
    "id": "c7",
    "kind": "card",
-   "start": 456.976,
-   "end": 459.976,
+   "start": 481.812,
+   "end": 484.812,
    "text": "SOURCES IN THE DESCRIPTION"
   }
  ],
- "total": 463.326
+ "total": 488.162
 }

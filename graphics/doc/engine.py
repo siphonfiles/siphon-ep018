@@ -311,6 +311,8 @@ def font(ctx, face=HEAD, size=60, bold=True, italic=False):
 def text(ctx, s, x, y, color=INK, a=1.0, align="left", face=HEAD, size=60, bold=True,
          italic=False, tracking=0.0):
     """Draw s with its baseline at y. align: left|center|right. Returns width."""
+    if face == MONO and "\u20b9" in s:      # the mono fonts have no rupee sign: write the currency code
+        s = s.replace("\u20b9 ", "INR ").replace("\u20b9", "INR ")
     font(ctx, face, size, bold, italic)
     if tracking:
         widths = [ctx.text_extents(ch).x_advance + tracking for ch in s]
