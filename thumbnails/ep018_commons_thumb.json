@@ -1,0 +1,32 @@
+{
+ "photo": "assets/commons/atm_pin_buttons.jpg",
+ "focus": [
+  0.55,
+  0.55
+ ],
+ "side": "left",
+ "dark": [
+  700,
+  380
+ ],
+ "bright": 0.85,
+ "contrast": 1.25,
+ "y": 50,
+ "lines": [
+  [
+   "NO CARD.",
+   "W",
+   150
+  ],
+  [
+   "NO PIN.",
+   "W",
+   150
+  ],
+  [
+   "$20M GONE.",
+   "R",
+   150
+  ]
+ ]
+}
